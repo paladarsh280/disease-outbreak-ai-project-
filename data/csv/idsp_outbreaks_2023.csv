@@ -1,0 +1,582 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2023.0,6 March 2023,12 March 2023,AS/BPT/2023/10/201,Assam,Barpeta,"Acute
+Diarrheal
+Disease",22,0,07/03/2023,08/03/2023,"Under
+Control",
+0,2023.0,6 March 2023,12 March 2023,JH/CHA/2023/10/202,Jharkhand,Chatra,"Acute
+Diarrheal
+Disease",22,0,05/03/2023,06/03/2023,"Under
+Control",
+0,2023.0,6 March 2023,12 March 2023,JH/CHA/2023/10/203,Jharkhand,Chatra,"Fever with
+Rash",13,0,06/03/2023,06/03/2023,"Under
+Control",
+0,2023.0,6 March 2023,12 March 2023,KN/KPP/2023/10/211,Karnataka,Koppal,"Human
+Rabies",1,1,,,"Under
+Control",
+0,2023.0,6 March 2023,12 March 2023,MG/EKH/2023/10/212,Meghalaya,East Khasi Hills,"Human
+Rabies",1,1,,,"Under
+Control",
+0,2023.0,6 March 2023,12 March 2023,WB/WDN/2023/10/213,West Bengal,Uttar Dinajpur,"Fever With
+Rash",21,0,,,"Under
+Control",
+0,2023.0,15 May 2023,21 May 2023,AS/JRT/2023/20/399,Assam,Jorhat,"Japanese
+Encephalitis",2,0,16-05-2023,16-05-2023,"Under
+Control",
+0,2023.0,15 May 2023,21 May 2023,AS/KAD/2023/20/400,Assam,Karbi Anglong,"Dysentery
+(Shigella)",15,1,15-05-2023,16-05-2023,"Under
+Control",
+0,2023.0,15 May 2023,21 May 2023,CT/SGJ/2023/20/412,Chhattisgarh,Surguja,Fever,18,0,,,"Under
+Control",
+0,2023.0,15 May 2023,21 May 2023,GJ/SRT/2023/20/413,Gujarat,Surat,Measles,6,0,,,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,JH/GIR/2023/01/01,Jharkhand,Giridih,Measles,34,4,28-12-2022,05-01-2023,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,KN/KPP/2023/01/02,Karnataka,Koppal,"Animal Bite -
+Dog Bite",1,1,04-01-2023,05-01-2023,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,KL/ERN/2023/01/03,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",73,0,04-01-23,10-01-23,"Under
+Surveillance",
+1,2023.0,2 January 2023,8 January 2023,AS/GLP/2023/01/16,Assam,Goalpara,Chickenpox,19,0,,,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,BH/BHJ/2023/01/17,Bihar,Bhojpur,Chickenpox,23,0,,,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,BH/MBN/2023/01/18,Bihar,Madhubani,Chickenpox,20,0,,,"Under
+Control",
+1,2023.0,2 January 2023,8 January 2023,GJ/JGH/2023/01/19,Gujarat,Junagadh,Measles,12,0,,,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,CT/DHM/2023/11/215,Chhattisgarh,Dhamtari,Chickenpox,14,0,14-03-2023,15-03-2023,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,CT/DHM/2023/11/216,Chhattisgarh,Dhamtari,"Acute
+Diarrheal
+Disease",11,0,13-03-2023,15-03-2023,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,JH/CHA/2023/11/217,Jharkhand,Chatra,Chickenpox,12,0,14-03-2023,17-03-2023,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,AP/AJW/2023/11/225,"Arunachal
+Pradesh",Anjaw,"Pyrexia of
+Unknown
+Origin",64,0,,,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,BH/SHS/2023/11/226,Bihar,Sheohar,"Fever with
+Rash",15,0,,,"Under
+Control",
+1,2023.0,13 March 2023,19 March 2023,KL/KOA/2023/11/227,Kerala,Kollam,"Food
+Poisoning",23,0,,,"Under
+Surveillance",
+1,2023.0,22 May 2023,28 May 2023,CT/SGJ/2023/21/419,Chhattisgarh,Surguja,Fever,6,0,23-05-2023,24-05-2023,"Under
+Control",
+1,2023.0,22 May 2023,28 May 2023,GJ/JGH/2023/21/420,Gujarat,Junagadh,"Food
+Poisoning",109,0,21-05-2023,22-05-2023,"Under
+Control",
+1,2023.0,22 May 2023,28 May 2023,AP/FAT/2023/21/435,"Andhra
+Pradesh",Anantapur,"Acute
+Diarrheal
+Disease
+(Klebsiella)",32,1,09-05-2023,,"Under
+Control","Cases reported from Village Belodu, Mandal Rayadurg, and
+districts Ananthapuram. Cases presented with diarrhea and
+vomiting. Six water samples collected and sent to IPM Lab
+Kurnool. State and District"
+2,2023.0,9 January 2023,15 January 2023,AS/SBS/2023/02/33,Assam,Charaideo,"Acute
+Diarrheal
+Disease",31,1,09-01-2023,09-01-2023,"Under
+Control",
+2,2023.0,9 January 2023,15 January 2023,CT/BLD/2023/02/34,Chhattisgarh,Balod,Chickenpox,89,0,09-01-2023,10-01-2023,"Under
+Control",
+2,2023.0,9 January 2023,15 January 2023,KL/KOZ/2023/02/48,Kerala,Kozhikode,Measles,64,0,,,"Under
+Surveillance",
+2,2023.0,9 January 2023,15 January 2023,MH/PNE/2023/02/49,Maharashtra,Pune,"Measles &
+Rubella",8,0,,,"Under
+Control",
+2,2023.0,20 March 2023,26 March 2023,AP/KRS/2023/12/233,"Andhra
+Pradesh",NTR,"Acute
+Diarrheal
+Disease",22,0,18-03-2023,24-03-2023,"Under
+Control",
+2,2023.0,20 March 2023,26 March 2023,HR/SNP/2023/12/234,Haryana,Sonipat,"Food
+Poisoning",63,0,24-03-2023,25-03-2023,"Under
+Control",
+2,2023.0,20 March 2023,26 March 2023,AP/SKA/2023/12/245,"Andhra
+Pradesh",Srikakulam,"Food
+Poisoning",37,0,,,"Under
+Control",
+2,2023.0,20 March 2023,26 March 2023,CT/JAN/2023/12/246,Chhattisgarh,Janjgir-Champa,Chickenpox,15,0,,,"Under
+Control",
+2,2023.0,20 March 2023,26 March 2023,JH/ESI/2023/12/247,Jharkhand,East Singhbum,Chickenpox,36,0,,,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,AS/CCR/2023/22/445,Assam,Cachar,"Human
+Rabies",1,1,27-05-2023,29-05-2023,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,AS/MAR/2023/22/446,Assam,Marigaon,Scrub Typhus,2,0,30-05-2023,31-05-2023,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,BH/SUP/2023/22/447,Bihar,Supaul,"Acute
+Diarrheal
+Disease",50,0,29-05-2023,29-05-2023,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,AS/DAR/2023/22/467,Assam,Darrang,"Acute
+Diarrheal
+Disease",7,0,,,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,AS/MAR/2023/22/468,Assam,Marigaon,Measles,8,0,,,"Under
+Control",
+2,2023.0,29 May 2023,4 June 2023,AS/TIN/2023/22/469,Assam,Tinsukia,"Mushroom
+Poisoning",7,0,,,"Under
+Control",
+2,2023.0,16 October 2023,22 October 2023,AR/PPM/2023/42/1447,"Arunachal
+Pradesh",Papum Pare,"Animal Bite -
+Dog Bite",4,1,18-10-23,18-10-23,"Under
+Surveillance",
+2,2023.0,16 October 2023,22 October 2023,AS/UAL/2023/42/1448,Assam,Udalguri,"Food
+Poisoning",7,0,14-10-23,16-10-23,"Under
+Control",
+2,2023.0,16 October 2023,22 October 2023,98P/VKP/2023/42/1494,"Andhra
+Pradesh","Visakhapatan
+am","Food
+Poisoning",13,0,,,"Under
+Control","Cases reported from Gajuwaka, Ward no. 58, SC Colony under
+the jurisdiction of UPHC Mulagada. Cases presented with
+symptoms of abdominal pain, nausea, vomiting, loose motions
+and fever with chills aft"
+3,2023.0,16 January 2023,22 January 2023,KL/ERN/2023/03/52,Kerala,Ernakulam,"Food
+Poisoning",106,0,16-01-23,16-01-23,"Under
+Control",
+3,2023.0,16 January 2023,22 January 2023,KL/ERN/2023/03/53,Kerala,Ernakulam,"Food
+Poisoning
+(Norovirus)",73,0,13-01-23,25-01-23,"Under
+Surveillance",
+3,2023.0,16 January 2023,22 January 2023,KL/CNR/2023/03/54,Kerala,Kannur,"Food
+Poisoning",63,0,14-01-23,19-01-23,"Under
+Surveillance",
+3,2023.0,16 January 2023,22 January 2023,KL/CNR/2023/03/55,Kerala,Kannur,"Food
+Poisoning",60,0,18-01-23,19-01-23,"Under
+Surveillance",
+3,2023.0,16 January 2023,22 January 2023,AS/LKM/2023/03/59,Assam,Lakhimpur,"Chickenpox
+& Measles",12,0,,,"Under
+Control",
+3,2023.0,16 January 2023,22 January 2023,GJ/BVN/2023/03/60,Gujarat,Bhavnagar,"Food
+Poisoning",559,0,,,"Under
+Control",
+3,2023.0,16 January 2023,22 January 2023,JH/LOH/2023/03/61,Jharkhand,Lohardaga,"Fever with
+Rash",13,0,,,"Under
+Control",
+3,2023.0,27 March 2023,2 April 2023,GJ/PAN/2023/13/252,Gujarat,Panchmahal,"Acute
+Diarrheal
+Disease",29,0,31-03-2023,31-03-2023,"Under
+Control",
+3,2023.0,27 March 2023,2 April 2023,KN/BEL/2023/13/253,Karnataka,Ballari,"Acute
+Diarrheal
+Disease",95,0,27-03-2023,30-03-2023,"Under
+Control",
+3,2023.0,27 March 2023,2 April 2023,KN/BGK/2023/13/254,Karnataka,Bagalkote,Chickenpox,24,0,29-03-2023,31-03-2023,"Under
+Control",
+3,2023.0,5 June 2023,11 June 2023,CT/NRY/2023/23/488,Chhattisgarh,Narayanpur,"Acute
+Diarrheal
+Disease",5,0,04-06-2023,05-06-2023,"Under
+Control",
+3,2023.0,5 June 2023,11 June 2023,GJ/VSD/2023/23/489,Gujarat,Valsad,"Food
+Poisoning",9,0,06-06-2023,07-06-2023,"Under
+Control",
+3,2023.0,5 June 2023,11 June 2023,GJ/SBK/2023/23/510,Gujarat,Sabarkantha,Measles,16,0,,,"Under
+Control",
+3,2023.0,5 June 2023,11 June 2023,KN/UDU/2023/23/511,Karnataka,Udupi,"Acute
+Diarrheal
+Disease",3,2,,,"Under
+Control",
+3,2023.0,14 August 2023,20 August 2023,AN/SAN/2023/33/951,"Andaman &
+Nicobar
+Islands","South
+Andaman’s","Acute
+Diarrheal
+Disease",18,0,18-08-23,18-08-23,"Under
+Control",
+3,2023.0,14 August 2023,20 August 2023,AS/CCR/2023/33/952,Assam,Cachar,"Japanese
+Encephalitis",1,1,12-08-23,14-08-23,"Under
+Surveillance",
+3,2023.0,14 August 2023,20 August 2023,AS/DHE/2023/33/953,Assam,Dhemaji,"Acute
+Diarrheal
+Disease",7,0,17-08-23,17-08-23,"Under
+Surveillance",
+3,2023.0,14 August 2023,20 August 2023,AR/WGO/2023/33/1009,"Andhra
+Pradesh",Eluru,"Acute
+Diarrheal
+Disease",93,0,,,"Under
+Control",
+3,2023.0,14 August 2023,20 August 2023,CT/CHD/2023/33/1010,Chandigarh,Chandigarh,Cholera,16,0,,,"Under
+Control",
+3,2023.0,14 August 2023,20 August 2023,KL/THI/2023/33/1011,Kerala,"Thiruvanantha
+puram",Hepatitis A,7,0,,,"Under
+Surveillance",
+4,2023.0,23 January 2023,29 January 2023,BH/NLD/2023/04/071,Bihar,Nalanda,Chickenpox,12,0,23-01-2023,23-01-2023,"Under
+Control",
+4,2023.0,23 January 2023,29 January 2023,CT/JAN/2023/04/072,Chhattisgarh,Janjgir-Champa,Chickenpox,11,0,23-01-2023,23-01-2023,"Under
+Control",
+4,2023.0,23 January 2023,29 January 2023,KN/HAS/2023/04/073,Karnataka,Hassan,"Human
+Rabies",1,1,21-01-2023,25-01-2023,"Under
+Control",
+4,2023.0,23 January 2023,29 January 2023,GJ/GSN/2023/04/082,Gujarat,Gir Somnath,Measles,5,0,,,"Under
+Control",
+4,2023.0,3 April 2023,9 April 2023,CT/BLD/2023/14/267,Chhattisgarh,Balod,Chickenpox,12,0,05-04-2023,06-04-2023,"Under
+Control",
+4,2023.0,3 April 2023,9 April 2023,CT/BLS/2023/14/268,Chhattisgarh,Bilaspur,Chickenpox,19,0,03-04-2023,04-04-2023,"Under
+Control",
+4,2023.0,3 April 2023,9 April 2023,KL/MLP/2023/14/269,Kerala,Malappuram,"Food
+Poisoning",71,0,02-04-23,10-04-23,"Under
+Surveillance",
+4,2023.0,3 April 2023,9 April 2023,AS/CRG/2023/14/285,Assam,Chirang,Measles,8,0,,,"Under
+Control",
+4,2023.0,3 April 2023,9 April 2023,MP/KHR/2023/14/286,"Madhya
+Pradesh",Khargone,"Food
+Poisoning",75,0,,,"Under
+Control",
+4,2023.0,3 April 2023,9 April 2023,TN/PUD/2023/14/287,Tamil Nadu,Pudukkottai,"Suspected
+Dengue",11,0,,,"Under
+Control",
+4,2023.0,21 August 2023,27 August 2023,AR/PPM/2023/34/1018,"Arunachal
+Pradesh",Papumpare,"Scrub
+Typhus",7,0,21-08-23,21-08-23,"Under
+Surveillance",
+4,2023.0,21 August 2023,27 August 2023,AR/TWN/2023/34/1019,"Arunachal
+Pradesh",Tawang,"Scrub
+Typhus",5,2,22-08-23,22-08-23,"Under
+Surveillance",
+4,2023.0,21 August 2023,27 August 2023,AS/KMR/2023/34/1020,Assam,Kamrup,"Acute
+Diarrheal
+Disease",24,0,22-08-23,23-08-23,"Under
+Surveillance",
+4,2023.0,21 August 2023,27 August 2023,AS/DAR/2023/34/1061,Assam,Darrang,"Acute
+Diarrheal
+Disease",41,0,,,"Under
+Control","Cases were reported from Village Bareri, Sub-District
+Pathorighat, District Darrang. Cases presented with mild fever,
+abdominal pain and loose stools. 3 rectal swabs and 1 water
+sample sent to DPHL Da"
+4,2023.0,21 August 2023,27 August 2023,JK/ANG/2023/34/1062,"Jammu and
+Kashmir",Anantnag,Mumps,49,0,,,"Under
+Surveillance","Cases were reported from many schools Ideal Presentation
+School Shangus, Govt. Middle School, Bongam Shangus, Govt
+High School Panchalthan Tunj Mulla & Govt Middle School
+Bongam Chittergul Sub-Distric"
+4,2023.0,30 October 2023,5 November 2023,AS/SNT/2023/44/1549,Assam,Biswanath,"Human
+Rabies",1,1,04-11-23,04-11-23,"Under
+Surveillance",
+4,2023.0,30 October 2023,5 November 2023,BH/SRN/2023/44/1550,Bihar,Saran,Dengue,8,0,25-10-23,03-11-23,"Under
+Surveillance",
+4,2023.0,30 October 2023,5 November 2023,BH/SWN/2023/44/1551,Bihar,Siwan,Dengue,25,0,25-10-23,03-11-23,"Under
+Surveillance",
+4,2023.0,30 October 2023,5 November 2023,MP/BPL/2023/44/1584,"Madhya
+Pradesh",Bhopal,"Fever of
+Unknown
+Origin",26,0,,,"Under
+Surveillance",
+4,2023.0,30 October 2023,5 November 2023,MP/JBL/2023/44/1585,"Madhya
+Pradesh",Jabalpur,"Food
+Poisoning",46,0,,,"Under
+Control",
+4,2023.0,30 October 2023,5 November 2023,MH/NDB/2023/44/1586,Maharashtra,Nandurbar,Dengue,16,0,,,"Under
+Surveillance",
+4,2023.0,30 October 2023,5 November 2023,RJ/UDR/2023/44/1587,Rajasthan,Udaipur,"Acute
+Diarrheal
+Disease",95,0,,,"Under
+Surveillance",
+5,2023.0,30 January 2023,5 February 2023,CT/BBR/2023/05/084,Chhattisgarh,Baloda Bazar,Chickenpox,52,0,21-01-2023,30-01-2023,"Under
+Control",
+5,2023.0,30 January 2023,5 February 2023,GJ/MHS/2023/05/085,Gujarat,Mahesana,"Acute
+Diarrheal
+Disease",56,0,03-02-2023,03-02-2023,"Under
+Control",
+5,2023.0,30 January 2023,5 February 2023,GJ/MHS/2023/05/086,Gujarat,Mahesana,"Acute
+Diarrheal
+Disease",249,0,02-02-2023,02-02-2023,"Under
+Control",
+5,2023.0,30 January 2023,5 February 2023,KL/MLP/2023/05/114,Kerala,Malappuram,"Cutaneous
+Leishmaniasis",2,0,,,"Under
+Surveillance",
+5,2023.0,30 January 2023,5 February 2023,KN/BAU/2023/05/115,Karnataka,Bengaluru Rural,Chickenpox,24,0,,,"Under
+Surveillance",
+5,2023.0,30 January 2023,5 February 2023,MH/AMN/2023/05/116,Maharashtra,Ahmednagar,Dengue,2,1,,,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,BH/MZP/2023/15/289,Bihar,Muzaffarpur,"Acute
+Encephalitic
+Syndrome",1,0,12-04-2023,13-04-2023,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,KL/PLK/2023/15/290,Kerala,Palakkad,Hepatitis A,13,0,10-04-23,18-04-23,"Under
+Surveillance",
+5,2023.0,10 April 2023,16 April 2023,KN/BEL/2023/15/291,Karnataka,Bellary,Dengue,15,0,12-04-23,15-04-23,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,BH/ARN/2023/15/299,Bihar,Aurangabad,"Fever with
+Rash",17,0,,,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,BH/MZP/2023/15/300,Bihar,Muzaffarpur,"Acute
+Encephalitic
+Syndrome",1,0,,,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,JH/ESI/2023/15/301,Jharkhand,East Singbhum,Chickenpox,19,0,,,"Under
+Control",
+5,2023.0,10 April 2023,16 April 2023,KL/ERN/2023/15/302,Kerala,Ernakulam,Hepatitis A,20,0,,,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,AP/LSB/2023/25/541,"Arunachal
+Pradesh",Lower Subansiri,Chickenpox,17,0,19-06-2023,20-06-2023,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,AS/SBS/2023/25/542,Assam,Charaideo,"Mushroom
+Poisoning",7,0,19-06-2023,21-06-2023,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,AS/DHE/2023/25/543,Assam,Dhemaji,"Mushroom
+Poisoning",16,0,21-06-2023,21-06-2023,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,JH/SBG/2023/25/603,Jharkhand,Sahebganj,Kala Azar,2,0,28-05-2023,,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,MP/TIK/2023/25/604,"Madhya
+Pradesh",Niwari,"Fever with
+Rash",5,0,04-04-2023,,"Under
+Control",
+5,2023.0,19 June 2023,25 June 2023,TN/TRN/2023/25/605,Tamil Nadu,Tirunelveli,Measles,33,0,05-06-2023,,"Under
+Control",
+5,2023.0,28 August 2023,3 September 2023,AP/KUR/2023/35/1078,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",27,0,25-08-23,03-09-23,"Under
+Surveillance",
+5,2023.0,28 August 2023,3 September 2023,AS/DAR/2023/35/1079,Assam,Darrang,"Acute
+Diarrheal
+Disease",37,0,31-08-23,31-08-23,"Under
+Control",
+5,2023.0,28 August 2023,3 September 2023,GJ/ARL/2023/35/1144,Gujarat,Amreli,"Scrub
+Typhus",6,0,,,"Under
+Control","Case was reported from Gigasan Vadi vistar, Taluk Dhari, near
+Gir Forest. Case admitted to Civil Hospital, Ahmedabad with
+symptoms of fever, chills and swelling in leg and dark scab on
+both legs. Bloo"
+5,2023.0,6 November 2023,12 November 2023,AP/CTR/2023/45/1589,"Andhra
+Pradesh",Chittoor,"Acute
+Diarrheal
+Disease",36,0,04-11-23,07-11-23,"Under
+Surveillance",
+5,2023.0,6 November 2023,12 November 2023,AS/CRG/2023/45/1590,Assam,Chirang,Measles,6,0,08-11-23,10-11-23,"Under
+Control",
+5,2023.0,6 November 2023,12 November 2023,AS/NLB/2023/45/1626,Assam,Nalbari,"Acute
+Diarrheal
+Disease",8,0,,,"Under
+Control",
+5,2023.0,6 November 2023,12 November 2023,BH/JAH/2023/45/1627,Bihar,Jehanabad,Dengue,39,0,,,"Under
+Surveillance",
+5,2023.0,6 November 2023,12 November 2023,MP/INR/2023/45/1628,"Madhya
+Pradesh",Indore,Dengue,96,0,,,"Under
+Surveillance",
+5,2023.0,6 November 2023,12 November 2023,MP/SVP/2023/45/1629,"Madhya
+Pradesh",Shivpuri,Dengue,38,0,,,"Under
+Surveillance",
+6,2023.0,6 February 2023,12 February 2023,AS/MAR/2023/06/117,Assam,Marigaon,Leptospirosis,1,0,08-02-2023,09-02-2023,"Under
+Control",
+6,2023.0,6 February 2023,12 February 2023,CT/BBR/2023/06/118,Chhattisgarh,Baloda Bazar,Chickenpox,21,0,25-01-2023,06-02-2023,"Under
+Control",
+6,2023.0,6 February 2023,12 February 2023,GJ/JGH/2023/06/119,Gujarat,Junagadh,"Food
+poisoning",32,0,10-02-2023,11-02-2023,"Under
+Control",
+6,2023.0,6 February 2023,12 February 2023,KL/ERN/2023/06/136,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",17,0,,,"Under
+Control",
+6,2023.0,6 February 2023,12 February 2023,KL/KAS/2023/06/137,Kerala,Kozhikode,"Acute
+Diarrheal
+Disease",0,0,,,"Under
+Control",
+6,2023.0,17 April 2023,23 April 2023,BH/BAN/2023/16/308,Bihar,Banka,"Fever with
+Rash",17,0,11-04-2023,17-04-2023,"Under
+Control",
+6,2023.0,17 April 2023,23 April 2023,JK/SHP/2023/16/309,"Jammu and
+Kashmir",Shopian,Hepatitis A,5,0,21-04-2023,21-04-2023,"Under
+Control",
+6,2023.0,17 April 2023,23 April 2023,JH/ESI/2023/16/310,Jharkhand,East Singhbum,Chickenpox,14,0,15-04-2023,17-04-2023,"Under
+Control",
+6,2023.0,17 April 2023,23 April 2023,KL/KAS/2023/16/325,Kerala,Kasaragod,"Acute
+Diarrheal
+Disease",0,0,,,"Under
+Control",
+6,2023.0,17 April 2023,23 April 2023,KL/CNR/2023/16/326,Kerala,Kannur,"West Nile
+Fever",1,0,,,"Under
+Surveillance",
+6,2023.0,17 April 2023,23 April 2023,KL/CNR/2023/16/327,Kerala,Kannur,Hepatitis A,25,0,,,"Under
+Surveillance",
+6,2023.0,17 April 2023,23 April 2023,KN/DVA/2023/16/328,Karnataka,Davangere,Measles,14,1,,,"Under
+Control",
+6,2023.0,4 September 2023,10 September 2023,AP/KUR/2023/36/1151,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",127,0,08-09-23,08-09-23,"Under
+Surveillance",
+6,2023.0,4 September 2023,10 September 2023,AR/CNG/2023/36/1152,"Arunachal
+Pradesh",Changlang,"Acute
+Diarrheal
+Disease",94,0,03-09-23,07-09-23,"Under
+Surveillance",
+6,2023.0,4 September 2023,10 September 2023,KL/PLK/2023/36/1192,Kerala,Palakkad,Hepatitis A,17,0,,,"Under
+Surveillance",
+6,2023.0,4 September 2023,10 September 2023,KL/PLK/2023/36/1193,Kerala,Palakkad,Chickenpox,11,0,,,"Under
+Control",
+6,2023.0,4 September 2023,10 September 2023,MP/BAD/2023/36/1194,"Madhya
+Pradesh",Barwani,Measles,6,0,,,"Under
+Surveillance",
+6,2023.0,4 September 2023,10 September 2023,MP/BAD/2023/36/1195,"Madhya
+Pradesh",Barwani,Dengue,8,0,,,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,CT/RGR/2023/46/1634,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",127,0,19-11-23,19-11-23,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,CT/RGR/2023/46/1635,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",18,0,11-11-23,14-11-23,"Under
+Control",
+6,2023.0,13 November 2023,19 November 2023,JK/BML/2023/46/1636,"Jammu and
+Kashmir",Baramulla,Chickenpox,8,0,14-11-23,15-11-23,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,AR/PPM/2023/46/1652,"Arunachal
+Pradesh",Papumpare,"Scrub
+Typhus",34,0,,,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,AS/DAR/2023/46/1653,Assam,Darrang,Measles,6,0,,,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,JH/WSI/2023/46/1654,Jharkhand,"West
+Singhbhum",Malaria,64,0,,,"Under
+Surveillance",
+6,2023.0,13 November 2023,19 November 2023,MG/WKH/2023/46/1655,Meghalaya,"West Khasi
+Hills","Scrub
+Typhus",17,0,,,"Under
+Surveillance",
+7,2023.0,13 February 2023,19 February 2023,AS/DBG/2023/07/139,Assam,Dibrugarh,Rabies,1,1,13-02-2023,13-02-2023,"Under
+Control",
+7,2023.0,13 February 2023,19 February 2023,AS/SNT/2023/07/140,Assam,Sonitpur,Chickenpox,20,0,16-02-2023,17-02-2023,"Under
+Control",
+7,2023.0,13 February 2023,19 February 2023,GJ/JNR/2023/07/141,Gujarat,Jamnagar,"Food
+Poisoning",44,0,19-02-2023,19-02-2023,"Under
+Control",
+7,2023.0,13 February 2023,19 February 2023,BH/KTH/2023/07/150,Bihar,Katihar,"Food
+Poisoning",145,0,,,"Under
+Control",
+7,2023.0,13 February 2023,19 February 2023,CT/NBS/2023/07/151,Chhattisgarh,Kanker,"Acute
+Diarrheal
+Disease",167,0,,,"Under
+Control",
+7,2023.0,13 February 2023,19 February 2023,JK/ANG/2023/07/152,"Jammu and
+Kashmir",Anantnag,Hepatitis A,44,0,,,"Under
+Control",
+7,2023.0,24 April 2023,30 April 2023,CT/NRY/2023/17/331,Chhattisgarh,Narayanpur,"Acute
+Diarrheal
+Disease",26,0,29-04-2023,30-04-2023,"Under
+Control",
+7,2023.0,24 April 2023,30 April 2023,GJ/GAN/2023/17/332,Gujarat,Gandhinagar,"Acute
+Diarrheal
+Disease",50,0,26-04-2023,29-04-2023,"Under
+Control",
+7,2023.0,24 April 2023,30 April 2023,JH/JAT/2023/17/347,Jharkhand,Jamtara,Chickenpox,11,0,,,"Under
+Control",
+7,2023.0,11 September 2023,17 September 2023,AR/PPM/2023/37/1202,"Arunachal
+Pradesh",Papum Pare,Rabies,1,1,14-09-23,14-09-23,"Under
+Surveillance",
+7,2023.0,11 September 2023,17 September 2023,AS/BKA/2023/37/1203,Assam,Baksa,"Food
+Poisoning",45,0,11-09-23,12-09-23,"Under
+Surveillance",
+7,2023.0,11 September 2023,17 September 2023,BH/PUC/2023/37/1248,Bihar,"Pashchim
+Champaran",Measles,7,0,,,"Under
+Surveillance",
+7,2023.0,11 September 2023,17 September 2023,JK/BML/2023/37/1249,"Jammu and
+Kashmir",Baramulla,Mumps,11,0,,,"Under
+Control",
+7,2023.0,11 September 2023,17 September 2023,JK/JMU/2023/37/1250,"Jammu and
+Kashmir",Jammu,Chikungunya,9,0,,,"Under
+Surveillance",
+8,2023.0,20 February 2023,26 February 2023,GJ/NAV/2023/08/161,Gujarat,Navsari,"Food
+Poisoning",18,0,20-02-2023,21-02-2023,"Under
+Control",
+8,2023.0,20 February 2023,26 February 2023,JK/BGM/2023/08/162,"Jammu and
+Kashmir",Badgam,Jaundice,8,0,22-02-2023,25-02-2023,"Under
+Control",
+8,2023.0,20 February 2023,26 February 2023,AS/LKM/2023/08/173,Assam,Lakhimpur,"Acute
+Diarrheal
+Disease",28,0,,,"Under
+Control",
+8,2023.0,20 February 2023,26 February 2023,BH/PTN/2023/08/174,Bihar,Patna,Measles,17,0,,,"Under
+Control",
+8,2023.0,20 February 2023,26 February 2023,JH/JAT/2023/08/175,Jharkhand,Jamtara,"Measles &
+Rubella",5,0,,,"Under
+Control",
+8,2023.0,1 May 2023,7 May 2023,JH/JAT/2023/18/349,Assam,Bongaigaon,"Japanese
+Encephalitis",1,0,02-05-2023,03-05-2023,"Under
+Control",
+8,2023.0,1 May 2023,7 May 2023,JH/JAT/2023/18/350,Bihar,Sheohar,"Acute
+Encephalitic
+Syndrome",1,0,03-05-2023,03-05-2023,"Under
+Control",
+8,2023.0,1 May 2023,7 May 2023,JH/JAT/2023/18/365,Assam,Golaghat,Chickenpox,5,0,,,"Under
+Control",
+8,2023.0,1 May 2023,7 May 2023,JH/JAT/2023/18/366,Assam,Marigaon,"Acute Flaccid
+Paralysis",2,0,,,"Under
+Control",
+8,2023.0,1 May 2023,7 May 2023,JH/JAT/2023/18/367,Assam,Udalguri,Dengue,1,0,,,"Under
+Control",
+8,2023.0,18 September 2023,24 September 2023,AP/CTR/2023/37/1257,"Andhra
+Pradesh",Tirupati,"Acute
+Diarrheal
+Disease",143,0,17-09-23,23-09-23,"Under
+Surveillance",
+8,2023.0,18 September 2023,24 September 2023,AS/DHE/2023/37/1258,Assam,Dhemaji,"Acute
+Diarrheal
+Disease",74,0,19-09-23,19-09-23,"Under
+Surveillance",
+8,2023.0,18 September 2023,24 September 2023,JK/UDP/2023/37/1301,"Jammu and
+Kashmir",Udhampur,Dengue,157,0,,,"Under
+Surveillance","Cases were reported from various localities under PHC Tikri
+and CHC Chennai, Sub-District Tikri, and Chenani, District
+Udhampur. Cases presented with fever, headache and bodyache.
+Total 157 blood samp"
+8,2023.0,18 September 2023,24 September 2023,JH/DEO/2023/37/1302,Jharkhand,Deoghar,Dengue,60,0,,,"Under
+Surveillance","Cases were reported from Village Kunda, Kumaitha and other
+areas, Sub-District Sarwan, Deoghar District Deoghar. Cases
+presented with fever, headache and body ache. Total 53 blood
+samples were collect"
+9,2023.0,27 February 2023,5 March 2023,BH/ARN/2023/09/186,Bihar,Aurangabad,Measles,6,0,25-02-2023,02-03-2023,"Under
+Control",
+9,2023.0,27 February 2023,5 March 2023,CT/DUR/2023/09/187,Chhattisgarh,Durg,"Fever with
+Rash",31,0,28-02-2023,01-03-2023,"Under
+Control",
+9,2023.0,27 February 2023,5 March 2023,KL/MLP/2023/09/188,Kerala,Malappuram,Cholera,52,0,04-03-23,09-03-23,"Under
+Surveillance",
+9,2023.0,27 February 2023,5 March 2023,KL/PLK/2023/09/189,Kerala,Palakkad,Chickenpox,22,0,27-02-23,02-03-23,"Under
+Surveillance",
+9,2023.0,27 February 2023,5 March 2023,KL/ERN/2023/09/195,Kerala,Ernakulam,Adeno Virus,581,0,,,"Under
+Surveillance",
+9,2023.0,27 February 2023,5 March 2023,KL/KTM/2023/09/196,Kerala,Kottayam,Adeno Virus,75,0,,,"Under
+Surveillance",
+9,2023.0,27 February 2023,5 March 2023,KL/PLK/2023/09/197,Kerala,Palakkad,Chickenpox,10,0,,,"Under
+Surveillance",
+9,2023.0,27 February 2023,5 March 2023,KL/PLK/2023/09/198,Kerala,Palakkad,"Food
+Poisoning",23,0,,,"Under
+Control",
+9,2023.0,8 May 2023,14 May 2023,AS/KAD/2023/19/378,Assam,Karbi Anglong,Rabies,1,1,01-05-2023,09-05-2023,"Under
+Control",
+9,2023.0,8 May 2023,14 May 2023,AS/MAR/2023/19/379,Assam,Marigaon,"Acute
+Diarrheal
+Disease",27,0,13-05-2023,14-05-2023,"Under
+Control",
+9,2023.0,8 May 2023,14 May 2023,KN/BEL/2023/19/397,Karnataka,Bellary,"Acute
+Diarrheal
+Disease",15,0,,,"Under
+Control",
+24,2023.0,12 June 2023,18 June 2023,AP/CDP/2023/24/514,"Andhra
+Pradesh",YSR Kadapa,"Acute
+Diarrheal
+Disease",23,0,10-06-2023,12-06-2023,"Under
+Control",
+24,2023.0,12 June 2023,18 June 2023,AS/DHE/2023/24/515,Assam,Dhemaji,"Acute
+Diarrheal
+Disease",7,0,16-06-2023,16-06-2023,"Under
+Control",
+24,2023.0,12 June 2023,18 June 2023,KN/UDU/2023/24/537,Karnataka,Udupi,"Suspected
+Human Rabies",1,1,,,"Under
+Surveillance",
+24,2023.0,12 June 2023,18 June 2023,KN/VIJ/2023/24/538,Karnataka,Vijayapur,"Acute
+Diarrheal
+Disease",41,0,,,"Under
+Surveillance",

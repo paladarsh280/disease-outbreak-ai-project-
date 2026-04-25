@@ -1,0 +1,1512 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2018.0,,,AP/VKP/2018/30/1086,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",21,0,,27-07-18,"Under
+Surveillance",
+0,2018.0,,,GJ/POR/2018/30/1087,Gujarat,Porbandar,"Acute
+Diarrheal
+Disease",26,0,,23-07-18,"Under
+Control",
+0,2018.0,,,GJ/NAV/2018/30/1088,Gujarat,Navsari,Viral Fever,50,0,,25-07-18,"Under
+Surveillance",
+0,2018.0,,,AS/CRG/2018/30/1102,Assam,Chirang,"Acute
+Encephalitis
+Syndrome",1,1,14-06-18,,"Under
+Surveillance",
+0,2018.0,,,BH/NAW/2018/40/1325,Bihar,Nawada,Measles?,8,0,,04-10-18,"Under
+Control",
+0,2018.0,,,BH/NAW/2018/40/1326,Bihar,Nawada,"Acute
+Diarrheal
+Disease",10,0,,06-10-18,"Under
+Control",
+0,2018.0,,,CT/SBT/2018/40/1327,Chhattisgarh,Dantewada,"Japanese
+Encephalitis",1,1,,04-10-18,"Under
+Surveillance",
+0,2018.0,,,KL/ALP/2018/40/1328,Kerala,Alappuzha,Chickenpox,14,0,,06-10-18,"Under
+Control",
+0,2018.0,,,AS/BKA/2018/40/1332,Assam,Baksa,Food Poisoning,19,0,,,"Under
+Control",
+0,2018.0,,,AS/DAR/2018/40/1333,Assam,Darrang,,11,0,,,"Under
+Control","Cases reported from Village Suktaguri, PHC Sipajhar.
+District RRT investigated the outbreak. House to house
+survey done. All cases treated symptomatically. IEC done
+regarding personal hygiene and sani"
+0,2018.0,,,AS/DAR/2018/40/1334,Assam,Darrang,Chickenpox,6,0,,,"Under
+Control",
+0,2018.0,,,CT/RGN/2018/40/1335,Chhattisgarh,Rajnandgaon,Food Poisoning,164,1,,,"Under
+Control",
+0,2018.0,,,AR/WSN/2018/50/1570,"Arunachal
+Pradesh",West Siang,Chickenpox,34,0,,16-12-18,"Under
+Control",
+0,2018.0,,,BH/NAW/2018/50/1571,Bihar,Nawada,Measles?,14,0,,13-12-18,"Under
+Control",
+0,2018.0,,,BH/NLD/2018/50/1572,Bihar,Nalanda,,65,0,,19-12-18,"Under
+Control",
+0,2018.0,,,GJ/AND/2018/50/1573,Gujarat,Anand,Measles?,5,1,,12-12-18,"Under
+Control",
+0,2018.0,,,GJ/AND/2018/50/1574,Gujarat,Anand,Food Poisoning,47,0,,13-12-18,"Under
+Control",
+0,2018.0,,,BH/MZP/2018/50/1585,Bihar,Muzaffarpur,Measles?,18,0,,,"Under
+Control",
+0,2018.0,,,CT/BAS/2018/50/1586,Chhattisgarh,Baster,Dengue?,5,0,,,"Under
+Control",
+0,2018.0,,,JH/DHN/2018/50/1587,Jharkhand,Dhanbad,Dengue,10,0,,,"Under
+Control",
+0,2018.0,,,KL/KOZ/2018/50/1588,Kerala,Kozhikode,Chickenpox,35,0,,,"Under
+Control","Cases reported from Village/PHC/Block Vadakkara. District
+RRT investigated the outbreak. House to house survey done.
+All cases treated symptomatically. Health education given."
+1,2018.0,31 December 2018,6 January 2019,BH/SUP/2019/01/01,Bihar,Supaul,Measles,5,0,,06-01-19,"Under
+Surveillance",
+1,2018.0,31 December 2018,6 January 2019,DN/DNH/2019/01/02,"Dadra And
+Nagar Haveli","Dadra And
+Nagar Haveli",Chickenpox,12,0,,01-01-19,"Under
+Surveillance",
+1,2018.0,31 December 2018,6 January 2019,DN/DNH/2019/01/03,"Dadra And
+Nagar Haveli","Dadra And
+Nagar Haveli",Chickenpox,7,0,,01-01-19,"Under
+Surveillance",
+1,2018.0,31 December 2018,6 January 2019,AS/DBG/2019/01/20,Assam,Dibrugarh,Food Poisoning,11,0,,,"Under
+Surveillance",
+1,2018.0,31 December 2018,6 January 2019,BH/MBN/2019/01/21,Bihar,Madhubani,"Provisional
+Measles",11,0,,,"Under
+Control",
+1,2018.0,31 December 2018,6 January 2019,BH/NAW/2019/01/22,Bihar,Nawada,Measles,21,0,,,"Under
+Surveillance",
+1,2018.0,31 December 2018,6 January 2019,TN/NAW/2019/01/23,Bihar,Nawada,Chickenpox,6,0,,,"Under
+Control",
+1,2018.0,31 December 2018,6 January 2019,"(FUP of Previous
+Week)",Kerala,Ernakulam,Food Poisoning,75,0,,,"Under
+Surveillance","Cases reported from Village Vadavucode, Pattimattam
+PHC, and ward 6. District RRT investigated the outbreak.
+House to house survey done. Time of onset of primary case
+was at 2 pm on 17.12.18 (Approxim"
+1,2018.0,,,AS/DBG/2018/01/0001,Assam,Dibrugarh,"Food
+Poisoning",0,0,,04-01-18,"Under
+Control","Cases reported from Village Gerekoni Gaon,
+PHC & Block Naharani. District RRT
+investigated the outbreak. House to house survey
+done. All 04 rectal swabs collected were found
+negative for cholera cultu"
+1,2018.0,,,AS/KMM/2018/01/0002,Assam,Kamrup Metro,Chickenpox,0,0,,03-01-18,"Under
+Control","Cases reported from Village Dakhingaon SD
+Lakhara. District RRT investigated the outbreak.
+House to house survey done. All 02 blood
+samples collected were found positive for
+chickenpox (IgM ELISA). Al"
+1,2018.0,,,BH/NAW/2018/01/0003,Bihar,Nawada,Measles?,0,0,,04-01-18,"Under
+Control","Cases reported from Village Baratpura,
+Block/PHC Sadar. District RRT investigated the
+outbreak. House to house survey done. Majority
+of cases were below 15yrs of age group. Vitamin
+A supplementation g"
+1,2018.0,,,AP/CTR/2018/01/0015,"Andhra
+Pradesh",Chittoor,"Acute
+Diarrheal
+Disease",0,0,,,"Under
+Control",
+1,2018.0,,,AS/LKM/2018/01/0016,Assam,Lakhimpur,Fever,0,0,,,"Under
+Control",
+1,2018.0,,,BH/NAW/2018/01/0017,Bihar,Nawada,Measles?,0,0,,,"Under
+Control",
+1,2018.0,,,BH/NAW/2018/01/0018,Bihar,Nawada,Measles?,0,0,,,"Under
+Control",
+1,2018.0,,,BH/SHK/2018/01/0019,Bihar,Shekhpura,Chickenpox,0,0,,,"Under
+Control",
+1,2018.0,,,CT/BJP/2018/01/0020,Chhatisgarh,Bijapur,Measles?,0,0,,,"Under
+Control",
+1,2018.0,,,MH/STA/2018/01/0021,Maharashtra,Satara,Chikungunya,0,0,,,"Under
+Control",
+1,2018.0,,,MH/STA/2018/01/0022,Maharashtra,Satara,Dengue,0,0,,,"Under
+Surveillance",
+1,2018.0,,,MZ/AIE/2018/01/0023,Mizoram,Aizawl East,Scrub typhus?,0,1,,,"Under
+Surveillance",
+1,2018.0,,,GJ/KUC/2018/31/1115,Gujarat,Kutch,"Food
+Poisoning",53,0,,05-08-18,"Under
+Control",
+1,2018.0,,,GJ/SBK/2018/31/1116,Gujarat,Sabarkantha,"Chandipura
+Virus",1,0,,01-08-18,"Under
+Control",
+1,2018.0,,,GJ/AVL/2018/31/1117,Gujarat,Aravalli,"Food
+Poisoning",11,0,,02-08-18,"Under
+Control",
+1,2018.0,,,JH/HAZ/2018/31/1118,Jharkhand,Hazaribagh,"Suspected
+Measles",20,0,,04-08-18,"Under
+Surveillance",
+1,2018.0,,,DL/DLN/2018/31/1135,Delhi,North Delhi,Cholera,12,0,,,"Under
+Surveillance",
+1,2018.0,,,GJ/DAH/2018/31/1136,Gujarat,Dahod,"Chandipura
+Virus",1,0,,,"Under
+Control",
+1,2018.0,,,MH/NAS/2018/31/1137,Maharashtra,Nashik,Chikungunya,73,0,,,"Under
+Surveillance",
+1,2018.0,,,MN/SEN/2018/31/1138,Manipur,Senapati,"Japanese
+Encephalitis",3,2,,,"Under
+Surveillance",
+1,2018.0,,,HP/BLR/2018/25/870,"Himachal
+Pradesh",Bilaspur,Dengue,339,0,,,"Under
+Surveillance",
+1,2018.0,,,MH/KOP/2018/27/978,Maharashtra,Kolhapur,Dengue,170,2,,,"Under
+Control",
+1,2018.0,,,MH/NAS/2018/27/961,Maharashtra,Nashik,Cholera,195,3,,,"Under
+Surveillance",
+1,2018.0,,,AR/LDV/2018/41/1349,"Arunachal
+Pradesh","Lower Dibang
+Valley","Viral Hepatitis
+A",18,0,,04-10-18,"Under
+Surveillance",
+1,2018.0,,,AS/DAR/2018/41/1350,Assam,"Darrang
+(Mangaldoi)",Food Poisoning,21,0,,12-10-18,"Under
+Control",
+1,2018.0,,,HR/KUK/2018/41/1351,Haryana,Kurukshetra,"Acute
+Diarrheal
+Disease",11,0,,14-10-18,"Under
+Control",
+1,2018.0,,,JH/GDA/2018/41/1352,Jharkhand,Godda,"Japanese
+Encephalitis",9,0,,10-10-18,"Under
+Surveillance",
+1,2018.0,,,AS/UAL/2018/41/1360,Assam,Udalguri,Food Poisoning,44,1,,,"Under
+Control",
+1,2018.0,,,BH/MZP/2018/41/1361,Bihar,Muzaffarpur,"Acute
+Diarrheal
+Disease",4,1,,,"Under
+Control",
+1,2018.0,,,BH/NAW/2018/41/1362,Bihar,Nawada,Measles,7,0,,,"Under
+Control",
+1,2018.0,,,WB/MDW/2018/36/1237,West Bengal,"Paschim
+Medinipur",Dengue,1568,0,,,"Under
+Surveillance",
+1,2018.0,,,KN/UDU/2018/51/1593,Karnataka,Udupi,Mumps?,21,0,,20-12-18,"Under
+Surveillance",
+1,2018.0,,,KL/MLP/2018/51/1594,Kerala,Malappuram,"Viral
+Hepatitis?",15,0,,19-12-18,"Under
+Surveillance",
+1,2018.0,,,KL/ERN/2018/51/1595,Kerala,Ernakulam,Food Poisoning,75,0,,20-12-18,"Under
+Control",
+1,2018.0,,,TN/SLM/2018/51/1596,Tamil Nadu,Salem,Mumps?,14,0,,23-12-18,"Under
+Surveillance",
+1,2018.0,,,TN/DMP/2018/51/1597,Tamil Nadu,Dharmapuri,Fever,38,0,,19-12-18,"Under
+Control",
+2,2018.0,,,CH/CHD/2018/02/0024,Chandigarh,Chandigarh,"Acute
+Diarrheal
+Disease",0,0,,14-01-18,"Under
+Control","Cases reported from Village Dhanas, District
+RRT investigated the outbreak. House to house
+survey done. Cases suspected to have consumed
+contaminated drinking water. Cases presented
+with symptoms of a"
+2,2018.0,,,CH/CHD/2018/02/0025,Chandigarh,Chandigarh,Hepatitis E,0,0,,14-01-18,"Under
+Surveillance","Cases reported from Village Burail & Manimajra.
+District RRT investigated the outbreak. House to
+house survey done. All 17 blood samples
+collected and sent to DPHL Manimajra were
+positive for Hepatiti"
+2,2018.0,,,JH/SIM/2018/02/0026,Jharkhand,Simdega,Chickenpox,0,0,,13-01-18,"Under
+Control","Cases reported from Village Kullumara
+Dumarmunda, CHC Jaldega, Block Bansjor.
+District RRT investigated the outbreak. House to
+house survey done. Affected age group was
+between 6yrs - 46yrs. All 06 bl"
+2,2018.0,,,KN/TUM/2018/02/0027,Karnataka,Tumkur,Influenza B,0,0,,11-01-18,"Under
+Control","Cases reported from GHP school, PHC
+Bayarenahalli. Taluk Tumkur. District RRT
+investigated the outbreak. House to house survey
+done. Out of 3 swab sample collected and sent
+MCVR, Manipal, 1 swab sampl"
+2,2018.0,,,JH/SAK/2018/02/0035,Jharkhand,"SaraikelaKharsa
+wan",Measles,0,0,,,"Under
+Surveillance",
+2,2018.0,,,JH/SIM/2018/02/0036,Jharkhand,Simdega,Diphtheria,0,0,,,"Under
+Control",
+2,2018.0,,,KL/MLP/2018/02/0037,Kerala,Malappuram,Measles?,0,0,,,"Under
+Control",
+2,2018.0,,,MH/LTR/2018/02/0038,Maharashtra,Latur,,0,0,,,"Under
+Control","Cases reported from Village Sirsal, PHC Lamjana, CHC Karala,
+Block Ausa. District RRT investigated the outbreak. House to
+house survey done. All cases treated symptomatically. Health
+education given."
+2,2018.0,,,MH/OSM/2018/02/0039,Maharashtra,Osmanabad,Chikungunya,0,0,,,"Under
+Control",
+2,2018.0,,,MZ/LAW/2018/02/0040,Mizoram,Lawngtlai,"Food
+Poisoning",0,0,,,"Under
+Surveillance",
+2,2018.0,,,OR/JAJ/2018/02/0041,Odisha,Jajpur,Chickenpox,0,0,,,,
+2,2018.0,,,RJ/CRG/2018/02/0042,Rajasthan,Chittorgarh,"Food
+Poisoning",0,0,,,"Under
+Control",
+2,2018.0,,,UP/HAT/2018/02/0043,Uttar Pradesh,Hathras,Measles?,0,0,,,"Under
+Control",
+2,2018.0,,,UP/LAL/2018/02/0044,Uttar Pradesh,Lalitpur,Measles?,0,0,,,"Under
+Control",
+2,2018.0,,,GJ/DAH/2018/32/1139,Gujarat,Dahod,Cholera,2,0,,04-08-18,"Under
+Surveillance",
+2,2018.0,,,GA/MGO/2018/32/1140,Goa,South Goa,Malaria,5,0,,16-08-18,"Under
+Surveillance",
+2,2018.0,,,JH/BOK/2018/32/1141,Jharkhand,Bokaro,"Acute
+Diarrheal
+Diseases",31,0,,11-08-18,"Under
+Surveillance",
+2,2018.0,,,WB/MRS/2018/30/1114,West Bengal,Murshidabad,Dengue,391,0,,,"Under
+Surveillance",
+2,2018.0,,,HP/BLR/2018/25/870,"Himachal
+Pradesh",Bilaspur,Dengue,416,0,,,"Under
+Surveillance",
+2,2018.0,,,AS/DAR/2018/42/1370,Assam,"Darrang
+(Mangaldoi)",Food Poisoning,34,0,,19-10-18,"Under
+Control",
+2,2018.0,,,AS/JRT/2018/42/1371,Assam,Jorhat,,7,0,,15-10-18,,
+2,2018.0,,,CT/SBT/2018/42/1372,Chhattisgarh,Dantewada,"Japanese
+Encephalitis",4,1,,20-10-18,"Under
+Surveillance",
+2,2018.0,,,GA/PNJ/2018/42/1373,Goa,North Goa,"Acute
+Diarrheal
+Disease",35,0,,19-10-18,"Under
+Surveillance",
+2,2018.0,,,GJ/NAR/2018/42/1374,Gujarat,Narmada,Food Poisoning,25,0,,16-10-18,"Under
+Control",
+2,2018.0,,,GJ/MRB/2018/42/1383,Gujarat,Morbi,Food Poisoning,96,0,,,"Under
+Control",
+2,2018.0,,,KL/KOZ/2018/42/1384,Kerala,Kozhikode,"Viral Hepatitis
+A",25,0,,,"Under
+Surveillance",
+2,2018.0,,,MH/AMR/2018/42/1385,Maharashtra,Amravati,"Acute
+Diarrheal
+Disease",17,0,,,"Under
+Control",
+2,2018.0,,,MH/RGD/2018/42/1386,Maharashtra,Raigad,"Viral Hepatitis
+A",32,0,,,"Under
+Control",
+2,2018.0,,,AR/UPS/2018/52/1601,"Arunachal
+Pradesh",Upper Subansiri,Mumps?,20,0,,26-12-18,"Under
+Control",
+2,2018.0,,,GJ/BVN/2018/52/1602,Gujarat,Bhavnagar,CCHF,1,0,,24-12-18,"Under
+Surveillance",
+2,2018.0,,,KN/CKR/2018/52/1603,Karnataka,Chickaballapura,Food Poisoning,120,0,,26-12-18,"Under
+Control",
+2,2018.0,,,KN/CKR/2018/52/1604,Karnataka,Chickaballapura,"Acute
+Diarrheal
+Disease",17,0,,28-12-18,"Under
+Control",
+3,2018.0,,,AP/CTR/2018/03/0045,"Andhra
+Pradesh",Chittoor,"Food
+Poisoning",0,0,,18-01-18,"Under
+Control","Cases reported from Village Govindapanaidu
+Kandriga, SC Irruguvai, PHC/Block Nindra.
+District RRT investigated the outbreak. House to
+house survey done. 03 water samples collected
+sent to District Pub"
+3,2018.0,,,AS/GLP/2018/03/0046,Assam,Goalpara,Measles?,0,0,,20-01-18,"Under
+Surveillance","Cases reported from Village Hasilabil, SC
+Kabala, Block Agia. District RRT investigated
+the outbreak. House to house survey done. 03
+blood and 04 swab samples collected sent to Dept
+of Virology, GMCH,"
+3,2018.0,,,BH/NAW/2018/03/0047,Bihar,Nawada,Measles?,0,0,,18-01-18,"Under
+Control","Cases reported from Village Baniya Bigha,
+PHC/Block Govindpur. District RRT investigated
+the outbreak. House to house survey done. 03
+blood samples collected sent to PMCH Patna
+result awaited. All cas"
+3,2018.0,,,GJ/AND/2018/03/0048,Gujarat,Anand,"Acute
+Diarrheal
+Disease",0,0,,19-01-18,"Under
+Surveillance","Cases reported from Village Karamsad, SC
+Karamsad, PHC Karamsad, Block Anand.
+District RRT investigated the outbreak. House to
+house survey done. All age group were affected.
+03 stool samples sent to "
+3,2018.0,,,JH/GDA/2018/03/0049,Jharkhand,Godda,Measles,0,0,,17-01-18,"Under
+Control","Cases reported from Village Sakrikittarampur,
+PHC/Block Boarijore. District RRT investigated
+the outbreak. House to house survey done.5 blood
+samples collected sent to Institute of Serology
+Kolkata we"
+3,2018.0,,,BH/NAW/2018/03/0059,Bihar,Nawada,Measles?,0,0,,,"Under
+Control",
+3,2018.0,,,BH/NLD/2018/03/0060,Bihar,Nalanda,Chickenpox,0,0,,,"Under
+Surveillance",
+3,2018.0,,,BH/NLD/2018/03/0061,Bihar,Nalanda,Chickenpox,0,0,,,"Under
+Control",
+3,2018.0,,,BH/NLD/2018/03/0062,Bihar,Nalanda,Chickenpox,0,0,,,"Under
+Control",
+3,2018.0,,,DL/DLN/2018/03/0063,Delhi,North Delhi,Measles,0,0,,,"Under
+Control",
+3,2018.0,,,GJ/BVN/2018/03/0064,Gujarat,Bhavnagar,Measles,0,0,,,"Under
+Control",
+3,2018.0,,,JH/ESI/2018/03/0065,Jharkhand,East Singhbhum,"Food
+Poisoning",0,0,,,"Under
+Control",
+3,2018.0,,,JH/ESI/2018/03/0066,Jharkhand,East Singhbhum,Measles?,0,0,,,"Under
+Surveillance",
+3,2018.0,,,MH/NAN/2018/03/0067,Maharashtra,Nanded,"Acute
+Diarrheal
+Disease",0,0,,,"Under
+Control",
+3,2018.0,,,OR/BAG/2018/03/0068,Odisha,Bolangir,Chickenpox,0,0,,,"Under
+Control",
+3,2018.0,,,PB/FTH/2018/03/0069,Punjab,Fatehgarh Sahib,Mumps,0,0,,,"Under
+Control",
+3,2018.0,,,RJ/ALW/2018/03/0070,Rajasthan,Alwar,Measles,0,1,,,"Under
+Control",
+3,2018.0,,,TL/RAN/2018/03/0071,Telangpana,Medchal,"Food
+Poisoning",0,0,,,"Under
+Control",
+3,2018.0,,,UP/JLA/2018/03/0072,Uttar Pradesh,Jalaun,Measles?,0,0,,,"Under
+Surveillance",
+3,2018.0,,,AR/NMI/2018/33/1159,"Arunachal
+Pradesh",Namsai,"Japanese
+Encephalitis",1,0,,20-18-18,"Under
+Surveillance",
+3,2018.0,,,JH/RCH/2018/33/1160,Jharkhand,Ranchi,"Food
+Poisoning",10,0,,13-08-18,"Under
+Control",
+3,2018.0,,,KL/KOZ/2018/33/1161,Kerala,Kozhikode,"Viral Hepatitis
+A",26,0,,20-08-18,"Under
+Surveillance",
+3,2018.0,,,PB/PTL/2018/33/1162,Punjab,Patiala,"Acute
+Diarrheal
+Diseases",71,0,,18-08-18,"Under
+Surveillance",
+3,2018.0,,,KN/CKR/2018/33/1169,Karnataka,Chickballapura,Chikungunya,15,0,,,"Under
+Control",
+3,2018.0,,,WB/MRS/2018/30/1114,West Bengal,Murshidabad,Dengue,532,0,,,"Under
+Surveillance",
+3,2018.0,,,HP/BLR/2018/25/870,"Himachal
+Pradesh",Bilaspur,Dengue,0,0,,,"Under
+Surveillance",
+4,2018.0,,,BH/NAW/2018/04/0073,Bihar,Nawada,Measles?,0,0,,23-01-18,"Under
+Control","Cases reported from Village Kumharama, PHC
+Roah, Block Roah. District RRT investigated the
+outbreak. House to house survey done. All cases
+were in below 12yrs of age group. 11 Serum
+samples tested at "
+4,2018.0,,,BH/NAW/2018/04/0074,Bihar,Nawada,Chickenpox,0,0,,24-01-18,"Under
+Control","Cases reported from Village Baniya Bigha, PHC
+Narhat, Block Narhat. District RRT investigated
+the outbreak. House to house survey done. All the
+cases were between 4 to 32yrs age group.
+Symptomatic tre"
+4,2018.0,,,BH/NAW/2018/04/0075,Bihar,Nawada,Chickenpox,0,0,,24-01-18,"Under
+Control","Cases reported from Village Jalalpur, PHC/Block
+Akbarpur. District RRT investigated the
+outbreak. House to house survey done. Affected
+cases were in 4 to 30yrs age group. Symptomatic
+treatment were gi"
+4,2018.0,,,BH/NAW/2018/04/0076,Bihar,Nawada,Measles?,0,0,,24-01-18,"Under
+Surveillance","Cases reported from Village paratpura, PHC
+/Block Sirdala. District RRT investigated the
+outbreak. House to house survey done. Affected
+cases were in 05 - 08 yrs of age group. 13 serum
+samples collect"
+4,2018.0,,,GJ/NAR/2018/04/0077,Gujarat,Narmada,Fever,0,0,,25-01-18,"Under
+Control","Cases reported from Ambavadi Primary School
+Ambavadi (Navi Vasahat), SC Ambavadi, PHC
+Chikda, Block Dediyapada. District RRT
+investigated the outbreak. 10 blood samples
+collected at PHC Chikda were fo"
+4,2018.0,,,JK/KTR/2018/04/0092,"Jammu &
+Kashmir",Kishtwar,Hepatitis B,0,2,,,"Under
+Surveillance",
+4,2018.0,,,KN/TUM/2018/04/0093,Karnataka,Tumkur,Mumps?,0,0,,,"Under
+Surveillance",
+4,2018.0,,,MH/JLN/2018/04/0094,Maharashtra,Jalna,Dengue,0,0,,,"Under
+Control",
+4,2018.0,,,MH/NAS/2018/04/0095,Maharashtra,Nashik,Measles?,0,0,,,"Under
+Control",
+4,2018.0,,,PN/PON/2018/04/0096,Pondicherry,Pondicherry,Scrub typhus,0,0,,,"Under
+Surveillance",
+4,2018.0,,,UP/JNP/2018/04/0097,Uttar Pradesh,Jaunpur,Measles?,0,0,,,"Under
+Surveillance",
+4,2018.0,,,AP/GNT/2018/24/821,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Diseases",53,0,,17-06-18,"Under
+Control",
+4,2018.0,,,AS/BON/2018/24/822,Assam,Bongaigaon,Measles,9,0,,13-06-18,"Under
+Control",
+4,2018.0,,,AS/JRT/2018/24/823,Assam,Jorhat,Malaria,9,0,,15-06-18,"Under
+Surveillance",
+4,2018.0,,,AS/LKM/2018/24/845,Assam,Lakhimpur,"Acute
+Diarrheal
+Diseases",49,0,,,"Under
+Surveillance",
+4,2018.0,,,AS/SNT/2018/24/846,Assam,"Sonitpur
+(Tejpur)",Measles,10,0,,,"Under
+Surveillance",
+4,2018.0,,,BH/MBN/2018/24/847,Bihar,Madhubani,Chickenpox,10,0,,,"Under
+Surveillance",
+4,2018.0,,,BH/MDH/2018/24/848,Bihar,Madhepura,"Suspected
+Measles",20,0,,,"Under
+Control",
+4,2018.0,,,CT/JAN/2018/24/849,Chhattisgarh,Janjgir,,16,0,,,"Under
+Surveillance","Cases of loose stools with vomiting reported from Village/SC
+Pakaria (Julan), PHC Nariyara. House to house survey done.
+Water sample sent for investigation (sample taken by PHE
+dept.). Health educatio"
+4,2018.0,,,BH/MNG/2018/34/1175,Bihar,Munger,"Acute
+Diarrheal
+Disease",16,0,,24-08-18,"Under
+Control",
+4,2018.0,,,MP/MNA/2018/34/1176,"Madhya
+Pradesh",Morena,Dengue,17,0,,23-08-18,"Under
+Control",
+4,2018.0,,,MP/MNA/2018/34/1177,"Madhya
+Pradesh",Morena,Cholera,6,0,,28-08-18,"Under
+Control",
+4,2018.0,,,MP/PNA/2018/34/1178,"Madhya
+Pradesh",Panna,"Acute
+Diarrheal
+Disease",13,0,,23-08-18,"Under
+Control",
+4,2018.0,,,MN/IMP/2018/34/1187,Manipur,West Imphal,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+4,2018.0,,,SK/GTK/2018/34/1188,Sikkim,East Sikkim,Dengue,42,0,,,"Under
+Control",
+4,2018.0,,,WB/MRS/2018/30/1114,West Bengal,Murshidabad,Dengue,651,0,,,"Under
+Surveillance",
+4,2018.0,,,HP/BLR/2018/25/870,"Himachal
+Pradesh",Bilaspur,Dengue,680,0,,,"Under
+Surveillance",
+4,2018.0,,,WB/PRL/2018/31/1133,West Bengal,Purulia,Dengue,651,0,,,"Under
+Control",
+4,2018.0,,,WB/MDW/2018/33/1169,West Bengal,"Paschim
+Medinipur",Dengue,1173,0,,,"Under
+Surveillance",
+4,2018.0,,,JH/WSI/2018/44/1413,Jharkhand,West Singhbhum,Chickenpox,13,0,,30-10-18,"Under
+Surveillance",
+4,2018.0,,,JH/WSI/2018/44/1414,Jharkhand,West Singhbhum,"Acute
+Diarrheal
+Disease",12,0,,02-11-18,"Under
+Surveillance",
+4,2018.0,,,JK/SHP/2018/44/1415,"Jammu And
+Kashmir",Shopian,"Viral Hepatitis
+A",10,0,,05-11-18,"Under
+Control",
+4,2018.0,,,AS/GLG/2018/44/1443,Assam,Golaghat,"Acute
+Diarrheal
+Disease",35,0,,,"Under
+Control",
+4,2018.0,,,RJ/JPR/2018/38/1274,Rajasthan,Jaipur,"Zika Virus
+Disease",159,0,,,"Under
+Control","First confirmed case of Zika virus from the State of
+Rajasthan (Jaipur) was reported on 21st September, 2018. A
+Central Team is investigating the outbreak of Zika virus
+disease in Jaipur. Out of 159 c"
+4,2018.0,,,"Maharashtra (Follow
+up of 1034 of wk 29)",Maharashtra,Gadchiroli,Malaria,114,1,,,"Under
+Surveillance","Cases reported from Village Gundurwahi, SC Maraknar,
+PHC Arewada, Block Bhamragad. District RRT
+investigated the outbreak. House to house fever survey
+done. 114 blood smears taken out of which 03 were"
+4,2018.0,,,"Punjab (Follow up of
+887 of week 25th)",Punjab,Ludhiana,"Acute
+Diarrheal
+Disease",79,2,,,"Under
+Control","Cases reported from Village Geeta Colony, Bharti Colony,
+Bahadhur Ke road, Sabji Mandi. District RRT investigated
+the outbreak. House to house survey done. Total Stool
+samples - 4, Positive -2 Water s"
+4,2018.0,,,"Rajasthan (follow up of
+1409 of week 43)",Rajasthan,Ganganagar,Dengue,126,4,,,"Under
+Surveillance","Cases reported from Village nai mandi, mahtab colony,
+Block Gharsana. District RRT investigated the outbreak.
+House to house survey done. Blood samples were taken
+from all febrile cases as per case de"
+5,2018.0,,,AP/GNT/2018/05/0098,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Disease",0,2,,05-02-18,"Under
+Surveillance","Cases reported from Village Anathavaram, PHC
+Tulluru, Mandal- Tulluru. District RRT
+investigated the outbreak. The outbreak was
+among 26 migrant workers after consuming
+improper cooked food consisting"
+5,2018.0,,,AR/ESN/2018/05/0099,"Arunachal
+Pradesh",Siang,"Suspected
+Mumps",0,0,,30-01-18,"Under
+Control","Cases reported from Village Tayak, Public
+English School, CHC Pangin. District RRT
+investigated the outbreak. House to house survey
+done. No new cases detected. All cases treated
+symptomatically. Heal"
+5,2018.0,,,CT/JAS/2018/05/0100,Chhatisgarh,Jashpur,"Food
+Poisoning",0,3,,30-01-18,"Under
+Control","Cases reported from Village/PHC Sahid and
+Block Bagicha. District RRT investigated the
+outbreak. House to house survey done. Stool and
+Blood report awaited. Health camp organized by
+Block RRT Team to "
+5,2018.0,,,AP/VKP/2018/05/0116,"Andhra
+Pradesh",Visakhapatnam,"Acute
+Diarrheal
+Disease",0,1,,,"Under
+Surveillance",
+5,2018.0,,,BH/BUX/2018/05/0117,Bihar,Buxar,Measles,0,0,,,"Under
+Surveillance",
+5,2018.0,,,BH/MBN/2018/05/0118,Bihar,Madhubani,Measles,0,0,,,"Under
+Control",
+5,2018.0,,,BH/NAW/2018/05/0119,Bihar,Nalanda,Chickenpox,0,0,,,"Under
+Control",
+5,2018.0,,,DL/DLN/2018/05/0120,Delhi,North Delhi,Measles,0,0,,,"Under
+Control",
+5,2018.0,,,GJ/DAN/2018/05/0121,Gujarat,Dangs,Measles,0,0,,,"Under
+Control",
+5,2018.0,,,KL/KOA/2018/05/0122,Kerala,Kollam,Influenza B,0,0,,,"Under
+Control",
+5,2018.0,,,KN/TUM/2018/05/0123,Karnataka,Tumkur,Influenza-B,0,0,,,"Under
+Surveillance",
+5,2018.0,,,KN/DVA/2018/05/0124,Karnataka,Davangere,"Suspected
+Chickenpox",0,0,,,"Under
+Surveillance",
+5,2018.0,,,MH/YVT/2018/05/0125,Maharashtra,Yavatma,"Suspected
+Chickenpox",0,0,,,"Under
+Surveillance",
+5,2018.0,,,MP/BAD/2018/05/0126,"Madhya
+Pradesh",Badwani,"Neonatal
+Tetanus??",0,4,,,"Under
+Control",
+5,2018.0,,,MP/BAD/2018/05/0127,"Madhya
+Pradesh",Badwani,Measles,0,0,,,"Under
+Control",
+5,2018.0,,,MP/BAD/2018/05/0128,"Madhya
+Pradesh",Badwani,Measles,0,0,,,"Under
+Control",
+5,2018.0,,,OR/BSR/2018/05/0129,Odisha,Balasore,Chickenpox,0,0,,,"Under
+Control",
+5,2018.0,,,RJ/ALW/2018/05/0130,Rajasthan,Alwar,Measles,0,1,,,"Under
+Control",
+5,2018.0,,,TN/DDG/2018/05/0132,Tamil Nadu,Dindigul,Chikungunya,0,0,,,"Under
+Surveillance",
+5,2018.0,,,UP/SMN/2018/05/0133,Uttar Pradesh,Amethi,Measles,0,0,,,"Under
+Surveillanc
+e",
+5,2018.0,,,AP/CTR/2018/25/864,"Andhra
+Pradesh",Chittor,"Food
+Poisoning",81,0,,24-06-18,"Under
+control",
+5,2018.0,,,AS/DHU/2018/25/865,Assam,Dibrugarh,Dengue,7,0,,19-06-18,"Under
+Surveillance",
+5,2018.0,,,AS/UAL/2018/25/866,Assam,Udalguri,Malaria,14,0,,22-06-18,"Under
+Control",
+5,2018.0,,,BH/ARW/2018/25/867,Bihar,Arwal,"Food
+Poisoning",33,0,,20-06-18,"Under
+Control",
+5,2018.0,,,AS/LKM/2018/25/892,Assam,Lakhimpur,Measles?,5,0,13-06-18,,"Under
+Control",
+5,2018.0,,,BH/BGS/2018/25/893,Bihar,Begusarai,Chickenpox,24,0,04-06-18,,"Under
+Control",
+5,2018.0,,,BH/MZP/2018/25/894,Bihar,Muzaffarpur,Measles?,23,0,07-06-18,,"Under
+Surveillance",
+5,2018.0,,,AP/SKA/2018/45/1461,"Andhra
+Pradesh",Srikakulam,"Acute
+Diarrheal
+Disease",36,0,,05-11-18,"Under
+Control",
+5,2018.0,,,BH/NAW/2018/45/1462,Bihar,Nawada,Measles,9,1,,10-11-18,"Under
+Surveillance",
+5,2018.0,,,KN/TUM/2018/45/1463,Karnataka,Tumkur,Malaria,21,0,,13-11-18,"Under
+Surveillance",
+5,2018.0,,,WB/BRB/2018/45/1468,West Bengal,Birbhum,Cholera?,49,0,,,"Under
+Control",
+5,2018.0,,,WB/NCP/2018/45/1469,West Bengal,"North24
+Parganas",Food Poisoning,542,0,,,"Under
+Control",
+5,2018.0,,,WB/NDA/2018/45/1236,West Bengal,Nadia,Dengue,479,0,,,"Under
+Surveillance","A total of 286 cases were reported from Villages
+Mathpara, Panchanantala, Malpara, Kulipara, SC
+Haripukuria, Fatepur, Block Haringhata during 36th
+week 2018. District RRT investigated the outbreak.
+Ho"
+6,2018.0,,,AP/EGD/2018/06/0134,"Andhra
+Pradesh",East Godavari,"Acute
+Diarrheal
+Disease",0,0,,06-02-17,"Under
+Control","Cases reported from Village Panduru, CHC
+Panduru Kakinada Rural Mandal. District RRT
+investigated the outbreak. House to house survey
+done. 04 Water samples collected sent to Dept. of
+Microbiology, RM"
+6,2018.0,,,AP/VKP/2018/06/0135,"Andhra
+Pradesh",Visakhapatnam,"Cutaneous
+Anthrax",0,0,,10-02-18,"Under
+Surveillance","Cases reported from Village Peddapakalu,PHC
+Tajangi of Chintapali Mandal. District RRT
+investigated the outbreak. House to house survey
+done. 01 blood sample collected at KGH,
+Visakhapatnam. Direct Sm"
+6,2018.0,,,AR/EKM/2018/06/0136,"Arunachal
+Pradesh",East Kameng,"Acute
+Diarrheal
+Disease",0,0,,08-02-18,"Under
+Surveillance","Cases reported from Village Fengche, SC
+Pampoli. District RRT investigated the outbreak.
+House to house survey done. All cases treated
+symptomatically. Health education given."
+6,2018.0,,,CT/RGR/2018/06/0137,Chhatisgarh,Raigarh,"Food
+Poisoning",0,0,,08-02-18,"Under
+Surveillance","Cases reported from Village Gerwani, SHC
+Gerwani, CHC Loing, PHC Bangursia. District
+RRT investigated the outbreak. House to house
+survey done. Health camp organized in the school
+and all cases treate"
+6,2018.0,,,,"Cases reported from Village Red Cross Camp
+(State Level) NMIET College Sijua, CHC:
+Mendhasa, Block: Bhubaneswar. District RRT
+investigated the outbreak. House to house survey
+done. 03 water samples collected and tested at
+SCBMCH, Cuttack (SRL), 1 was positive for
+E.Coli. All cases treated symptomatically. Health
+education given.",,,0,0,,,,
+6,2018.0,,,,"Cases reported from Village Gandhithirunallar,
+PHC Mettupalayam, SC Muthirayarpalayam,
+Block Oulgaret. District RRT investigated the
+outbreak. House to house survey done. Majority
+of cases were in 6-7 age group. No sample
+collected. IEC/BCC activities carried out.
+Affected persons managed through traditional
+methods, were kept under strict isolation. All
+cases treated symptomatically. Health education
+given.",,,0,0,,,,
+6,2018.0,,,AS/NCH/2018/06/0162,Assam,Dima Hasao,,0,0,,,"Under
+Control","Cases reported from Village Hajaichak, SC/PHC Mahur.
+District RRT investigated the outbreak. House to house survey
+done. 02 stool samples collected sent to NPSP Silchar, result
+awaited. Health educati"
+6,2018.0,,,BH/MBN/2018/06/0163,Bihar,Madhubani,Measles,0,0,,,"Under
+Surveillance",
+6,2018.0,,,BH/NAW/2018/06/0164,Bihar,Nawada,Measles,0,0,,,"Under
+Control",
+6,2018.0,,,CT/JAN/2018/06/0165,Chhatisgarh,Janjgir,Chickenpox,0,0,,,"Under
+Surveillance",
+6,2018.0,,,DL/STE/2018/06/0166,Delhi,South East,Measles,0,0,,,"Under
+Surveillance",
+6,2018.0,,,GJ/KUC/2018/06/0167,Gujarat,Kutch,Measles,0,0,,,"Under
+Control",
+6,2018.0,,,JH/ESI/2018/06/0168,Jharkhand,East Singhbhum,"Suspected
+Measles",0,0,,,"Under
+Surveillance",
+6,2018.0,,,KN/CKR/2018/06/0169,Karnataka,Chickaballapura,Fever,0,0,,,"Under
+Control",
+6,2018.0,,,KL/THI/2018/06/0170,Kerala,Trivandrum,Chickenpox,0,0,,,"Under
+Control",
+6,2018.0,,,KL/CHN/2018/06/0171,Kerela,Kannur,Dengue Fever,0,1,,,"Under
+Control",
+6,2018.0,,,MH/JLN/2018/06/0172,Maharashtra,Jalna,Chikunguniya,0,0,,,"Under
+Surveillance",
+6,2018.0,,,MH/SIN/2018/06/0173,Maharashtra,"Sindhudurg
+(Kudal)","Kyasanur
+Forest Disease",0,0,,,"Under
+Surveillance",
+6,2018.0,,,PN/PON/2018/06/0174,Puducherry,Puducherry,Scrub Typhus,0,0,,,"Under
+Surveillance",
+6,2018.0,,,RJ/NGR/2018/06/0175,Rajasthan,Nagaur,Measles,0,0,,,"Under
+Control",
+6,2018.0,,,TN/VEL/2018/06/0176,Tamil Nadu,Vellore,Chickenpox,0,0,,,,
+6,2018.0,,,UP/JLA/2018/06/0177,Uttar Pradesh,Jalaun,Measles,0,0,,,"Under
+Surveillance",
+6,2018.0,,,UP/JLA/2018/06/0178,Uttar Pradesh,Jalaun,Measles,0,0,,,"Under
+Surveillance",
+6,2018.0,,,AR/PPM/36/1225,"Arunachal
+Pradesh",Papumpare,"Japanese
+Encephalitis",5,0,,31-08-18,"Under
+Surveillance",
+6,2018.0,,,AR/TRP/36/1226,"Arunachal
+Pradesh",Tirap,Mumps,34,0,,03-09-18,"Under
+Control",
+6,2018.0,,,BH/MNG/36/1227,Bihar,Munger,"Acute
+Diarrheal
+Disease",85,0,,10-09-18,"Under
+Control",
+6,2018.0,,,GA/PNJ/36/1228,Goa,North Goa,"Viral Hepatitis
+A",13,0,,04-09-18,"Under
+Control",
+6,2018.0,,,"Follow up of 1168 of
+week no 33",West Bengal,"Paschim
+Medinipur",Dengue,1430,0,,,"Under
+Surveillance",
+6,2018.0,,,GJ/JNR/2018/46/1470,Gujarat,Jamnagar,Food Poisoning,24,0,,17-11-18,"Under
+control",
+6,2018.0,,,KN/GUL/2018/46/1471,Karnataka,Kalaburagi,Chikungunya,33,0,,17-11-18,"Under
+control",
+6,2018.0,,,KN/BEG/2018/46/1472,Karnataka,Belagavi,"Acute
+Diarrheal
+Disease",10,0,,17-11-18,"Under
+control",
+6,2018.0,,,KN/RCR/2018/46/1473,Karnataka,Raichur,Dengue,12,0,,17-11-18,"Under
+control",
+6,2018.0,,,GJ/JNR/2018/46/1485,Gujarat,Jamnagar,Measles,12,0,,,"Under
+control",
+6,2018.0,,,KN/BDR/2018/46/1486,Karnataka,Bidar,Mumps,8,0,,,"Under
+control",
+6,2018.0,,,KL/KTM/2018/46/1487,Kerala,Kottayam,Hepatitis A,8,0,,,"Under
+surveillance",
+6,2018.0,,,MH/NAG/2018/46/1488,Maharashtra,Nagpur,"Acute
+Diarrheal
+Disease",24,0,,,"Under
+Control",
+7,2018.0,,,"AP/CTR/2018/07/
+179","Andhra
+Pradesh",Chittoor,"Acute
+Diarrheal
+Disease",42,0,11-02-18,12-02-18,Under Control,"Cases reported from Marrimanu Street, SC
+Kuppam West, PHC Paipalem, Block Kuppam.
+District RRT investigated the outbreak. House to
+house survey done. 03 water samples collected
+and sent to District Pu"
+7,2018.0,,,"AR/EKM/2018/07
+/180","Arunachal
+Pradesh",East Kameng,"Suspected
+Measles",20,0,14-02-18,14-02-18,"Under
+Surveillance","Cases reported from Village Seppa, District RRT
+investigated the outbreak. House to house survey
+done. 05 blood samples collected; results
+awaited. All cases were less than 17 years. All
+cases treated"
+7,2018.0,,,"BH/NAW/2018/07
+/181",Bihar,Nawada,"Suspected
+Measles",12,0,15-02-18,17-02-18,Under Control,"Cases of fever with rash reported from Village
+Badi Dargah, PHC Sadar, Block Sadar. District
+RRT investigated the outbreak. House to house
+survey done. 03 blood samples collected and sent
+to PMCH Patn"
+7,2018.0,,,"JH/BOK/2018/07/
+182",Jharkhand,Bokaro,Measles,15,0,13-02-18,13-02-18,Under Control,"Cases reported from Village Navdiha, SC
+Banstora, Block Chandankyari. District RRT
+investigated the outbreak. House to house survey
+done. Out of 06 serum samples collected and sent
+for Institute of Se"
+7,2018.0,,,AS/DHE/2018/27/948,Assam,Dhemaji,"Japanese
+Encephalitis",1,1,,04-07-18,"Under
+Control",
+7,2018.0,,,AS/JRT/2018/27/949,Assam,Jorhat,"Japanese
+Encephalitis",2,1,,03-07-18,"Under
+Control",
+7,2018.0,,,AS/MAR/2018/27/950,Assam,Marigaon,"Japanese
+Encephalitis",1,1,,04-07-18,"Under
+Surveillance",
+7,2018.0,,,BH/NAW/2018/27/973,Bihar,Nawada,"Neonatal
+Tetanus",1,0,,,"Under
+Surveillance",
+7,2018.0,,,BH/PAC/2018/27/974,Bihar,"Weast
+Champaran
+(Bettiah)",Measles,12,0,,,"Under
+Surveillance",
+7,2018.0,,,CH/CHD/2018/37/1238,Chandigarh,Chandigarh,Dengue,18,0,,19-09-18,"Under
+Surveillance",
+7,2018.0,,,HR/KUK/2018/37/1239,Haryana,Kurukshetra,"Acute
+Diarrheal
+Disease",20,0,,14-09-18,"Under
+Surveillance",
+7,2018.0,,,JK/ESI/2018/37/1240,Jharkhand,East Singhbhum,Chickenpox,19,0,,10-09-18,"Under
+Surveillance",
+7,2018.0,,,Follow up of 36th week,West Bengal,Nadia,Dengue,419,0,,,08-09-18,
+7,2018.0,,,CT/RGR/2018/47/1501,Chhattisgarh,Raigarh,Food Poisoning,37,0,,20-11-18,"Under
+Control",
+7,2018.0,,,KN/DKK/2018/47/1502,Karnataka,"Dakshina
+Kannada","Influenza A
+H3N2",23,0,,24-11-18,"Under
+Control",
+7,2018.0,,,KN/TUM/2018/47/1503,Karnataka,Tumkur,Food Poisoning,21,0,,22-11-18,"Under
+Control",
+7,2018.0,,,MH/KOP/2018/47/1511,Maharashtra,Kolhapur,"Suspected
+Typhoid",79,0,,,"Under
+Surveillance",
+7,2018.0,,,MH/KOP/2018/47/1512,Maharashtra,Kolhapur,"Acute
+Diarrheal
+Disease",71,0,,,"Under
+Control",
+7,2018.0,,,MH/NAG/2018/47/1513,Maharashtra,"Nagpur &
+several Districts",Scrub Typhus,63,6,,,"Under
+Control",
+8,2018.0,,,AP/KUR/2018/08/0207,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Diseases",27,0,21-02-18,22-02-18,"Under
+Surveillance","Cases reported from Village Thuggali, SC/PHC/Block
+Thuggali. District RRT investigated the outbreak.
+House to house survey done. Contamination of well
+water and improper maintenance of overhead tanks
+"
+8,2018.0,,,AS/LKM/2018/08/0208,Assam,Lakhimpur,"Suspected
+Food
+Poisoning",25,0,15-02-18,19-02-18,"Under
+Surveillance","Cases reported from Village Jaeahar Navodaya
+Vidyalaya, PHC Bihpuria Affected. District RRT
+investigated the outbreak. Cases complained of fever,
+vomiting, abdominal pain and diarrhea. 05 rectal
+swabs"
+8,2018.0,,,BH/NAW/2018/08/0209,Bihar,Nawada,"Suspected
+Measles",13,0,19-02-18,22-02-18,"Under
+Surveillance","Cases reported from Village chorwar. PHC Roah,
+Block Roah. District RRT investigated the outbreak.
+House to house survey done. Cases complained of
+fever, inflamed eyes, runny nose & red blochy skin
+ra"
+8,2018.0,,,AS/DAR/2018/08/236,Assam,"Darrang
+(Mangaldoi)","Suspected
+Food
+Poisoning",103,0,05-02-18,,"Under
+Control","Cases reported from Village Patharighat, SC Bhuyan Chuburi, PHC
+Chengapara. District RRT investigated the outbreak. House to house
+survey done. Cases complained of vomiting, abdominal pain, diarrhea
+a"
+8,2018.0,,,BH/MBN/2018/08/0237,Bihar,Madhubani,"Provisional
+Chickenpox
+Under
+Surveillance",2,0,,,,
+8,2018.0,,,AS/DHE/2018/28/986,Assam,Dhemaji,"Japanese
+Encephalitis",1,1,,13-07-18,"Under
+Surveillance",
+8,2018.0,,,CT/BMA/2018/28/987,Chhattisgarh,Bemetara,DVD,30,0,,13-07-18,"Under
+Control",
+8,2018.0,,,DN/DNH/2018/28/988,"Dadra And
+Nagar Haveli","Dadra And
+Nagar Haveli",Cholera,3,0,,13-07-18,"Under
+Surveillance",
+8,2018.0,,,AS/JRT /2018/28/1020,Assam,Jorhat,"Japanese
+Encephalitis",1,1,,,"Under
+Surveillance",
+8,2018.0,,,AS/LKM/2018/28/1021,Assam,Lakhimpur,Fever,28,0,,,"Under
+Surveillance",
+8,2018.0,,,AS/TIN/2018/28/1022,Assam,Tinsukia,"Japanese
+Encephalitis",1,1,,,"Under
+Surveillance",
+8,2018.0,,,MH/NAS/2018/27/961,Maharashtra,Nashik,Gastroenteritis,186,0,,,"Under
+Surveillance",
+8,2018.0,,,HP/BLR/2018/25/870,"Himachal
+Pradesh",Bilaspur,Dengue,341,0,,,"Under
+Surveillance",
+8,2018.0,,,AP/PRA/2018/38/1257,"Andhra
+Pradesh",Prakasam,"Acute
+Diarrheal
+Disease",35,0,,17-09-18,"Under
+Control",
+8,2018.0,,,AP/VKP/2018/38/1258,"Andhra
+Pradesh",Visakhapatnam,Food Poisoning,56,0,,22-09-18,"Under
+Control",
+8,2018.0,,,AS/LKM/2018/38/1259,Assam,Lakhimpur,Food Poisoning,89,0,,19-09-18,"Under
+Control",
+8,2018.0,,,CT/BMA/2018/38/1277,Chhattisgarh,Bemetara,"Acute
+Diarrheal
+Disease",107,0,,,"Under
+Control",
+8,2018.0,,,CT/JAS/2018/38/1278,Chhattisgarh,Jashpur,"Acute
+Diarrheal
+Disease",14,0,,,"Under
+Control",
+8,2018.0,,,DL/DLN/2018/38/1279,Delhi,North Delhi,Dengue,48,0,,,"Under
+Control",
+8,2018.0,,,JK/ANG/2018/38/1280,"Jammu And
+Kashmir",Anantnag,,12,0,,,"Under
+Control",
+8,2018.0,,,JK/BNP/2018/38/1281,"Jammu And
+Kashmir",Bandipora,Mumps?,11,0,,,"Under
+Control",
+8,2018.0,,,AS/KMR/2018/48/1518,Assam,Kamrup,Food Poisoning,64,0,,27-11-18,"Under
+Control",
+8,2018.0,,,BH/NAW/2018/48/1519,Bihar,Nawada,Chickenpox,18,0,,30-11-18,"Under
+Control",
+8,2018.0,,,GJ/AVL/2018/48/1520,Gujarat,Arvalli,Food Poisoning,36,0,,02-12-18,"Under
+Control",
+8,2018.0,,,JH/GDA/2018/48/1521,Jharkhand,Godda,Dengue?,16,0,,02-12-18,"Under
+Control",
+8,2018.0,,,KN/DVA/2018/48/1522,Karnataka,Davangere,Chickenpox,14,0,,29-11-18,"Under
+Control",
+8,2018.0,,,AS/DBG/2018/48/1531,Assam,Dibrugarh,Chickenpox,20,0,,,"Under
+Control",
+8,2018.0,,,AS/UAL/2018/48/1532,Assam,Udalguri,Food Poisoning,17,0,,,"Under
+Control",
+8,2018.0,,,BH/MZP/2018/48/1533,Bihar,Muzaffarpur,Dengue,47,0,,,"Under
+Control",
+8,2018.0,,,JH/ESI/2018/48/1534,Jharkhand,East Singhbhum,Measles?,7,0,,,"Under
+Control",
+8,2018.0,,,KL/ALP/2018/48/1535,Kerala,Alappuzha,Chickenpox,15,0,,,"Under
+Control",
+9,2018.0,,,AP/GNT/2018/09/0246,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Disease",168,0,,04-03-18,"Under
+Surveillance","Cases reported from urban area of Guntur.
+District RRT investigated the outbreak. House to
+house survey done. Pipeline leakage were
+observed in the community. 5 water samples
+collected for bacteriolog"
+9,2018.0,,,AP/VKP/2018/09/0247,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",84,0,,04-03-18,"Under
+Control","Cases reported from a residential school in
+Adavivaram – 2. District RRT investigated the
+outbreak. House to house survey done. All the
+cases consumed chicken curry at lunch and
+presented symptoms wit"
+9,2018.0,,,CT/DUR/2018/09/0248,Chhatisgarh,Durg,Chickenpox,13,0,,01-03-18,"Under
+Control","Cases reported from Village Belhari, PHC
+Ranitarai, Block Paran. District RRT investigated
+the outbreak. House to house survey done. Health
+camp organized. All cases treated
+symptomatically. Health ed"
+9,2018.0,,,GJ/AND/2018/09/0249,Gujarat,Anand,Enteric fever?,22,0,,28-02-18,"Under
+Surveillance","Cases reported from UHC/Block Borsad. District
+RRT investigated the outbreak. House to house
+survey done. Pipeline leakages were observed in
+the community. Out of 10 blood samples
+collected and tested"
+9,2018.0,,,,"Cases reported from Kasturaba Gandhi Balika
+Vidyalaya, SC Hatibari, Block Sukinda. District
+RRT investigated the outbreak. House to house
+survey done. All the cases consumed rice with
+water (Pakhala) as breakfast and presented
+symptoms of loose motion and vomiting. 2 water
+samples collected from drinking water source and
+tested (H2S strip) were found potable. All cases
+treated symptomatically. Health education given
+regarding use of boiled and cooled water for
+drinking purposes; hand hygiene practices was
+imparted and ORS packets were distributed.",,,0,0,,,,
+9,2018.0,,,BH/NLD/2018/09/0262,Bihar,Nalanda,Chickenpox,12,0,,,"Under
+Control",
+9,2018.0,,,GJ/MRB/2018/09/0263,Gujarat,Morbi,"Measles &
+Rubella",6,0,,,"Under
+Control",
+9,2018.0,,,GJ/RJK/2018/09/0264,Gujarat,Rajkot,"Measles &
+Rubella",10,0,,,"Under
+Control",
+9,2018.0,,,KN/TUM/2018/09/0265,Karnataka,Tumkur,Chickenpox,14,0,,,"Under
+Control",
+9,2018.0,,,KL/WYN/2018/09/0266,Kerala,Wayanad,Chickenpox,18,0,,,"Under
+Control",
+9,2018.0,,,KL/TRC/2018/09/0267,Kerala,Thrissur,Measles,14,0,,,"Under
+Control",
+9,2018.0,,,OR/KHU/2018/09/0268,Odisha,Khurda,Measles,10,0,,,"Under
+Surveillance",
+9,2018.0,,,TN/VIL/2018/09/0269,Tamil Nadu,Villupuram,Chikunugya,39,0,,,"Under
+Surveillance",
+9,2018.0,,,UP/PRT/2018/09/0270,Uttar Pradesh,Pratapgarh,Measles,7,0,,,"Under
+Control",
+9,2018.0,,,BH/MZP/2018/39/1285,Bihar,Muzaffarpur,Dengue?,10,0,,28-09-18,"Under
+Surveillance",
+9,2018.0,,,HR/KUK/2018/39/1286,Haryana,Kurukshetra,"Acute
+Diarrheal
+Disease",11,0,,25-09-18,"Under
+Control",
+9,2018.0,,,KN/BGK/2018/39/1287,Karnataka,Bagalkot,"Acute
+Diarrheal
+Disease",38,0,,29-09-18,"Under
+Control",
+9,2018.0,,,AS/BPT/2018/39/1294,Assam,Barpeta,"Acute
+Diarrheal
+Disease",32,0,,,"Under
+Control",
+9,2018.0,,,AS/CCR/2018/39/1295,Assam,Cachar,"Japanese
+Encephalitis",5,0,,,"Under
+Control",
+9,2018.0,,,AS/DHE/2018/39/1296,Assam,Dhemaji,Food Poisoning,128,0,,,"Under
+Control",
+9,2018.0,,,RJ/JPR/2018/38/1274,Rajasthan,Jaipur,"Zika Virus
+Disease",8,0,,,"Under
+Surveillance",
+9,2018.0,,,BH/ARA/2018/49/1542,Bihar,Araria,Measles,19,0,,07-12-18,"Under
+Surveillance",
+9,2018.0,,,DN/DNH/2018/49/1543,"Dadra And
+Nagar Haveli","Dadra & Nagar
+Haveli",Chickenpox,12,0,,03-12-18,"Under
+Surveillance",
+9,2018.0,,,GJ/PAT/2018/49/1544,Gujarat,Patan,"Viral
+Hepatitis??",9,0,,08-12-18,"Under
+Surveillance",
+9,2018.0,,,GJ/SBK/2018/49/1545,Gujarat,Sabarkantha,Viral Hepatitis,48,0,,08-12-18,"Under
+Surveillance",
+9,2018.0,,,AS/BPT/2018/49/1552,Assam,Barpeta,"Acute
+Diarrheal
+Disease",14,0,,,"Under
+Surveillance",
+9,2018.0,,,AP/SKA/2018/45/1461,"Andhra
+Pradesh",Srikakulam,"Acute
+Diarrheal
+Disease",39,0,,,"Under
+Control","Cases reported from Village Sankili, PHC R.Amadala
+Valasa. District RRT investigated the outbreak. House to
+house survey done. 4 Water Samples Collected by RWS
+Dept. 2 Stool Samples collected and sent"
+10,2018.0,,,AP/PRA/2018/10/271,"Andhra
+Pradesh",Prakasam,"Food
+Poisoning",60,0,,10-03-18,"Under
+Control","Cases of diarrhoea reported from Village
+Makkenavari Palem, PHC Santhamagulur
+Mandal, Santhamagulur. District RRT
+investigated the outbreak. House to house
+survey done. Cases consumed food in a
+marria"
+10,2018.0,,,BH/PAC/2018/10/272,Bihar,"West
+Champaran",Measles,6,0,,11-03-18,"Under
+control","Cases of fever with rash reported from Village
+Muradih Tand, SC Muradih, PHC Piprasi.
+District RRT investigated the outbreak. House
+to house survey done. 5 blood samples sent to
+Microbiology Dept, PMC"
+10,2018.0,,,GJ/BNS/2018/10/273,Gujarat,Banaskantha,"Acute
+Diarrheal
+Diseases",23,0,,07-03-18,"Under
+Control","Cases reported from Villages Gayatri Nagar,
+Vedancha, Block Palanpur. District RRT
+investigated the outbreak. House to house
+survey done. Pipeline leakages were observed
+in the community. 02 water and"
+10,2018.0,,,AS/DBG/2018/10/295,Assam,Dibrugarh,"Japanese
+Encephalitis",21,3,,,"Under
+Surveillance",
+10,2018.0,,,BH/JAH/2018/10/296,Bihar,Jahanabad,Chickenpox,29,0,,,"Under
+Control",
+10,2018.0,,,KL/WYN/2018/10/297,Kerala,Wyanad,Chickenpox,18,0,,,"Under
+Control",
+10,2018.0,,,KL/TRC/2018/10/298,Kerala,Thrissur,Chikungunya,30,0,,,"Under
+Control",
+10,2018.0,,,MH/AMN/2018/10/299,Maharashtra,Ahmednagar,Measles,11,0,,,"Under
+Surveillance",
+10,2018.0,,,MH/NAS/2018/10/300,Maharashtra,Nashik,Dengue?,4,1,,,"Under
+Control",
+10,2018.0,,,UP/BJN/2018/10/301,Uttar Pradesh,Bijnor,Measles,15,0,,,"Under
+Surveillance",
+10,2018.0,,,UP/JLA/2018/10/302,Uttar Pradesh,Jalaun,Measles,24,0,,,"Under
+Surveillance",
+10,2018.0,,,UP/SHJ/2018/10/303,Uttar Pradesh,Shahjahnpur,Measles,12,1,,,"Under
+Surveillance",
+11,2018.0,,,AP/KRS/2018/11/304,"Andhra
+Pradesh",Krishna,"Food
+Poisoning",21,0,,14-03-18,"Under
+Control","Cases reported from SRR & CVR Govt.
+Degree College (Social Welfare Residential
+Degree College, Girls hostel) Gunadala,
+Vijayawada. District RRT investigated the
+outbreak. House to house survey done. C"
+11,2018.0,,,AS/JRT/2018/11/305,Assam,Jorhat,Cholera,19,0,,16-03-18,"Under
+Control","Cases reported from Titabor BPHC, CHC
+Borhulla Tea estate. District RRT investigated
+the outbreak. House to house survey done.
+Age group (yrs) No of cases
+0-5 5
+6-15 3
+16-35 8
+36-50 3
+The community co"
+11,2018.0,,,AP/EGD/2018/11/325,"Andhra
+Pradesh",East Godavari,Food Poisoning,35,1,,,"Under
+Control",
+11,2018.0,,,BH/NAW/2018/11/326,Bihar,Nawada,Chickenpox,14,0,,,,
+11,2018.0,,,GJ/MRB/2018/11/327,Gujarat,Morbi,Measles?,19,0,,,"Under
+Control",
+11,2018.0,,,JK/RAI/2018/11/328,"Jammu And
+Kashmir",Reasi,Diphtheria,4,1,,,"Under
+Surveillance",
+11,2018.0,,,JK/RAI/2018/11/329,"Jammu And
+Kashmir",Reasi,Measles,3,1,,,"Under
+Control",
+11,2018.0,,,JH/CHA/2018/11/330,Jharkhand,Chatra,Chickenpox,10,0,,,"Under
+Control",
+11,2018.0,,,KN/BEL/2018/11/331,Karnataka,Ballari,"Acute Diarrheal
+Disease",23,0,,,"Under
+Control",
+11,2018.0,,,KN/TUM/2018/11/332,Karnataka,Tumkur,Fever,31,0,,,"Under
+Surveillance",
+11,2018.0,,,MH/JLN/2018/11/333,Maharashtra,Jalna,Measles?,12,0,,,"Under
+Surveillance",
+11,2018.0,,,MH/JLN/2018/11/334,Maharashtra,Jalna,Measles?,6,0,,,"Under
+Control",
+11,2018.0,,,MH/JLN/2018/11/335,Maharashtra,Jalna,Measles?,9,0,,,"Under
+Control",
+11,2018.0,,,OR/KHU/2018/11/336,Odisha,Khurda,Chickenpox,14,0,,,"Under
+Control",
+11,2018.0,,,TR/NRT/2018/11/337,Tripura,North Tripura,"Acute Diarrheal
+Disease",9,0,,,"Under
+Control",
+11,2018.0,,,TR/AGT/2018/11/338,Tripura,West Tripura,Chickenpox,15,0,,,,
+11,2018.0,,,UP/PRT/2018/11/339,Uttar Pradesh,Pratapgarh,Measles?,23,0,,,"Under
+Surveillance",
+11,2018.0,,,WB/MLD/2018/11/340,West Bengal,Malda,Measles,33,0,,,"Under
+Control",
+12,2018.0,,,,"Cases reported from Village Mai Bhago
+Ayurveda College. District RRT investigated
+the outbreak. 05 food samples (Atta, dahi,
+boiled potato, haldi and rice) collected and
+sent to food and chemical lab Kharar; result
+awaited. 05 water samples sent to State Public
+Health Lab, Chandigarh were found potable.
+Health camp organized in the school and all
+cases treated symptomatically. Health
+education given.",,,0,0,,,,
+13,2018.0,,,AP/GNT/2018/13/369,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Disease",21,0,,29-03-18,"Under
+Control","Cases of vomiting with loose stools reported
+from Village Gowdapalem, District RRT
+investigated the outbreak. House to house
+survey done. Possible cause of outbreak was
+food and drink consumed (Annada"
+13,2018.0,,,AP/CDP/2018/13/370,"Andhra
+Pradesh",Cuddapah,Chickenpox,16,0,,28-03-18,"Under
+Control","Cases of fever with rash reported from S.B.I.
+Colony, Dorasanipalli, SC, Kamanuru, PHC
+Proddaturu Mandal. Block Dorasanipalli.
+District RRT investigated the outbreak. House
+to house survey done. Medic"
+13,2018.0,,,AP/CDP/2018/13/371,"Andhra
+Pradesh",Cuddapah,"Acute
+Diarrheal
+Diseases",25,0,,01-04-18,"Under
+Control","Cases of diarrhea reported from Village
+Obanapalli SC Settigunta PHC, Rly.Kodur
+Mandal,Block O.Kothapalli. District RRT
+investigated the outbreak. House to house
+survey done. This outbreak was probabl"
+13,2018.0,,,AR/DVL/2018/13/396,"Arunachal
+Pradesh",Dibang Valley,"Acute Diarrheal
+Disease",30,0,,,"Under
+Control",
+13,2018.0,,,BH/JAH/2018/13/397,Bihar,Jahanabad,"Provisional
+Chickenpox",17,0,,,"Under
+Surveillance",
+13,2018.0,,,BH/SHS/2018/13/398,Bihar,Sheohar,Chickenpox?,11,0,,,"Under
+Surveillance",
+13,2018.0,,,KN/TUM/2018/13/399,Karnataka,Tumkur,Chickenpox?,12,0,,,"Under
+Surveillance",
+13,2018.0,,,JH/DHN/2018/13/400,Jharkhand,Dhanbad,Measles?,25,0,,,,
+13,2018.0,,,MH/BNR/2018/13/401,Maharashtra,Bhandara,"Japanese
+Encephalitis",4,0,,,"Under
+Control",
+13,2018.0,,,MH/JLN/2018/13/402,Maharashtra,Jalna,Measles,9,0,,,"Under
+Surveillance",
+13,2018.0,,,MH/JLN/2018/13/403,Maharashtra,Jalna,Measles?,111,0,,,"Under
+Surveillance",
+13,2018.0,,,MH/JLN/2018/13/404,Maharashtra,Jalna,Measles,12,0,,,"Under
+Surveillance",
+13,2018.0,,,RJ/JSM/2018/13/406,Rajasthan,Jaisalmer,Measles,23,0,,,"Under
+Control",
+13,2018.0,,,TN/VEL/2018/13/407,Tamil Nadu,Vellore,Chickenpox,17,0,,,"Under
+Surveillance",
+13,2018.0,,,UP/JLA/2018/13/408,Uttar Pradesh,Jalaun,Measles?,29,0,,,"Under
+Surveillance",
+13,2018.0,,,UP/MRT/2018/13/409,Uttar Pradesh,Meerut,Measles?,6,0,,,"Under
+Control",
+14,2018.0,,,AP/CDP/2018/14/410,"Andhra
+Pradesh",Cuddapah,"Food
+Poisoning",25,0,,06-04-18,"Under
+Control","Cases reported from Village O.Kothapalli, SC
+Obanapalli, PHC Settigunta, Block Kodur.
+District RRT investigated the outbreak. All
+cases consumed food on religious occasion (Sri
+Ramnavmi) and presented"
+14,2018.0,,,AP/GNT/2018/14/411,"Andhra
+Pradesh",Guntur,"Food
+Poisoning",137,0,,07-04-18,"Under
+Control","Cases reported from several Villages Kotha
+Nagireddypalli, Patha Nagireddypalli,
+Lingamukkapalli & Thangirala, PHC
+Nuzendla. District RRT investigated the
+outbreak. Active search of cases done. Cases
+"
+14,2018.0,,,AP/KRS/2018/14/412,"Andhra
+Pradesh",Krishna,"Acute
+Diarrheal
+Disease",28,0,,08-04-18,"Under
+Control","Cases reported from Village Pydurupadu, PHC
+Kondapalli, Block Vijayawada Rural. District
+RRT investigated the outbreak. Pipeline
+leakages were observed in the community. 02
+water samples collected and"
+14,2018.0,,,AS/DHU/2018/14/413,Assam,Dhubri,"Food
+Poisoning",14,0,,07-04-18,"Under
+Control","Cases reported from a school in Village
+Koimari Part 5, SC Kathalituli, PHC Halakura.
+District RRT investigated the outbreak. House
+to house survey done. All the children
+consumed food (mid-day meal) "
+14,2018.0,,,BH/MBN/2018/14/432,Bihar,Madhubani,Measles?,13,0,,,"Under
+Surveillance",
+14,2018.0,,,BH/MBN/2018/14/433,Bihar,Madhubani,Measles?,10,0,,,"Under
+Control",
+14,2018.0,,,BH/MBN/2018/14/434,Bihar,Madhubani,Chickenpox,31,0,,,"Under
+Surveillance",
+14,2018.0,,,BH/NLD/2018/14/435,Bihar,Nalanda,Food Poisoning,60,0,,,"Under
+Control",
+14,2018.0,,,BH/SMP/2018/14/436,Bihar,Samastipur,Chickenpox,55,0,,,,
+14,2018.0,,,BH/SMP/2018/14/437,Bihar,Samastipur,Chickenpox,15,0,,,"Under
+Control",
+14,2018.0,,,BH/SMP/2018/14/438,Bihar,Samastipur,Chickenpox,19,0,,,"Under
+Control",
+14,2018.0,,,BH/VSH/2018/14/439,Bihar,Vaishali,Chickenpox,42,0,,,"Under
+Surveillance",
+14,2018.0,,,JH/JAT/2018/14/440,Jharkhand,Jamtara,Chickenpox,62,0,,,"Under
+Surveillance",
+14,2018.0,,,KN/TUM/2018/14/441,Karnataka,Tumkur,"Acute Diarrheal
+Disease",13,0,,,"Under
+Control",
+14,2018.0,,,KL/KOZ/2018/14/442,Kerala,Kozhikode,Viral Hepatitis?,55,0,,,"Under
+Control",
+14,2018.0,,,KL/TRC/2018/14/443,Kerala,Thrissur,Viral Hepatitis?,23,0,,,"Under
+Surveillance",
+14,2018.0,,,KL/CNR/2018/14/444,Kerala,Kannur,"Viral Hepatitis
+A",60,0,,,"Under
+Surveillance",
+14,2018.0,,,MH/HIN/2018/14/445,Maharashtra,Hingoli,Dengue,17,0,,,"Under
+Control",
+14,2018.0,,,KL/NAS/2018/14/446,Maharashtra,Nashik,Measles?,8,0,,,"Under
+Control",
+14,2018.0,,,MP/NIM/2018/14/447,"Madhya
+Pradesh",Nimach,Measles,14,0,,,"Under
+Control",
+14,2018.0,,,UP/KSN/2018/14/448,Uttar Pradesh,Khushi Nagar,Measles?,12,0,,,"Under
+Surveillance",
+14,2018.0,,,UP/SMN/2018/14/449,Uttar Pradesh,Amethi,Measles?,19,0,,,"Under
+Surveillance",
+14,2018.0,,,UP/SMN/2018/14/450,Uttar Pradesh,Amethi,Measles?,27,0,,,"Under
+Surveillance",
+16,2018.0,,,BH/GPG/2018/16/491,Bihar,Gopalganj,Measles?,62,0,,17-04-18,"Under
+Surveillance","Cases reported from Village Dularpur, SC
+Maglahi, PHC/Block Phulwariya. District RRT
+investigated the outbreak. House to house
+survey done. Affected cases were in the age
+group 3 months to 29yrs. 5 bl"
+16,2018.0,,,BH/NAW/2018/16/492,Bihar,Nawada,Chickenpox,11,0,,21-04-18,"Under
+Control","Cases reported from Village Bhagalpur, SC
+Bikku, PHC/Block Nardigunj. District RRT
+investigated the outbreak. House to house
+survey done. Affected cases were less than
+20yrs of age. All cases treated
+"
+16,2018.0,,,GJ/RJK/2018/16/493,Gujarat,Rajkot,Measles?,7,0,,20-04-18,"Under
+Control","Cases reported from Village Bharvad vas of
+Gauridad, SC Gauridad, PHC Sanosara, Block
+Rajkot. District RRT investigated the outbreak.
+House to house survey done. 5 blood samples
+and 2 urine samples we"
+16,2018.0,,,JH/DHN/2018/16/494,Jharkhand,Dhanbad,Measles?,14,0,,21-04-18,"Under
+Surveillance","Cases of fever with rash reported from Village
+Dhobni, CHC-Dhanbad. District RRT
+investigated the outbreak. House to house
+survey done. Out of 5 blood samples collected;
+result awaited. Vitamin A supp"
+16,2018.0,,,BH/GPG/2018/16/515,Bihar,Gopalganj,Chickenpox,16,0,,,"Under
+Control","Cases reported from Village Tola Ranipur, SC Amwa,
+PHC/Block Katiya. District RRT investigated the outbreak.
+House to house survey done. Affected cases were in the age
+group 3 to 14yrs. All cases trea"
+17,2018.0,,,AP/VKP/2018/17/538,"Andhra
+Pradesh",Visakhapatnam,"Suspected
+Cutaneous
+Anthrax",19,0,,24-04-18,"Under
+Surveillance","Cases reported from Village PHC R.V. Nagar,
+Chintapalli Mandal. Madem colony village,
+G.K. Veedhi PHC & Mandal Gengigedda.
+District RRT investigated the outbreak. House
+to house survey done. Direct sm"
+17,2018.0,,,CT/BBR/2018/17/539,Chhatisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",81,0,,25-04-18,"Under
+Control","Cases of loose stools with vomiting reported
+from Village Katgi mahamayapara, PHC Katgi,
+Block Kasdol. District RRT investigated the
+outbreak. House to house survey done. Health
+camp organized in the "
+17,2018.0,,,GJ/DAH/2018/17/540,Gujarat,Dahod,"Acute
+Diarrheal
+Disease",23,0,,25-04-18,"Under
+Control","Cases reported from Village Akshardham
+Society, Sahkarnagar Area, Dahod Urban.
+District RRT investigated the outbreak. House
+to house survey done. Outbreak occurred
+probably due to consumption of cont"
+17,2018.0,,,AS/GLP/2018/17/570,Assam,Goalpara,Measles??,7,0,,,"Under
+Surveillance","Cases of fever with rash reported from Village Simlabari, SC
+Nil, PHC Ambari, Block Rangjul. District RRT investigated
+the outbreak. House to house survey done. Cases were from
+0-10 yrs of age. Only 3"
+19,2018.0,,,BH/MZP/2018/19/626,Bihar,Muzaffarpur,Measles,26,0,,11-05-18,"Under
+Control","Cases of fever with rash reported from
+Village/SC Bajitpur, PHC/Block Bochahan.
+District RRT investigated the outbreak. House
+to house survey done. Low socio-economic
+conditions and poor sanitary cond"
+19,2018.0,,,GJ/PO/2018/19/627,Gujarat,Porbandar,Measles,6,0,,08-05-18,"Under
+Surveillance","Cases of fever with rash reported from Village
+Shrimalki Nes area, SC Satvirda Nes, Block
+Ranavav. District RRT investigated the
+outbreak. House to house survey done. Cases
+were not vaccinated for mea"
+19,2018.0,,,HR/PNP/2018/19/628,Haryana,Panipat,Measles,10,0,,16-05-18,"Under
+Control","Cases of fever with rash reported from Village
+Urlana Kalan, PHC Seenkh, CHC Ahar.
+District RRT investigated the outbreak. House
+to house survey done. 05 serum samples sent to
+NCDC Delhi; result await"
+19,2018.0,,,AS/DHE/2018/19/644,Assam,Dhemaji,"Suspected
+Chickenpox",15,0,,,"Under
+Control","Cases of fever with rash reported from Village No. 2
+Adikalia, SC Adikalia, PHC Lakhipathar, Block Dhemaji.
+District RRT investigated the outbreak. House to house
+survey done. 03 samples were sent to "
+19,2018.0,,,AS/GLP/2018/19/645,Assam,Goalpara,Chickenpox,10,0,,,"Under
+Surveillance","Cases of fever with rash reported from Children Home, an
+NGO in Village Shanti Nagar, P.O: Baladmari, SC Nil, PHC
+Urban Health, Block Goalpara Urban. District RRT
+investigated the outbreak. 03 blood s"
+20,2018.0,,,AS/NLB/2018/20/653,Assam,Nalbari,"Acute
+Diarrheal
+Diseases",8,0,,19-05-18,"Under
+Surveillance","Cases reported from Village Balikaria, SC
+Lokhopur, PHC Chamata, BPHC Chamata.
+District RRT investigated the outbreak. House
+to house survey done. 03 Drinking water and
+01 stool samples sent to DPHL N"
+20,2018.0,,,AS/SNT/2018/20/654,Assam,Sonitpur,Typhoid,9,0,,17-05-18,"Under
+Surveillance","Cases reported from Village Bhutpara,
+Alisinga, Ward No-1, Balisia, SC Polashbosti,
+Mijibari, Balisia, CHC/PHC Dhekiajuli.
+District RRT investigated the outbreak. House
+to house survey done. 12 Water "
+20,2018.0,,,AS/UAL/2018/20/655,Assam,Udalguri,Chicken Pox,17,0,,17-05-18,"Under
+Surveillance","Cases of fever with rash reported from Village
+Phuhurabari, & Khusurabarii, PHC Udalguri,
+SC Batabarii. District RRT investigated the
+outbreak. House to house survey done. 08
+serum samples sent to DPH"
+20,2018.0,,,BH/MZP/2018/20/656,Bihar,Muzaffarpur,Chickenpox,24,0,,19-05-18,"Under
+Control","Cases of fever with rash reported from Village
+Rasulpur, Rupwara & Khalilpu. SC Bhatauna,
+Repura & Borwara, PHC/Block Marwan.
+District RRT investigated the outbreak. House
+to house survey done. All ca"
+20,2018.0,,,BH/SUP/2018/20/657,Bihar,Supaul,Measles,6,0,,20-05-18,"Under
+Control","Cases of fever with rash reported from Village
+Islampur, Ward No.-18. Sadar Block, Supaul.
+District RRT investigated the outbreak. House
+to house survey done. All cases treated
+symptomatically. Health"
+20,2018.0,,,,"Cases of vomiting with loose stools reported
+from Village Taliudar (Kuliapada), SC
+Taliudar, PHC Kushang, Block Loisingha.
+District RRT investigated the outbreak. House
+to house survey done. Outbreak was possibly
+due to consumption of mela prasad. Food
+(PRASAD) samples taken by Food Safety
+Officer, Balangir. 02 Water Samples sent to
+DPHL, Balangir for investigation, MPN test;
+all were negative. Health camp organized in the
+school and all cases treated symptomatically.
+Relevant health education given.",,,0,0,,,,
+20,2018.0,,,AS/DBG/2018/20/675,Assam,Dibrugarh,"Japanese
+Encephalitis",17,2,,,"Under
+Surveillance","Cases of fever with altered sensorium reported from district.
+District RRT investigated the outbreak. House to house fever
+survey done. 38 CSF and 49 serum samples were examined
+by Microbiology Deptt."
+20,2018.0,,,BH/BHJ/2018/20/676,Bihar,Bhojpur,Measles,5,0,,,"Under
+Control","Cases of fever with rash reported from district. District RRT
+investigated the outbreak. House to house survey done.
+S No. Place Cases/Deaths
+1 Village Kata Mushehar Toli, PHC 05/00
+Piro
+2 Village Ibr"
+21,2018.0,,,AP/KRS/2018/21/693,"Andhra
+Pradesh",Krishna,Dengue?,35,0,,22-05-18,"Under
+Control","Cases reported from Village Somavaram, PHC
+Gollamudi. District RRT investigated the
+outbreak. House to house survey done. Out of 35
+blood samples collected and tested at GGH,
+Vijayawada for Dengue and"
+21,2018.0,,,AS/DHU/2018/21/694,Assam,Dhubri,Chickenpox,11,0,,24-05-18,"Under
+Control","Cases of fever with rash reported from Village
+Berbhangi, SD Berbhangi, PHC Golakganj.
+District RRT investigated the outbreak. House to
+house survey done. Affected cases were in the
+age group between "
+21,2018.0,,,AS/KMM/2018/21/695,Assam,Kamrup Metro,Chickenpox,13,0,,23-05-18,"Under
+Control",
+21,2018.0,,,AS/NLB/2018/21/696,Assam,Nalbari,Chickenpox,10,0,,24-05-18,"Under
+Control",
+21,2018.0,,,BH/BHJ/2018/21/697,Bihar,Bhojpur,Measles?,34,0,,24-05-18,"Under
+Surveillance",
+21,2018.0,,,BH/MBN/2018/21/711,Bihar,Madhubani,Measles?,20,0,,,"Under
+Surveillance","Cases of fever with rash reported from Village/SC Bisanpur,
+PHC Madhwapur. District RRT investigated the outbreak.
+House to house survey done. All the affected children were in
+the age group between 5"
+21,2018.0,,,BH/MBN/2018/21/712,Bihar,Madhubani,Chickenpox,28,0,,,"Under
+Control","Cases of fever with rash reported from Village/SC Percauli,
+PHC Benipatti. District RRT investigated the outbreak. House
+to house survey done. All cases treated symptomatically.
+Health education given"
+21,2018.0,,,BH/VSH/2018/21/713,Bihar,Vaishali,Measles?,6,0,,,"Under
+Control","Cases of fever with rash reported from Village Terasia, Block
+Raghopur. District RRT investigated the outbreak. House to
+house survey done. Affected age group was between 2 to
+18yrs. All cases treated"
+21,2018.0,,,BH/VSH/2018/21/714,Bihar,Vaishali,Chickenpox,41,0,,,"Under
+Control","Cases of fever with vesicular rash reported from Village
+Terasia, Block Raghopur. District RRT investigated the
+outbreak. House to house survey done. Affected age group was
+between 2 to 18yrs. Out of "
+22,2018.0,,,AS/UAL/2018/22/728,Assam,Udalguri,Malaria,47,0,29-05-18,31-05-18,"Under
+Surveillance","Cases reported from Village Dhunseri TE,
+BPHC Orang. District RRT investigated the
+outbreak. House to house fever survey done.
+Total 105 blood samples were tested for Malaria
+at Dhunseri TE Hospital l"
+22,2018.0,,,AS/UAL/2018/22/729,Assam,Udalguri,"Acute
+Diarrheal
+Diseases",50,0,27-05-18,29-05-18,"Under
+Surveillance","Cases reported from Village Old Line & New
+Line, Mazbat Tea estate, Block Orang PHC
+Orang, SC Mazbat TE. District RRT
+investigated the outbreak. House to house
+survey done. Age distribution of cases;
+"
+22,2018.0,,,BH/MZP/2018/22/730,Bihar,Muzaffarpur,Measles,7,0,26-05-18,01-06-18,"Under
+Control","Cases of fever with rash reported from Village
+Saidpura (Pokharia Pir), HSC Urban,
+PHC/Block Aghoria Bazar. All cases were
+informed about personal hygiene and cleanness.
+All cases treated symptomatica"
+22,2018.0,,,BH/MZP/2018/22/755,Bihar,Muzaffarpur,Measles,0,1,,,"Under
+Control","Cases of fever with rash reported from district. District RRT
+investigated the outbreak. House to house survey done. 05
+serum samples sent to KGMC, Lucknow; result awaited.
+Cases sensitized about pers"
+30,2018.0,,,AS/DBG/2018/26/915,Assam,Dibrugarh,"Mushroom
+Poisoning",9,0,22-06-18,26-06-18,"Under
+Surveillan
+ce","Cases of vomiting, abdominal pain and loose stools
+reported from Village Pothalibam Panitola, SC
+Pothalibam, PHC/Block Khowang. District RRT
+investigated the outbreak. Symptoms reported after
+consumpt"
+30,2018.0,,,BH/MZP/2018/16/916,Bihar,Muzaffarpur,AES,7,0,12-06-18,29-06-18,"Under
+Control","One case of fever with encephalitis reported from
+following villages in the district. RRT investigated
+the outbreak. House to house survey done.
+S Place Case/Dea
+no. th
+1 Village Karaila, HSC 01/00
+Bi"
+202,2018.0,,,AS/DAR/2018/43/1387,Assam,Darrang,"Suspected Food
+Poisoning",24,0,,25-10-18,"Under
+Surveillance",
+202,2018.0,,,BH/NAW/2018/43/1388,Bihar,Nawada,Measles,8,1,,24-10-18,"Under
+Surveillance",
+202,2018.0,,,HP/KUL/2018/43/1389,"Himachal
+Pradesh",Kullu,"Acute
+Diarrheal
+Disease",17,0,,28-10-18,"Under
+Control",
+202,2018.0,,,BH/MNG/2018/43/1406,Bihar,Munger,Malaria Fever,10,1,,,"Under
+Surveillance",
+202,2018.0,,,BH/MNG/2018/43/1407,Bihar,Munger,"Acute
+Diarrheal
+Disease",13,1,,,"Under
+Surveillance",
+202,2018.0,,,BH/PUR/2018/43/1408,Bihar,Purnia,"Fever with
+Rash",12,1,,,"Under
+Control",
+202,2018.0,,,BH/PUR/2018/43/1409,Bihar,Purnia,Kala Azar,13,0,,,"Under
+Control",

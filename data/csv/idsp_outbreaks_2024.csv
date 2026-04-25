@@ -1,0 +1,15 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+4,2024.0,22 January 2024,28 January 2024,AR/EKM/2024/04/083,"Arunachal
+Pradesh",East Kameng,Measles,11,0,25-01-2024,25-01-2024,"Under
+Surveillance",
+4,2024.0,22 January 2024,28 January 2024,DN/DMN/2024/04/084,"D&N Haveli
+And Daman
+And Diu",Daman,"Food
+Poisoning",24,0,23-01-2024,23-01-2024,"Under
+Control",
+4,2024.0,22 January 2024,28 January 2024,GJ/GAN/2024/04/085,Gujarat,Gandhinagar,"Acute
+Diarrheal
+Disease",117,0,23-01-2024,24-01-2024,"Under
+Control",
+4,2024.0,22 January 2024,28 January 2024,AS/LKM/2024/04/106,Assam,Lakhimpur,Leptospirosis,4,0,,,"Under
+Surveillance",

@@ -1,0 +1,937 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2021.0,8 March 2021,14 March 2021,AS/NCH/2021/10/0116,Assam,Dima Hasao,Rabies,1,1,,10-03-21,"Under
+Surveillance",
+0,2021.0,8 March 2021,14 March 2021,BH/JAH/2021/10/0117,Bihar,Jahanabad,Chicken Pox,13,0,,12-03-21,"Under
+Control",
+0,2021.0,8 March 2021,14 March 2021,MH/KOP/2021/10/0118,Maharashtra,Kolhapur,Chikungunya,6,0,,10-03-21,"Under
+Control",
+0,2021.0,8 March 2021,14 March 2021,TN/MDR/2021/10/0119,Tamil Nadu,Madurai,Diphtheria,1,1,,09-03-21,"Under
+Control",
+0,2021.0,8 March 2021,14 March 2021,WB/HGL/2021/10/0120,West Bengal,Hooghly,Cholera,9,0,,08-03-21,"Under
+Surveillance",
+0,2021.0,8 March 2021,14 March 2021,AS/DAR/2021/10/0124,Assam,"Darrang
+(Mangaldoi)",Leptospirosis,1,0,,,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,AS/LKM/2021/20/0185,Assam,Lakhimpur,,9,0,,20-05-21,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,AS/LKM/2021/20/0186,Assam,Lakhimpur,,6,0,,19-05-21,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,KL/THI/2021/20/0187,Kerala,Trivandrum,Zika Virus,65,0,,20-05-21,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,MH/NAS/2021/20/0188,Maharashtra,Nashik,Chikungunya,6,0,,21-05-21,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,KL/CNR/2021/20/0189,Kerala,Kannur,Dengue,32,0,,,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,KL/MLP/2021/20/0190,Kerala,Malappuram,Dengue,37,0,,,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,MH/NAS/2021/20/0191,Maharashtra,Nashik,Chikungunya,3,0,,,"Under
+Surveillance",
+0,2021.0,17 May 2021,23 May 2021,MH/NAS/2021/20/0192,Maharashtra,Nashik,Chikungunya,5,0,,,"Under
+Control",
+0,2021.0,17 May 2021,23 May 2021,MH/NAS/2021/20/0193,Maharashtra,Nashik,Chikungunya,3,0,,,"Under
+Control",
+0,2021.0,17 May 2021,23 May 2021,MH/PNE/2021/20/0194,Maharashtra,Pune,Chikungunya,4,0,,,"Under
+Control",
+0,2021.0,26 July 2021,1 August 2021,MH/NAG/2021/30/0326,Assam,Cachar,"Japanese
+Encephalitis",1,0,20-07-21,29-07-21,"Under
+Surveillance",
+0,2021.0,26 July 2021,1 August 2021,MH/NAG/2021/30/0327,Assam,"Darrang
+(Mangaldoi)","Acute
+Encephalitic
+Syndrome",1,0,15-07-21,28-07-21,"Under
+Surveillance",
+0,2021.0,26 July 2021,1 August 2021,MH/NAG/2021/30/0328,Assam,Lakhimpur,"Acute
+Encephalitis
+Syndrome",1,0,22-07-21,31-07-21,Under Control,
+0,2021.0,4 October 2021,10 October 2021,AS/NCH/2021/40/0511,Assam,Dima Hasao,"Acute
+Encephalitis
+Syndrome",1,1,,05-10-21,Under Control,
+0,2021.0,4 October 2021,10 October 2021,AS/NGO/2021/40/0512,Assam,Nagaon,Leptospirosis,2,0,,08-10-21,"Under
+Surveillance",
+0,2021.0,4 October 2021,10 October 2021,GJ/JNR/2021/40/0513,Gujarat,Jamnagar,Food Poisoning,5,1,,09-10-21,Under Control,
+0,2021.0,4 October 2021,10 October 2021,GJ/NAV/2021/40/0514,Gujarat,Navsari,Cholera,72,0,,04-10-21,"Under
+Surveillance",
+0,2021.0,4 October 2021,10 October 2021,KL/PLK/2021/40/0533,Kerala,Palakkad,"Acute
+Respiratory
+Infection",30,0,,,"Under
+Surveillance",
+0,2021.0,4 October 2021,10 October 2021,MH/CND/2021/40/0534,Maharashtra,Chandrapur,Dengue,7,0,,,"Under
+Surveillance",
+0,2021.0,13 December 2021,19 December 2021,GJ/SRT/2021/50/0701,Gujarat,Surat,"Acute
+Diarrheal
+Disease",10,0,,13-12-21,"Under
+Surveillance",
+0,2021.0,13 December 2021,19 December 2021,KN/DVA/2021/50/0702,Karnataka,Davanagere,"Acute
+Diarrheal
+Disease",41,0,,17-12-21,Under Control,
+0,2021.0,13 December 2021,19 December 2021,KN/GUL/2021/50/0703,Karnataka,Kalaburagi,"Acute
+Diarrheal
+Disease",14,0,,18-12-21,Under Control,
+0,2021.0,13 December 2021,19 December 2021,KN/MNY/2021/50/0709,Karnataka,Mandya,Rabies,1,1,,,"Under
+Control",
+0,2021.0,13 December 2021,19 December 2021,MH/STA/2021/50/0710,Maharashtra,Satara,Dengue,10,0,,,"Under
+Control",
+0,2021.0,13 December 2021,19 December 2021,MH/STA/2021/50/0711,Maharashtra,Satara,Chikungunya,8,0,,,"Under
+Control",
+0,2021.0,13 December 2021,19 December 2021,MH/STA/2021/50/0712,Maharashtra,Satara,Dengue,3,0,,,"Under
+Control",
+1,2021.0,4 January 2021,10 January 2021,KL/ERN/2021/01/0001,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",92,0,,06-01-21,"Under
+Control",
+1,2021.0,4 January 2021,10 January 2021,MH/AMN/2021/01/0002,Maharashtra,Ahmednagar,"Food
+Poisoning",104,1,,04-01-21,"Under
+Control",
+1,2021.0,4 January 2021,10 January 2021,TN/DMP/2021/01/0004,Tamil Nadu,Dharmapuri,"Acute
+Diarrheal
+Disease",17,0,,07-01-21,"Under
+Control",
+1,2021.0,4 January 2021,10 January 2021,WB/HWR/2021/01/0005,West Bengal,Howrah,"Food
+Poisoning",47,0,,07-01-21,"Under
+Control",
+1,2021.0,15 March 2021,21 March 2021,AP/ANT/2021/11/0126,"Andhra
+Pradesh",Ananthapur,"Food
+Poisoning",5,0,,16-03-21,"Under
+Control",
+1,2021.0,15 March 2021,21 March 2021,HR/PNP/2021/11/0127,Haryana,Panipat,Diphtheria,1,0,,22-03-21,"Under
+Control",
+1,2021.0,15 March 2021,21 March 2021,HR/FBD/2021/11/0128,Haryana,Faridabad,Chickenpox,5,0,,22-03-21,"Under
+Control",
+1,2021.0,15 March 2021,21 March 2021,JH/WSI/2021/11/0129,Jharkhand,West Singhbhum,Chickenpox,14,0,,16-03-21,"Under
+Surveillance",
+1,2021.0,15 March 2021,21 March 2021,JH/WSI/2021/11/0130,Jharkhand,West Singhbhum,Chickenpox,8,0,,19-03-21,"Under
+Surveillance",
+1,2021.0,15 March 2021,21 March 2021,OR/DNK/2021/11/0134,Odisha,Dhenkanal,"Food
+Poisoning",21,2,,,"Under
+Surveillance",
+1,2021.0,15 March 2021,21 March 2021,"Follow up
+KN/BDR/2021/07/0076",Karnataka,Bidar,Chikungunya,44,0,,,"Under
+Surveillance","Cases reported from Basavakalyan Manthala, Gunduru. 11
+blood samples were sent for lab analysis and all tested
+positive for Chikungunya by IgM ELISA. District RRT
+investigated the outbreak. Health edu"
+1,2021.0,24 May 2021,30 May 2021,HR/FBD/2021/21/0200,Haryana,Faridabad,"Fever with
+rashes",5,0,,,"Under
+Control",
+1,2021.0,24 May 2021,30 May 2021,KL/ERN/2021/21/0201,Kerala,Ernakulam,,9,0,,,"Under
+Surveillance",
+1,2021.0,24 May 2021,30 May 2021,KL/KOZ/2021/21/0202,Kerala,Kozhikode,Dengue,64,0,,,"Under
+Surveillance",
+1,2021.0,2 August 2021,8 August 2021,AS/BON/2021/31/0349,Assam,"Multiple
+Districts:
+Bongaigaon,
+Darrang,
+Lakhimpur,
+Marigaon,
+Nagaon,
+Udalguri","Japanese
+Encephalitis",10,2,,02-08-21,Under Control,
+1,2021.0,2 August 2021,8 August 2021,CH/CHD/2021/31/0350,Chandigarh,Chandigarh,Cholera,8,0,,09-08-21,"Under
+Surveillance",
+1,2021.0,2 August 2021,8 August 2021,GJ/VAD/2021/31/0351,Gujarat,Vadodara,Cholera,3,0,,09-08-21,Under Control,
+1,2021.0,2 August 2021,8 August 2021,AS/DAR/2021/31/0368,Assam,"Darrang
+(Mangaldoi)",Leptospirosis,1,0,,,"Under
+Surveillance",
+1,2021.0,2 August 2021,8 August 2021,AS/LKM/2021/31/0369,Assam,Lakhimpur,"Scrub
+Typhus",1,0,,,"Under
+Control",
+1,2021.0,2 August 2021,8 August 2021,MH/CND/2021/31/0370,Maharashtra,Chandrapur,Dengue,4,0,,,"Under
+Control",
+1,2021.0,2 August 2021,8 August 2021,MH/RGD/2021/31/0371,Maharashtra,Raigad,Dengue,18,0,,,"Under
+Control",
+1,2021.0,2 August 2021,8 August 2021,MH/STA/2021/31/0372,Maharashtra,Satara,Chikungunya,20,0,,,"Under
+Surveillance",
+1,2021.0,11 October 2021,17 October 2021,AS/NGO/2021/41/0545,Assam,Nagaon,Leptospirosis,2,1,,11-10-21,"Under
+Surveillance",
+1,2021.0,11 October 2021,17 October 2021,KN/BEL/2021/41/0546,Karnataka,Ballari,"Acute
+Diarrheal
+Disease",11,0,,16-10-21,Under Control,
+1,2021.0,11 October 2021,17 October 2021,KN/GUL/2021/41/0547,Karnataka,Kalaburagi,"Acute
+Diarrheal
+Disease",15,0,,11-10-21,Under Control,
+1,2021.0,11 October 2021,17 October 2021,AS/DAR/2021/41/0554,Assam,"Darrang
+(Mangaldoi)",Leptospirosis,2,1,,,"Under
+Surveillance",
+1,2021.0,11 October 2021,17 October 2021,AS/DAR/2021/41/0555,Assam,"Darrang
+(Mangaldoi)",Scrub Typhus,1,1,,,"Under
+Surveillance",
+1,2021.0,11 October 2021,17 October 2021,GJ/BNS/2021/41/0556,Gujarat,Banaskantha,"Epidemic
+Dropsy",7,3,,,"Under
+Control",
+1,2021.0,11 October 2021,17 October 2021,UP/GHP/2021/41/0557,Uttar Pradesh,Ghazipur,Dengue,12,0,,,"Under
+Control",
+1,2021.0,20 December 2021,26 December 2021,AS/NGO/2021/51/0714,Assam,Nagaon,Leptospirosis,1,1,,23-12-21,"Under
+Surveillance",
+1,2021.0,20 December 2021,26 December 2021,AS/NGO/2021/51/0715,Assam,Nagaon,Dengue,1,0,,22-12-21,"Under
+Surveillance",
+1,2021.0,20 December 2021,26 December 2021,JH/GDA/2021/51/0716,Jharkhand,Godda,"Fever with
+Rashes",2,0,,25-12-21,Under Control,
+1,2021.0,20 December 2021,26 December 2021,TN/TVL/2021/51/0723,Tamil Nadu,Tiruvallur,"Acute
+Diarrheal
+Disease",13,0,,,"Under
+Surveillance",
+1,2021.0,20 December 2021,26 December 2021,UP/PBT/2021/51/0724,Uttar Pradesh,Pilibhit,Chickenpox,29,0,,,"Under
+Control",
+2,2021.0,11 January 2021,17 January 2021,AP/WGD/2021/02/0006,"Andhra
+Pradesh",West Godavari,"Convulsions
+of Unknown
+cause",29,0,,17-01-21,"Under
+Control",
+2,2021.0,11 January 2021,17 January 2021,PN/PON/2021/02/0007,Puducherry,Puducherry,Dengue,6,0,,11-01-21,"Under
+Surveillance",
+2,2021.0,11 January 2021,17 January 2021,BH/PAC/2021/02/0008,Bihar,"West
+Champaran
+(Bettiah)",Measles,33,0,,,"Under
+Surveillance",
+2,2021.0,22 March 2021,28 March 2021,AS/CCR/2021/12/0136,Assam,Cachar,Rabies,2,2,,25-03-21,"Under
+Control",
+2,2021.0,22 March 2021,28 March 2021,AS/GLG/2021/12/0137,Assam,Golaghat,Rabies,2,2,,26-03-21,"Under
+Surveillance",
+2,2021.0,22 March 2021,28 March 2021,MH/STA/2021/12/0138,Maharashtra,Satara,,80,0,,24-03-21,"Under
+Surveillance",
+2,2021.0,22 March 2021,28 March 2021,MG/RIB/2021/12/0139,Meghalaya,Ri Bhoi,"Acute
+Diarrheal
+Disease",32,0,,22-03-21,"Under
+Control",
+2,2021.0,22 March 2021,28 March 2021,OR/KLN/2021/12/0140,Odisha,Kalahandi,,12,0,,27-03-21,"Under
+Surveillance","Cases reported from Village Padampur, SC GP
+Rengsapali, Golamunda. Cases presented with
+vomiting. District RRT investigated the outbreak.
+Health Education was given."
+2,2021.0,22 March 2021,28 March 2021,JH/PAK/2021/12/0147,Jharkhand,Pakur,"Suspected
+Measles",11,0,,,"Under
+Surveillance",
+2,2021.0,22 March 2021,28 March 2021,KL/RCR/2021/12/0148,Karnataka,Raichur,,11,0,,,"Under
+Control",
+2,2021.0,31 May 2021,6 June 2021,GJ/NAV/2021/22/0203,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",15,0,,07-06-21,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,GJ/SBK/2021/22/0204,Gujarat,Sabarkantha,Jaundice,11,0,,31-05-21,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,GJ/SRT/2021/22/0205,Gujarat,Surat,"Acute
+Diarrheal
+Disease",108,6,,31-05-21,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,MH/BNR/2021/22/0206,Maharashtra,Bhandara,"Acute
+Diarrhoeal
+Disease",108,0,,04-06-21,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,MH/PNE/2021/22/0207,Maharashtra,Pune,Chikungunya,6,0,,06-06-21,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,KL/ERN/2021/22/0210,Kerala,Ernakulam,Dengue,24,1,,,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,KL/MLP/2021/22/0211,Kerala,Malappuram,Dengue,20,0,,,"Under
+Surveillance",
+2,2021.0,31 May 2021,6 June 2021,MG/WKH/2021/22/0212,Meghalaya,West Khasi Hills,"Mushroom
+Poisoning",8,5,,,"Under
+Surveillance",
+2,2021.0,9 August 2021,15 August 2021,AS/NCH/2021/32/0375,Assam,Dima Hasao,"Acute
+Encephalitis
+Syndrome",1,1,,11-08-21,Under Control,
+2,2021.0,9 August 2021,15 August 2021,GJ/SBK/2021/32/0376,Gujarat,Sabarkantha,Typhoid,34,0,,13-08-21,"Under
+Surveillance",
+2,2021.0,9 August 2021,15 August 2021,MH/KOP/2021/32/0377,Maharashtra,Kolhapur,"Acute
+Diarrheal
+Disease",215,0,,13-08-21,"Under
+Surveillance",
+2,2021.0,9 August 2021,15 August 2021,MH/THN/2021/32/0378,Maharashtra,Thane,Chikungunya,6,0,,13-08-21,Under Control,
+2,2021.0,9 August 2021,15 August 2021,AS/BON/2021/32/0382,Assam,Bongaigaon,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+2,2021.0,18 October 2021,24 October 2021,GJ/NAV/2021/42/0562,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",5,0,,21-10-21,Under Control,
+2,2021.0,18 October 2021,24 October 2021,HR/KTL/2021/42/0563,Haryana,Kaithal,"Acute
+Diarrheal
+Disease",38,0,,25-10-21,"Under
+Surveillance",
+2,2021.0,18 October 2021,24 October 2021,JH/ESI/2021/42/0564,Jharkhand,"East
+Singhbhum","Acute
+Diarrheal
+Disease",4,0,,19-10-21,Under Control,
+2,2021.0,18 October 2021,24 October 2021,JH/WSI/2021/42/0565,Jharkhand,"West
+Singhbhum",,24,0,,22-10-21,"Under
+Surveillance",
+2,2021.0,18 October 2021,24 October 2021,KN/GDG/2021/42/0566,Karnataka,Gadag,Fever,9,0,,18-10-21,"Under
+Surveillance",
+2,2021.0,18 October 2021,24 October 2021,KN/BAU/2021/42/0567,Karnataka,"Bengaluru
+Urban","Acute
+Diarrheal
+Disease",171,0,,19-10-21,Under Control,
+2,2021.0,18 October 2021,24 October 2021,JH/GRH/2021/42/0584,Jharkhand,Garhwa,Dengue,4,0,,,"Under
+Surveillance",
+2,2021.0,27 December 2021,2 January 2022,JH/PBT/2021/52/0725,Jharkhand,Pakur,"Fever with
+Rash",12,0,,29-12-21,"Under
+Surveillance",
+2,2021.0,27 December 2021,2 January 2022,MH/PBT/2021/52/0726,Maharashtra,Jalgaon,Fever,13,0,,31-12-21,"Under
+Surveillance",
+3,2021.0,18 January 2021,24 January 2021,KN/GDG/2021/03/0014,Karnataka,Gadag,"Influenza A
+H3N2",93,0,,20-01-21,"Under
+Control",
+3,2021.0,18 January 2021,24 January 2021,KN/TUM/2021/03/0015,Karnataka,Tumkur,"Influenza A
+H3N2",15,0,,21-01-20,"Under
+Control",
+3,2021.0,18 January 2021,24 January 2021,KN/RCR/2021/03/0016,Karnataka,Raichur,"Acute
+Diarrheal
+Disease",13,0,,21-01-20,"Under
+Control",
+3,2021.0,18 January 2021,24 January 2021,KN/CKR/2021/03/0017,Karnataka,Chickaballapura,"Acute
+Diarrheal
+Disease",61,0,,24-01-21,"Under
+Control",
+3,2021.0,18 January 2021,24 January 2021,,Rajpura. District RRT investigated the outbreak.,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,House to house survey done. Stool sample,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,collected. 5 water samples collected and sent to,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,PHE Dept. Stools samples collected. All cases,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,treated symptomatically. Medical camps were,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,organized. Halogen tablets were distributed in the,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,community. IEC done regarding safe drinking,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,water and personal hygiene.,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,"Cases reported from Ward No-25, Barasat",,"Acute
+Diarrheal
+Disease",0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,"Barobazar, Kalimandir, KNC Road. Barasat",,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,Municipality. District RRT investigated the,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,outbreak. House to house survey done 4 stool,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,samples collected were negative for,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,enteropathogens. All cases treated,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,symptomatically. Halogen tablets and ORS packets,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,were distributed in the community. IEC done,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,regarding safe drinking water and personal,,,0,0,,,,
+3,2021.0,18 January 2021,24 January 2021,,hygiene.,,,0,0,,,,
+3,2021.0,29 March 2021,4 April 2021,KL/ERN/2021/13/0149,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",19,0,,05-04-21,"Under
+Surveillance",
+3,2021.0,29 March 2021,4 April 2021,KL/ERN/2021/13/0150,Kerala,Ernakulam,"Food
+Poisoning",19,0,,05-04-21,"Under
+Control",
+3,2021.0,29 March 2021,4 April 2021,KL/AGL/2021/13/0151,Odisha,Angul,"Food
+Poisoning",24,0,,06-04-21,"Under
+Control",
+3,2021.0,29 March 2021,4 April 2021,OR/KDL/2021/13/0152,Odisha,Kandhamal,"Acute
+Diarrheal
+Disease",10,0,,13-04-21,"Under
+Control",
+3,2021.0,29 March 2021,4 April 2021,TN/MDR/2021/13/0153,Tamil Nadu,Madurai,Diphtheria,1,0,,04-04-21,"Under
+Surveillance",
+3,2021.0,29 March 2021,4 April 2021,KL/ERN/2021/13/0157,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",37,0,,,"Under
+Surveillance",
+3,2021.0,29 March 2021,4 April 2021,KL/ERN/2021/13/0158,Kerala,Ernakulam,Hepatitis A,15,0,,,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,AS/LKM/2021/23/0213,Assam,Lakhimpur,"Scrub
+Typhus",1,0,,11-06-21,"Under
+Control",
+3,2021.0,7 June 2021,13 June 2021,MH/OSM/2021/23/0214,Maharashtra,Osmanabad,"Dengue
+Fever",7,1,,09-06-21,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,PB/SAS/2021/23/0215,Punjab,"Sahibzada Ajit
+Singh Nagar","Acute
+Diarrheal
+Disease",337,0,,09-06-21,"Under
+Control",
+3,2021.0,7 June 2021,13 June 2021,PB/SAS/2021/23/0216,Punjab,"Sahibzada Ajit
+Singh Nagar","Acute
+Diarrheal
+Disease",7,0,,09-06-21,"Under
+Control",
+3,2021.0,7 June 2021,13 June 2021,TN/DDG/2021/23/0217,Tamil Nadu,Dindigul Palani,Diphtheria,1,0,,14-06-21,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,GJ/AND/2021/23/0218,Gujarat,Anand,"Acute
+Diarrheal
+Disease",15,0,,,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,KL/KOZ/2021/23/0219,Kerala,Kozhikode,Dengue,64,0,,,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,KL/THI/2021/23/0220,Kerala,Trivandrum,Chikungunya,10,0,,,"Under
+Control",
+3,2021.0,7 June 2021,13 June 2021,KL/PLK/2021/23/0221,Kerala,Palakkad,Dengue Fever,8,0,,,"Under
+Surveillance",
+3,2021.0,7 June 2021,13 June 2021,WB/SPG/2021/23/0222,West Bengal,"Diamond
+Harbour Health
+District","Acute
+Diarrheal
+Disease",289,0,,,"Under
+Control",
+3,2021.0,16 August 2021,22 August 2021,AS/DAR/2021/33/0392,Assam,"Darrang
+(Mangaldoi)",Food Poisoning,51,0,,19-08-21,"Under
+Surveillance",
+3,2021.0,16 August 2021,22 August 2021,AS/NGO/2021/33/0393,Assam,Nagaon,"Acute
+Encephalitis
+Syndrome",1,1,,16-08-21,"Under
+Surveillance",
+3,2021.0,16 August 2021,22 August 2021,HR/KMN/2021/33/0394,Haryana,Karnal,"Acute
+Diarrheal
+Disease",26,0,,22-08-21,Under Control,
+3,2021.0,16 August 2021,22 August 2021,JH/GDA/2021/33/0395,Jharkhand,Godda,,38,0,,20-08-21,"Under
+Surveillance",
+3,2021.0,16 August 2021,22 August 2021,MH/CND/2021/33/0396,Maharashtra,Chandrapur,Malaria,7,3,,17-08-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,AR/TWN/2021/43/0589,"Arunachal
+Pradesh",Tawang,Chickenpox,12,0,,27-10-21,Under Control,
+3,2021.0,25 October 2021,31 October 2021,KN/TUM/2021/43/0590,Karnataka,Tumakuru,"Suspected Food
+Poisoning",29,0,,29-10-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,KN/BIJ/2021/43/0591,Karnataka,Vijayapura,"Acute
+Diarrheal
+Disease",17,0,,25-10-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,KL/KOZ/2021/43/0592,Kerala,Kozhikode,Food Poisoning,21,0,,26-10-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,MH/BED/2021/43/0593,Maharashtra,Beed,Fever,6,1,,30-10-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,MH/GAD/2021/43/0594,Maharashtra,Gadchiroli,Malaria,10,1,,27-10-21,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,AS/DAR/2021/43/0603,Assam,"Darrang
+(Mangaldoi)",Scrub Typhus,2,0,,,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,MH/THN/2021/43/0604,Maharashtra,Thane,Dengue,5,1,,,"Under
+Surveillance",
+3,2021.0,25 October 2021,31 October 2021,UP/AUR/2021/43/0605,Uttar Pradesh,Auraiya,Fever,150,0,,,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,KN/BEL/2021/04/0025,Karnataka,Ballari,,14,0,,27-01-21,"Under
+Control","Cases reported from Sanjivarayana Kote. 07 water
+samples sent for testing, Water found unfit for
+drinking purpose. District RRT investigated the
+outbreak. Health education was given."
+4,2021.0,25 January 2021,31 January 2021,KN/HAS/2021/04/0026,Karnataka,Hassan,Rabies,1,1,,29-01-21,,
+4,2021.0,25 January 2021,31 January 2021,KL/ERN/2021/04/0027,Kerala,Ernakulam,,23,0,,02-02-21,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,MP/NIM/2021/04/0028,"Madhya
+Pradesh",Nimach,"Food
+Poisoning",16,0,,25-01-21,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,MH/GAD/2021/04/0029,Maharashtra,Gadchiroli,Malaria,10,1,,27-01-21,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,MH/KOP/2021/04/0030,Maharashtra,Kolhapur,"Hand Foot
+and Mouth
+Disease
+(HFMD)",12,0,,30-01-21,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,AP/VKP/2021/04/0034,"Andhra
+Pradesh",Visakhapatnam,,7,0,,,"Under
+Surveillance",
+4,2021.0,25 January 2021,31 January 2021,AS/GLP/2021/04/0035,Assam,Goalpara,Chickenpox,22,0,,,"Under
+Surveillance",
+4,2021.0,5 April 2021,11 April 2021,KN/DHA/2021/14/0159,Karnataka,Dharwad,"Suspected
+Dengue",10,0,,10-04-21,"Under
+Surveillance",
+4,2021.0,5 April 2021,11 April 2021,KL/THI/2021/14/0160,Kerala,Trivandrum,,5,0,,12-04-21,,
+4,2021.0,5 April 2021,11 April 2021,KL/ERN/2021/14/0161,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",50,0,,12-04-21,"Under
+Surveillance",
+4,2021.0,5 April 2021,11 April 2021,KL/PLK/2021/14/0162,Kerala,Palakkad,Dengue,7,0,,12-04-21,"Under
+Surveillance",
+4,2021.0,5 April 2021,11 April 2021,KL/WYN/2021/14/0163,Kerala,Wayanad,Shigellosis,1,1,,05-04-21,"Under
+Surveillance",
+4,2021.0,14 June 2021,20 June 2021,AS/NGO/2021/24/0223,Assam,Nagaon,"Japanese
+Encephalitis",1,0,,18-06-21,"Under
+Control",
+4,2021.0,14 June 2021,20 June 2021,GJ/BNS/2021/24/0224,Gujarat,Banaskantha,"Epidemic
+Dropsy",7,2,,18-06-21,"Under
+Surveillance",
+4,2021.0,14 June 2021,20 June 2021,GJ/MRB/2021/24/0225,Gujarat,Morbi,,44,0,,16-06-21,"Under
+Control",
+4,2021.0,14 June 2021,20 June 2021,OR/MBJ/2021/24/0226,Odisha,Mayurbhanj,"Acute
+Diarrheal
+Disease",18,0,,26-06-21,"Under
+Control",
+4,2021.0,14 June 2021,20 June 2021,KL/KOZ/2021/24/0228,Kerala,Kozhikode,Dengue,24,0,,,"Under
+Surveillance",
+4,2021.0,14 June 2021,20 June 2021,MH/STA/2021/24/0229,Maharastra,Karad,"Suspected
+Dengue",13,0,,,"Under
+Surveillance",
+4,2021.0,14 June 2021,20 June 2021,MH/STA/2021/24/0230,Maharastra,Satara,"Suspected
+Dengue",15,0,,,"Under
+Surveillance",
+4,2021.0,1 November 2021,7 November 2021,KL/YWN/2021/44/0608,Kerala,Wayanad,Food Poisoning,48,0,,08-11-21,"Under
+Surveillance",
+4,2021.0,1 November 2021,7 November 2021,MH/GAD/2021/44/0609,Maharashtra,Gadchiroli,Malaria,1,1,,02-11-21,Under Control,
+4,2021.0,1 November 2021,7 November 2021,MH/THN/2021/44/0610,Maharashtra,Thane,Dengue,1,1,,03-11-21,Under Control,
+4,2021.0,1 November 2021,7 November 2021,PB/PTL/2021/44/0611,Punjab,Patiala,"Acute
+Diarrheal
+Disease",49,6,,05-11-21,Under Control,
+4,2021.0,1 November 2021,7 November 2021,GJ/SBK/2021/44/0614,Gujarat,Sabarkantha,CCHF,1,0,,,"Under
+Surveillance",
+4,2021.0,1 November 2021,7 November 2021,UP/LAL/2021/44/0615,Uttar Pradesh,Lalitpur,Measles,6,0,,,"Under
+Surveillance",
+5,2021.0,1 February 2021,7 February 2021,AP/PRA/2021/05/0039,"Andhra
+Pradesh",Prakasam,Dog Bite,1,1,,02-02-21,"Under
+Control",
+5,2021.0,1 February 2021,7 February 2021,AS/KAD/2021/05/0040,Assam,"Karbianglog
+(Diphu)","Food
+Poisoning",202,0,,03-02-21,"Under
+Control",
+5,2021.0,1 February 2021,7 February 2021,BH/SUP/2021/05/0041,Bihar,Supaul,"Food
+Poisoning",40,0,,08-02-21,"Under
+Control",
+5,2021.0,1 February 2021,7 February 2021,HP/BLR/2021/05/0042,"Himachal
+Pradesh",Bilaspur,"Acute
+Diarrheal
+Disease",309,0,,"06-02-
+21","Under
+Surveillance",
+5,2021.0,1 February 2021,7 February 2021,KN/CMN/2021/05/0044,Karnataka,Chamarajanagara,Chikungunya,15,0,,06-02-21,"Under
+Surveillance",
+5,2021.0,1 February 2021,7 February 2021,KN/HAS/2021/05/0045,Karnataka,Hassan,"Acute
+Diarrheal
+Disease",14,0,,03-02-21,"Under
+Control",
+5,2021.0,1 February 2021,7 February 2021,AS/GLP/2021/05/0056,Assam,Goalpara,"Acute
+Diarrheal
+Disease",13,0,,,"Under
+Surveillance",
+5,2021.0,1 February 2021,7 February 2021,MH/STA/2021/05/0057,Maharashtra,Satara,Dysentery,35,0,,,"Under
+Surveillance",
+5,2021.0,12 April 2021,18 April 2021,AS/JRT/2021/15/0169,Meghalaya,East Garo Hills,"Acute
+Diarrheal
+Disease",24,0,,12-04-21,"Under
+Control",
+5,2021.0,12 April 2021,18 April 2021,AS/JRT/2021/15/0170,West Bengal,"South 24
+Parganas","Acute
+Diarrheal
+Disease",120,1,,04-04-21,"Under
+Surveillance",
+5,2021.0,12 April 2021,18 April 2021,AS/JRT/2021/15/0171,West Bengal,"South 24
+Parganas","Acute
+Diarrheal
+Disease",55,0,,23-04-21,"Under
+Surveillance",
+5,2021.0,21 June 2021,27 June 2021,BH/JAH/2021/25/0232,Bihar,Jahanabad,"Japanese
+Encephalitis",1,1,,24-06-21,"Under
+Surveillance",
+5,2021.0,21 June 2021,27 June 2021,BH/JAH/2021/25/0233,Bihar,Jahanabad,"Food
+Poisoning",19,0,,24-06-21,"Under
+Control",
+5,2021.0,21 June 2021,27 June 2021,MP/KHR/2021/25/0234,"Madhya
+Pradesh",Khargon,"Acute
+Diarrheal
+Disease",174,0,,25-06-21,"Under
+Control",
+5,2021.0,21 June 2021,27 June 2021,MH/NDB/2021/25/0235,Maharashtra,Nandurbar,"Acute
+Diarrheal
+Disease",36,0,,23-06-21,"Under
+Control",
+5,2021.0,21 June 2021,27 June 2021,MH/SIN/2021/25/0236,Maharashtra,"Sindhudurg
+(Kudal)",Dengue,21,0,,25-06-21,"Under
+Control",
+5,2021.0,30 August 2021,5 September 2021,AS/UAL/2021/35/0419,Assam,Udalguri,"Acute
+Diarrheal
+Disease",34,0,,02-09-21,"Under
+Surveillance",
+5,2021.0,30 August 2021,5 September 2021,AS/UAL/2021/35/0420,Assam,Udalguri,Leptospirosis,1,0,,03-09-21,Under Control,
+5,2021.0,30 August 2021,5 September 2021,HY/KUK/2021/35/0421,Haryana,Kurukshetra,"Acute
+Diarrheal
+Disease",16,0,,06-09-21,"Under
+Surveillance",
+5,2021.0,30 August 2021,5 September 2021,MH/AKL/2021/35/0422,Maharashtra,Akola,Dengue,3,0,,31-08-21,Under Control,
+5,2021.0,30 August 2021,5 September 2021,TN/TNJ/2021/35/0423,Tamil Nadu,Thanjavur,"Food Borne
+Illness",4,1,,03-09-21,Under Control,
+5,2021.0,30 August 2021,5 September 2021,KN/DVA/2021/35/0434,Karnataka,Davanagere,"Acute
+Diarrheal
+Disease",96,0,,,"Under
+Control",
+5,2021.0,8 November 2021,14 November 2021,GJ/NAV/2021/45/0620,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",12,0,,23-11-21,Under Control,
+5,2021.0,8 November 2021,14 November 2021,JH/ESI/2021/45/0621,Jharkhand,"East
+Singhbhum","Acute
+Diarrheal
+Disease",23,0,,13-11-21,"Under
+Surveillance",
+5,2021.0,8 November 2021,14 November 2021,KL/KOZ/2021/45/0622,Kerala,Kozhikode,Food Poisoning,21,1,,13-11-21,"Under
+Surveillance",
+5,2021.0,8 November 2021,14 November 2021,JH/DHN/2021/45/0636,Jharkhand,Dhanbad,"Acute
+Diarrheal
+Disease",15,0,,,"Under
+Control",
+5,2021.0,8 November 2021,14 November 2021,MH/STA/2021/45/0637,Maharashtra,Satara,Dengue,14,0,,,"Under
+Surveillance",
+6,2021.0,8 February 2021,14 February 2021,AP/ANT/2021/06/0059,"Andhra
+Pradesh",Anantapur,"Food
+Poisoning",53,0,,11-02-21,"Under
+Control",
+6,2021.0,8 February 2021,14 February 2021,AS/NGO/2021/06/0060,Assam,Nagaon,Chickenpox,41,0,,13-02-21,"Under
+Surveillance",
+6,2021.0,8 February 2021,14 February 2021,JK/DOD/2021/06/0061,"Jammu &
+Kashmir",Doda,"Enteric Fever
+(Typhoid)",130,0,,13-02-21,"Under
+Surveillance",
+6,2021.0,8 February 2021,14 February 2021,JH/ESI/2021/06/0062,Jharkhand,East Singhbhum,Chickenpox,10,0,,08-02-21,"Under
+Surveillance",
+6,2021.0,8 February 2021,14 February 2021,JH/SIM/2021/06/0063,Jharkhand,Simdega,Chickenpox,22,0,,13-02-21,"Under
+Surveillance",
+6,2021.0,8 February 2021,14 February 2021,OR/SBP/2021/06/0071,Odisha,Subarnapur,Chickenpox,16,0,,,,
+6,2021.0,19 April 2021,25 April 2021,MH/STA/2021/16/0172,Maharashtra,Satara,Dengue,7,0,,24-04-21,"Under
+Surveillance",
+6,2021.0,19 April 2021,25 April 2021,WB/SPG/2021/16/0173,West Bengal,"South 24
+Parganas","Acute
+Diarrheal
+Disease",146,0,,18-04-21,"Under
+Surveillance",
+6,2021.0,19 April 2021,25 April 2021,KL/KTM/2021/16/0174,Kerala,Kottayam,Dengue,0,0,,,"Under
+Surveillance","Cases reported from Village Elamkadu, HSC Ward 6 & 7,
+PHC CHC Kootickel, Block CHC Erumeli. Blood sample was
+sent for lab analysis to CHC Kootikel and was found to be
+positve for Dengue by IgM ELISA. "
+6,2021.0,19 April 2021,25 April 2021,MH/AMN/2021/16/0175,Maharashtra,Ahmednagar,Chikungunya,3,1,,,"Under
+Control",
+6,2021.0,19 April 2021,25 April 2021,MH/AMN/2021/16/0176,Maharashtra,Ahmednagar,Chikungunya,13,0,,,"Under
+Surveillance",
+6,2021.0,19 April 2021,25 April 2021,MH/STA/2021/16/0177,Maharashtra,Satara,Dengue,31,1,,,,
+6,2021.0,28 June 2021,4 July 2021,AS/BON/2021/26/0247,Assam,Bongaigaon,"Japanese
+Encephalitis",1,1,,03-07-21,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,AS/CCR/2021/26/0248,Assam,Cachar,"Japanese
+Encephalitis",1,1,,03-07-21,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,GJ/GAN/2021/26/0249,Gujarat,Gandhi Nagar,,12,0,,30-06-21,"Under
+Surveillance",
+6,2021.0,28 June 2021,4 July 2021,GJ/KHD/2021/26/0250,Gujarat,Kheda,Cholera,10,0,,29-06-21,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,AP/VKP/2021/26/0260,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",18,0,,,"Under
+Surveillance",
+6,2021.0,28 June 2021,4 July 2021,AS/DHE/2021/26/0261,Assam,Dhemaji,"Scrub
+Typhus",1,0,,,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,AS/LKM/2021/26/0262,Assam,Lakhimpur,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,AS/LKM/2021/26/0263,Assam,Lakhimpur,"Japanese
+Encephalitis",1,1,,,"Under
+Control",
+6,2021.0,28 June 2021,4 July 2021,MH/AGB/2021/26/0264,Maharashtra,Aurangabad,"Suspected
+Dengue",5,1,,,"Under
+Control",
+6,2021.0,6 September 2021,12 September 2021,AS/NGO/2021/36/0438,Assam,Nagaon,Leptospirosis,1,0,,12-09-21,"Under
+Surveillance",
+6,2021.0,6 September 2021,12 September 2021,HR/PWL/2021/36/0439,Haryana,Palwal,Leptospirosis,8,8,,12-09-21,"Under
+Surveillance",
+6,2021.0,6 September 2021,12 September 2021,JH/WSI/2021/36/0440,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",8,0,,07-09-21,"Under
+Surveillance",
+6,2021.0,6 September 2021,12 September 2021,KN/MYS/2021/36/0449,Karnataka,Mysuru,Diphtheria,1,0,,,"Under
+Control",
+6,2021.0,6 September 2021,12 September 2021,MH/JGA/2021/36/0450,Maharashtra,Jalgaon,Dengue,54,1,,,"Under
+Control",
+6,2021.0,6 September 2021,12 September 2021,UP/MNR/2021/36/0451,Uttar Pradesh,Mainpuri,Dengue,32,0,,,"Under
+Surveillance",
+6,2021.0,15 November 2021,21 November 2021,JH/WSI/2021/46/0644,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",12,0,,17-11-21,"Under
+Surveillance",
+6,2021.0,15 November 2021,21 November 2021,KL/KAS/2021/46/0645,Kerala,Kozhikode,Food Poisoning,14,0,,22-11-21,"Under
+Surveillance",
+6,2021.0,15 November 2021,21 November 2021,KL/WYN/2021/46/0646,Kerala,Wayanad,Food Poisoning,81,0,,16-11-21,"Under
+Surveillance",
+6,2021.0,15 November 2021,21 November 2021,JH/DHN/2021/46/0657,Jharkhand,Dhanbad,"Acute
+Diarrheal
+Disease",31,0,,,"Under
+Control",
+7,2021.0,15 February 2021,21 February 2021,AS/BPT/2021/07/0072,Assam,Barpeta,Measles,1,0,,17-02-21,"Under
+Surveillance",
+7,2021.0,15 February 2021,21 February 2021,AS/DBG/2021/07/0073,Assam,Dibrugarh,"Scrub
+Typhus",3,1,,20-02-21,"Under
+Surveillance",
+7,2021.0,15 February 2021,21 February 2021,AS/DHE/2021/07/0074,Assam,Dhemaji,,1,0,,20-02-21,,
+7,2021.0,15 February 2021,21 February 2021,AS/GLG/2021/07/0075,Assam,Golaghat,Rabies,1,1,,20-02-21,"Under
+Control",
+7,2021.0,15 February 2021,21 February 2021,KN/BDR/2021/07/0076,Karnataka,Bidar,Chikungunya,30,0,,24-02-21,"Under
+Control",
+7,2021.0,15 February 2021,21 February 2021,KN/CKR/2021/07/0077,Karnataka,Chikkaballapura,Rabies,1,1,,25-02-21,,
+7,2021.0,15 February 2021,21 February 2021,KL/KAS/2021/07/0078,Kerala,Kasaragod,Leptospirosis,26,2,,22-02-21,"Under
+Surveillance",
+7,2021.0,15 February 2021,21 February 2021,KN/MYS/2021/07/0083,Karnataka,Mysuru,Diphtheria,1,1,,,"Under
+Control",
+7,2021.0,26 April 2021,2 May 2021,WB/KPT/2021/17/0178,Odisha,Koraput,"Acute
+Diarrheal
+Disease",9,0,,05-05-21,"Under
+Control",
+7,2021.0,26 April 2021,2 May 2021,WB/NYG/2021/17/0179,Odisha,Nayagarh,"Acute
+Diarrheal
+Disease",31,1,,01-05-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,AS/PLK/2021/27/0269,Assam,Dhemaji,"Acute
+Encephalitic
+Syndrome",1,0,,09-07-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,AS/PLK/2021/27/0270,Assam,Dhemaji,"Scrub
+Typhus",1,0,,09-07-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,AS/PLK/2021/27/0271,Assam,Dhemaji,"Acute
+Encephalitic
+Syndrome",1,0,,07-07-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,AS/PLK/2021/27/0272,Assam,Nagaon,"Japanese
+Encephalitis",1,0,,05-07-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,GJ/PLK/2021/27/0273,Gujarat,Gandhi Nagar,"Acute
+Diarrheal
+Disease",21,0,,09-07-21,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,AS/PLK/2021/27/0280,Assam,Nalbari,"Japanese
+Encephalitis",1,1,,,"Under
+Control",
+7,2021.0,5 July 2021,11 July 2021,KL/PLK/2021/27/0281,Kerala,Palakkad,Dengue,23,0,,,"Under
+Surveillance",
+7,2021.0,5 July 2021,11 July 2021,MH/PLK/2021/27/0282,Maharashtra,Satara,Dengue,25,0,,,"Under
+Surveillance",
+7,2021.0,5 July 2021,11 July 2021,UP/PLK/2021/27/0283,Uttar Pradesh,Chandauli,,21,2,,,"Under
+Surveillance","Cases reported from Village & SC–Harishankarpur, Block–
+Niyamtabaad. The deceased patients were females aged 4
+and 7 years old respectively. District RRT investigated the
+outbreak. Health education wa"
+7,2021.0,13 September 2021,19 September 2021,AS/NCH/2021/37/0452,Assam,Dima Hasao,Leptospirosis,1,0,,18-09-21,"Under
+Surveillance",
+7,2021.0,13 September 2021,19 September 2021,GJ/VSD/2021/37/0453,Gujarat,Valsad,"Acute
+Diarrheal
+Disease",10,0,,14-09-21,"Under
+Surveillance",
+7,2021.0,13 September 2021,19 September 2021,JH/ESI/2021/37/0454,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",22,0,,18-09-21,"Under
+Surveillance",
+7,2021.0,13 September 2021,19 September 2021,JH/ESI/2021/37/0455,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",8,0,,19-09-21,"Under
+Surveillance",
+7,2021.0,13 September 2021,19 September 2021,AS/DAR/2021/37/0462,Assam,"Darrang
+(Mangaldoi)","Japanese
+Encephalitis",1,0,,,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,JH/WSI/2021/47/0659,Jharkhand,"West
+Singhbhum",Chickenpox,6,0,,23-11-21,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,KL/KAS/2021/47/0660,Kerala,Kasaragod,Food Poisoning,23,0,,25-11-21,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,KL/PTH/2021/47/0661,Kerala,Pathanamthitta,Food Poisoning,39,0,,26-11-21,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,KL/KOA/2021/47/0662,Kerala,Kollam,Hepatitis B,4,0,,29-11-21,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,KL/KOA/2021/47/0663,Kerala,Kollam,Food Poisoning,13,0,,26-11-21,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,KL/TRC/2021/47/0672,Kerala,Thrissur,"Acute
+Diarrheal
+Disease",57,0,,,"Under
+Surveillance",
+7,2021.0,22 November 2021,28 November 2021,TL/NLN/2021/47/0673,Telangana,Nalgonda,Dengue,9,0,,,"Under
+Control",
+7,2021.0,22 November 2021,28 November 2021,UP/JHN/2021/47/0674,Uttar Pradesh,Jhansi,"Fever with
+Rash",10,0,,,"Under
+Control",
+8,2021.0,22 February 2021,28 February 2021,AP/KUR/2021/08/0085,"Andhra
+Pradesh",Kurnool,,24,1,,21-02-21,"Under
+Control",
+8,2021.0,22 February 2021,28 February 2021,AS/LKM/2021/08/0086,Assam,Lakhimpur,"Food
+Poisoning",8,0,,22-02-21,"Under
+Surveillance",
+8,2021.0,22 February 2021,28 February 2021,KN/DHA/2021/08/0087,Karnataka,Dharwad,Dog bite,5,0,,23-02-21,"Under
+Control",
+8,2021.0,22 February 2021,28 February 2021,KN/KOL/2021/08/0088,Karnataka,Kolar,"Acute
+Diarrheal
+Disease",43,0,,25-02-21,"Under
+Control",
+8,2021.0,22 February 2021,28 February 2021,KN/TUM/2021/08/0089,Karnataka,Tumakuru,"Food
+Poisoning",19,0,,23-02-21,"Under
+Surveillance",
+8,2021.0,22 February 2021,28 February 2021,OR/PRI/2021/08/0090,Odisha,Puri,Chickenpox,23,0,,02-03-21,"Under
+Control",
+8,2021.0,22 February 2021,28 February 2021,AS/DBG/2021/08/0094,Assam,Dibrugarh,Hepatitis E,1,0,,,"Under
+Surveillance",
+8,2021.0,3 May 2021,9 May 2021,PB/NWS/2021/18/0180,Punjab,"Shahid Bhagat
+Singh Nagar","Acute
+Diarrheal
+Disease",19,0,,10-05-21,"Under
+Surveillance",
+8,2021.0,12 July 2021,18 July 2021,AP/LHT/2021/28/0285,"Arunachal
+Pradesh",Lohit,"Acute
+Diarrheal
+Disease",4,0,,13-07-21,"Under
+Control",
+8,2021.0,12 July 2021,18 July 2021,AS/DAR/2021/28/0286,Assam,"Darrang
+(Mangaldoi)","Scrub
+Typhus",1,0,,17-07-21,"Under
+Surveillance",
+8,2021.0,12 July 2021,18 July 2021,BH/JAH/2021/28/0287,Bihar,Jahanabad,"Food
+Poisoning",46,0,,15-07-21,"Under
+Control",
+8,2021.0,12 July 2021,18 July 2021,DD/DMN/2021/28/0288,Daman & Diu,Daman,"Typhoid
+(Enteric
+Fever)",11,0,,16-07-21,"Under
+Surveillance",
+8,2021.0,12 July 2021,18 July 2021,GJ/NAV/2021/28/0289,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",12,0,,17-07-21,"Under
+Surveillance",
+8,2021.0,12 July 2021,18 July 2021,AS/BON/2021/28/0302,Assam,Bongaigaon,Leptospirosis,1,0,,,"Under
+Control",
+8,2021.0,12 July 2021,18 July 2021,AS/CCR/2021/28/0303,Assam,Cachar,"Japanese
+Encephalitis",1,0,,,"Under
+Surveillance",
+8,2021.0,12 July 2021,18 July 2021,AS/DAR/2021/28/0304,Assam,"Darrang
+(Mangaldoi)","Suspected
+Food
+Poisoning",58,0,,,"Under
+Control",
+8,2021.0,12 July 2021,18 July 2021,AS/NLB/2021/28/0305,Assam,Nalbari,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+8,2021.0,12 July 2021,18 July 2021,AS/NLB/2021/28/0306,Assam,Nalbari,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+8,2021.0,20 September 2021,26 September 2021,AS/LKM/2021/38/0469,Assam,Lakhimpur,Measles,2,0,,22-09-21,"Under
+Surveillance",
+8,2021.0,20 September 2021,26 September 2021,GJ/SRT/2021/38/0470,Gujarat,Surat,Cholera,28,0,,27-09-21,Under Control,
+8,2021.0,20 September 2021,26 September 2021,JH/WSI/2021/38/0471,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",66,0,,26-09-21,"Under
+Surveillance",
+8,2021.0,20 September 2021,26 September 2021,KN/MYS/2021/38/0472,Karnataka,Mysuru,Dengue,13,0,,21-09-21,Under Control,
+8,2021.0,20 September 2021,26 September 2021,AS/LKM/2021/38/0480,Assam,Lakhimpur,Leptospirosis,2,0,,,"Under
+Surveillance",
+8,2021.0,20 September 2021,26 September 2021,MH/GAD/2021/38/0481,Maharashtra,Gadchiroli,Scrub Typhus,18,1,,,"Under
+Control",
+8,2021.0,20 September 2021,26 September 2021,MG/EGH/2021/38/0482,Meghalaya,East Garo Hills,Dengue,3,0,,,"Under
+Surveillance",
+8,2021.0,29 November 2021,5 December 2021,KL/ERN/2021/48/0675,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",61,0,,06-12-21,"Under
+Surveillance",
+8,2021.0,29 November 2021,5 December 2021,KL/TRC/2021/48/0676,Kerala,Thrissur,"Acute
+Diarrheal
+Disease",20,0,,31-11-21,"Under
+Surveillance",
+8,2021.0,29 November 2021,5 December 2021,KL/TRC/2021/48/0677,Kerala,Thrissur,Food Poisoning,138,0,,06-12-21,"Under
+Surveillance",
+8,2021.0,29 November 2021,5 December 2021,JH/DHN/2021/48/0684,Jharkhand,Dhanbad,"Acute
+Diarrheal
+Disease",19,0,,,"Under
+Control",
+8,2021.0,29 November 2021,5 December 2021,MH/RGD/2021/48/0685,Maharashtra,Raigad,Leptospirosis,12,0,,,"Under
+Surveillance",
+8,2021.0,29 November 2021,5 December 2021,MH/SIN/2021/48/0686,Maharashtra,"Sindhudurg
+(Kudal)",Malaria,4,0,,,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,AP/ANT/2021/09/0101,"Andhra
+Pradesh",Ananthapur,,30,0,,06-0321,"Under
+Control",
+9,2021.0,1 March 2021,7 March 2021,KL/WYN/2021/09/0102,Kerala,Wayanad,"Food
+Poisoning",11,0,,04-03-21,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,OR/BSR/2021/09/0103,Odisha,Balasore,"Food
+Poisoning",40,0,,06-03-21,"Under
+Control",
+9,2021.0,1 March 2021,7 March 2021,OR/NAB/2021/09/0104,Odisha,Nawarangpur,"Food
+Poisoning",81,0,,04-03-21,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,PN/PON/2021/09/0105,Puducherry,Puducherry,Dengue,11,0,,01-03-21,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,TN/PER/2021/09/0106,Tamil Nadu,Peramballur,"Acute
+Diarrheal
+Disease",14,0,,06-03-21,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,AS/BPT/2021/09/0108,Assam,Barpeta,"Acute Flaccid
+Paralysis",1,0,,,"Under
+Surveillance",
+9,2021.0,1 March 2021,7 March 2021,AS/BPT/2021/09/0109,Assam,Barpeta,"Acute
+Diarrheal
+Disease",1,0,,,"Under
+Control",
+9,2021.0,1 March 2021,7 March 2021,AS/LKM/2021/09/0110,Assam,Lakhimpur,Measles,1,0,,,,
+9,2021.0,1 March 2021,7 March 2021,KL/ERN/2021/09/0111,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",26,0,,,"Under
+Surveillance",
+9,2021.0,10 May 2021,16 May 2021,PB/NWS/2021/19/0181,Kerala,Kasaragod,Dengue,51,0,,17-05-21,"Under
+Surveillance",
+9,2021.0,10 May 2021,16 May 2021,PB/NWS/2021/19/0182,Kerala,Kozhikode,Dengue,43,0,,,"Under
+Surveillance",
+9,2021.0,10 May 2021,16 May 2021,PB/NWS/2021/19/0183,Kerala,Thrissur,Brucellosis,1,0,,,"Under
+Surveillance",
+9,2021.0,10 May 2021,16 May 2021,PB/NWS/2021/19/0184,Maharashtra,Thane,Malaria,2,1,,,"Under
+Surveillance",
+9,2021.0,19 July 2021,25 July 2021,AP/KUR/2021/29/0311,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Disease",41,3,,"26-07-
+2021","Under
+Control",
+9,2021.0,19 July 2021,25 July 2021,AS/NGO/2021/29/0312,Assam,Nagaon,"Japanese
+Encephalitis",1,0,,20-07-21,"Under
+Surveillance",
+9,2021.0,19 July 2021,25 July 2021,GJ/NAV/2021/29/0313,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",31,0,,25-07-21,"Under
+Control",
+9,2021.0,19 July 2021,25 July 2021,KN/BEL/2021/29/0314,Karnataka,Bellary,Leptospirosis,11,0,,24-07-21,"Under
+Control",
+9,2021.0,19 July 2021,25 July 2021,AS/BON/2021/29/0317,Assam,Bongaigaon,"Japanese
+Encephalitis",2,0,,,"Under
+Control",
+9,2021.0,19 July 2021,25 July 2021,AS/LKM/2021/29/0318,Assam,Lakhimpur,"Japanese
+Encephalitis",2,0,,,"Under
+Surveillance",
+9,2021.0,27 September 2021,3 Octoberr 2021,BH/JAH/2021/39/0487,Bihar,Jahanbad,"Suspected
+Japanese
+Encephalitis",2,0,,29-09-21,"Under
+Surveillance",
+9,2021.0,27 September 2021,3 Octoberr 2021,HR/GRG/2021/39/0488,Haryana,Gurugram,"Acute
+Diarrheal
+Disease",20,0,,01-10-21,"Under
+Control",
+9,2021.0,27 September 2021,3 Octoberr 2021,JH/WSI/2021/39/0489,Jharkhand,"West
+Singhbhum","Acute
+Diarrheal
+Disease",11,0,,30-09-21,"Under
+Surveillance",
+9,2021.0,27 September 2021,3 Octoberr 2021,MH/OSM/2021/39/0490,Maharashtra,Osmanabad,Chikungunya,15,0,,28-09-21,Under Control,
+9,2021.0,27 September 2021,3 Octoberr 2021,PB/NWS/2021/39/0491,Punjab,"Shahid Bhagat
+Singh Nagar","Acute
+Diarrheal
+Disease",25,0,,03-10-21,"Under
+Surveillance",
+9,2021.0,27 September 2021,3 Octoberr 2021,JH/HAZ/2021/39/0500,Jharkhand,Hazaribagh,"Japanese
+Encephalitis",15,0,,,"Under
+Surveillance",
+9,2021.0,6 December 2021,12 December 2021,GJ/JNR/2021/49/0687,Gujarat,Jamnagar,Food Poisoning,48,1,,03-12-21,"Under
+Surveillance",
+9,2021.0,6 December 2021,12 December 2021,GJ/SRT/2021/49/0688,Gujarat,Surat,"Acute
+Diarrheal
+Disease",22,0,,11-12-21,"Under
+Surveillance",
+9,2021.0,6 December 2021,12 December 2021,JH/SBG/2021/49/0689,Jharkhand,Sahibganj,Measles,4,0,,08-12-21,"Under
+Surveillance",
+9,2021.0,6 December 2021,12 December 2021,CH/BBR/2021/49/0699,Chhattisgarh,Balodabazar,,26,0,,,"Under
+Control","Cases reported from Village Piparchhedi, SC Putpura, PHC
+Arjuni, Block Kasdol, District Balodabazar. The cases
+presented with loose motion and vomiting. District RRT
+investigated the outbreak. Health "
+9,2021.0,6 December 2021,12 December 2021,KL/PLK/2021/49/0700,Kerala,Palakkad,"Visceral
+Leishmaniosis",1,1,,,"Under
+Surveillance",
+34,2021.0,23 August 2021,29 August 2021,AS/NGO/2021/34/0404,Assam,Nagaon,Scrub Typhus,1,0,,26-08-21,Under Control,
+34,2021.0,23 August 2021,29 August 2021,AS/NGO/2021/34/0405,Assam,Nagaon,"Japanese
+Encephalitis",1,1,,26-08-21,"Under
+Surveillance",
+34,2021.0,23 August 2021,29 August 2021,KN/DVA/2021/34/0406,Karnataka,Davanagere,"Suspected Food
+Poisoning",88,0,,26-08-21,"Under
+Surveillance",
+34,2021.0,23 August 2021,29 August 2021,KN/GUL/2021/34/0407,Karnataka,Kalburgi,Chikungunya,46,0,,26-08-21,Under Control,
+34,2021.0,23 August 2021,29 August 2021,MH/AMR/2021/34/0414,Maharashtra,Amravati,Dengue,22,3,,,"Under
+Control",
+34,2021.0,23 August 2021,29 August 2021,MH/PNE/2021/34/0415,Maharashtra,Pune,Chikungunya,7,0,,,"Under
+Control",
+34,2021.0,23 August 2021,29 August 2021,MH/STA/2021/34/0416,Maharashtra,Satara,Dengue,9,0,,,"Under
+Surveillance",

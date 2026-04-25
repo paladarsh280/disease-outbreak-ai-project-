@@ -1,0 +1,561 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2025.0,12 May 2025,18 May 2025,AS/BAR/2025/20/825,Assam,Barpeta,Chickenpox,6,0,14-05-2025,15-05-2025,"Under
+Surveillance",
+0,2025.0,12 May 2025,18 May 2025,AS/KOK/2025/20/826,Assam,Kokrajhar,"Food
+Poisoning",7,0,14-05-2025,14-05-2025,"Under
+Surveillance",
+0,2025.0,12 May 2025,18 May 2025,BH/SAM/2025/20/827,Bihar,Samastipur,"Fever with
+Rash",6,0,16-05-2025,18-05-2025,"Under
+Surveillance",
+0,2025.0,12 May 2025,18 May 2025,AS/KAM/2025/20/869,Assam,Kamrup Metro,Chickenpox,7,0,,,"Under
+Control",
+0,2025.0,12 May 2025,18 May 2025,AS/KOK/2025/20/870,Assam,Kokrajhar,Malaria,2,2,,,"Under
+Surveillance",
+0,2025.0,12 May 2025,18 May 2025,BH/JEH/2025/20/871,Bihar,Jehanabad,Measles,28,0,,,"Under
+Surveillance",
+0,2025.0,12 May 2025,18 May 2025,KL/PAL/2025/20/872,Kerala,Palakkad,Dengue,7,0,,,"Under
+Surveillance",
+1,2025.0,29 December 2025,4 January 2026,AP/SRI/2026/01/01,"Andhra
+Pradesh",Sri Sathya Sai,"Suspected
+Food
+Poisoning",15,0,,"02-01-
+2026","Under
+Surveillance",
+1,2025.0,29 December 2025,4 January 2026,AP/SRI/2026/01/02,"Andhra
+Pradesh",Sri Sathya Sai,"Suspected
+Food
+Poisoning",17,0,,"02-01-
+2026","Under
+Surveillance",
+1,2025.0,29 December 2025,4 January 2026,BH/PUR/2026/01/28,Bihar,"Purbi
+Champaran",Measles,5,0,,,"Under
+Surveillance",
+1,2025.0,29 December 2025,4 January 2026,UP/SAM/2026/01/29,"Uttar
+Pradesh",Sambhal,Measles,5,0,,,"Under
+Control",
+7,2025.0,21 April 2025,27 April 2025,UP/BAS/2025/17/735,Kerala,Malappuram,Food Poisoning,39,0,,,"Under
+Surveillance",
+7,2025.0,21 April 2025,27 April 2025,KL/MAL/2025/17/736,"Uttar
+Pradesh",Basti,Food Poisoning,20,1,,,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,AN/SOU/2025/18/737,"Andaman &
+Nicobar
+Islands","South
+Andamans","Food
+Poisoning",5,0,28-04-2025,28-04-2025,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,AR/PAK/2025/18/738,"Arunachal
+Pradesh",Pakke Kessang,"Acute
+Diarrheal
+Disease",6,0,29-04-2025,30-04-2025,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,AS/CHA/2025/18/739,Assam,Charaideo,"Food
+Poisoning
+(Mushroom
+Poisoning)",5,0,02-05-2025,02-05-2025,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,JH/RAN/2025/18/782,Jharkhand,Ranchi,"Suspected Food
+Poisoning",50,0,,,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,KL/MAL/2025/18/783,Kerala,Malappuram,Food Poisoning,14,0,,,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,MP/DIN/2025/18/784,"Madhya
+Pradesh",Dindori,"Acute
+Diarrheal
+Disease",9,0,,,"Under
+Surveillance",
+8,2025.0,28 April 2025,4 May 2025,MP/SHI/2025/18/785,"Madhya
+Pradesh",Shivpuri,Measles,5,0,,,"Under
+Surveillance",
+9,2025.0,5 May 2025,11 May 2025,AR/NAM/2025/19/786,"Arunachal
+Pradesh",Namsai,Chickenpox,12,0,08-05-2025,09-05-2025,"Under
+Surveillance",
+9,2025.0,5 May 2025,11 May 2025,AS/BAR/2025/19/787,Assam,Barpeta,"Fever of
+Unknown
+Origin",19,0,08-05-2025,08-05-2025,"Under
+Surveillance",
+9,2025.0,5 May 2025,11 May 2025,AS/DAR/2025/19/788,Assam,Darrang,"Food
+Poisoning",71,0,08-05-2025,08-05-2025,Under Control,
+9,2025.0,5 May 2025,11 May 2025,AP/SRI/2025/19/820,"Andhra
+Pradesh",Sri Sathya Sai,"Acute
+Diarrheal
+Disease",33,0,,,"Under
+Control",
+9,2025.0,5 May 2025,11 May 2025,KL/MAL/2025/19/821,Kerala,Malappuram,Hepatitis A,25,0,,,"Under
+Surveillance",
+9,2025.0,5 May 2025,11 May 2025,KL/PAL/2025/19/822,Kerala,Palakkad,Dengue,40,0,,,"Under
+Surveillance",
+9,2025.0,5 May 2025,11 May 2025,KL/PAT/2025/19/823,Kerala,"Pathanamthitt
+a",Dengue,15,0,,,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,AS/BI/2025/14/585,Assam,Biswanath,"Food
+Poisoning",18,0,05-04-2025,05-04-2025,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,BH/ARG/2025/14/586,Bihar,Aurangabad,"Fever with
+Rash",21,0,03-04-2025,04-04-2025,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,BH/MAD/2025/14/587,Bihar,Madhubani,Chickenpox,14,0,31-03-2025,04-04-2025,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,BH/PCP/2025/14/618,Bihar,"Purbi
+Champaran","Fever with
+Rash",6,0,,,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,MN/CCH/2025/14/619,Manipur,Churachandpur,"Human
+Rabies",3,3,,,"Under
+Surveillance",
+14,2025.0,31 March 2025,6 April 2025,OR/KOR/2025/14/620,Odisha,Koraput,Measles,21,0,,,"Under
+Surveillance",
+15,2025.0,7 April 2025,13 April 2025,AS/DRG/2025/15/622,Assam,Darrang,"Food
+Poisoning",64,0,06-04-2025,07-04-2025,"Under
+Surveillance",
+15,2025.0,7 April 2025,13 April 2025,AS/DIB/2025/15/623,Assam,Dibrugarh,Shigellosis,25,0,07-04-2025,07-04-2025,"Under
+Surveillance",
+15,2025.0,7 April 2025,13 April 2025,GO/SGO/2025/15/624,Goa,South Goa,"Food
+Poisoning",43,0,11-04-2025,11-04-2025,"Under
+Surveillance",
+15,2025.0,7 April 2025,13 April 2025,AP/KON/2025/15/657,"Andhra
+Pradesh",Konaseema,"Hepatitis
+B&C",306,0,,,"Under
+Surveillance",
+16,2025.0,14 April 2025,20 April 2025,AP/KAK/2025/16/660,"Andhra
+Pradesh",Kakinada,"Acute
+Diarrheal
+Disease",22,0,15-04-2025,15-04-2025,"Under
+Surveillance",
+16,2025.0,14 April 2025,20 April 2025,AS/BIS/2025/16/661,Assam,Biswanath,Chickenpox,1,1,15-04-2025,17-04-2025,"Under
+Surveillance",
+16,2025.0,14 April 2025,20 April 2025,AP/TRP/2025/16/699,"Andhra
+Pradesh",Tirupati,"Food
+Poisoning",23,0,,,"Under
+Control",
+21,2025.0,19 May 2025,25 May 2025,AS/DAR/2025/21/874,Assam,Darrang,Mumps,14,0,21-05-2025,21-05-2025,Under Control,
+21,2025.0,19 May 2025,25 May 2025,AS/DIB/2025/21/875,Assam,Dibrugarh,Chickenpox,10,0,20-05-2025,20-05-2025,"Under
+Surveillance",
+21,2025.0,19 May 2025,25 May 2025,AP/KUR/2025/21/911,"Andhra
+Pradesh",Kurnool,Chikungunya,10,0,,,"Under
+Control",
+21,2025.0,19 May 2025,25 May 2025,JK/KAT/2025/21/912,"Jammu and
+Kashmir",Kathua,"Suspected
+Typhoid",11,0,,,"Under
+Surveillance",
+21,2025.0,19 May 2025,25 May 2025,JH/GIR/2025/21/913,Jharkhand,Giridih,"Acute Diarrheal
+Disease",15,0,,,"Under
+Surveillance",
+21,2025.0,19 May 2025,25 May 2025,MH/JAL/2025/21/914,Maharashtra,Jalgaon,Dengue,22,0,,,"Under
+Surveillance",
+22,2025.0,26 May 2025,1 June 2025,,Assam,Baksa,Malaria,23,1,29-05-2025,31-05-2025,"Under
+Surveillance",
+22,2025.0,26 May 2025,1 June 2025,AS/GOA/2025/22/916,Assam,Goalpara,Hepatitis A,6,0,30-05-2025,31-05-2025,"Under
+Surveillance",
+22,2025.0,26 May 2025,1 June 2025,AS/DAR/2025/22/957,Assam,Darrang,Chickenpox,12,0,,,"Under
+Surveillance",
+22,2025.0,26 May 2025,1 June 2025,MH/THA/2025/22/958,Maharashtra,Thane,Dengue,6,0,,,"Under
+Surveillance",
+23,2025.0,2 June 2025,8 June 2025,"AS/DAR/2025/23/9
+59",Assam,Darrang,"Food
+Poisoning",35,0,"06-06-
+2025",06-06-2025,"Under
+Surveillance",
+23,2025.0,2 June 2025,8 June 2025,"AS/DAR/2025/23/9
+60",Assam,Darrang,"Food
+Poisoning",167,0,"06-06-
+2025",06-06-2025,"Under
+Surveillance",
+23,2025.0,2 June 2025,8 June 2025,KL/KOZ/2025/23/995,Kerala,Kozhikode,Dengue,24,0,,,"Under
+Surveillanc
+e",
+24,2025.0,9 June 2025,15 June 2025,"AS/KAM/2025/24/99
+7",Assam,"Kamrup
+Metro","Japanese
+Encephalitis",15,0,11-06-2025,11-06-2025,"Under
+Surveillance",
+24,2025.0,9 June 2025,15 June 2025,"AS/KAR/2025/24/99
+8",Assam,Karimganj,Typhoid,7,0,14-05-2025,14-06-2025,"Under
+Surveillance",
+24,2025.0,9 June 2025,15 June 2025,"AS/KOK/2025/24/99
+9",Assam,Kokrajhar,"Fever with
+Rash",6,0,11-06-2025,13-06-2025,"Under
+Surveillance",
+25,2025.0,16 June 2025,22 June 2025,AP/ANA/2025/25/1066,"Andhra
+Pradesh",Anakapalli,"Suspected
+Food
+Poisoning",12,0,16-06-2025,17-06-2025,"Under
+Surveillance",
+25,2025.0,16 June 2025,22 June 2025,AR/PAP/2025/25/1067,"Arunachal
+Pradesh","Papum
+Pare","Scrub
+Typhus",15,0,16-06-2025,20-06-2025,"Under
+Surveillance",
+25,2025.0,16 June 2025,22 June 2025,AS/DAR/2025/25/1068,Assam,Darrang,"Suspected
+Food
+Poisoning",53,0,21-06-2025,21-06-2025,"Under
+Surveillance",
+25,2025.0,16 June 2025,22 June 2025,JH/GIR/2025/25/1107,Jharkhand,Giridih,Chickenpox,5,0,,,"Under
+Surveillance",
+25,2025.0,16 June 2025,22 June 2025,UP/JAU/2025/25/11O8,"Uttar
+Pradesh",Jaunpur,Chickenpox,11,0,,,"Under
+Control",
+26,2025.0,23 June 2025,29 June 2025,"AP/CHI/2025/26/110
+9","Andhra
+Pradesh",Chittoor,"Acute
+Diarrheal
+Disease",64,0,22-06-2025,23-06-2025,Under Control,
+26,2025.0,23 June 2025,29 June 2025,"AP/TIR/2025/26/111
+0","Andhra
+Pradesh",Tirupati,"Suspected
+Food
+Poisoning",16,0,24-06-2025,26-06-2025,Under Control,
+26,2025.0,23 June 2025,29 June 2025,AP/KAK/2025/26/1176,"Andhra
+Pradesh",Kakinada,"Suspected Food
+Poisoning",45,0,,,"Under
+Control",
+27,2025.0,30 June 2025,6 July 2025,AR/LOH/2025/27/1179,"Arunachal
+Pradesh",Lohit,"Acute
+Diarrheal
+Disease",27,0,30-06-2025,30-06-2025,"Under
+Control",
+27,2025.0,30 June 2025,6 July 2025,AS/DIB/2025/27/1180,Assam,Dibrugarh,"Suspected
+Food
+Poisoning",123,0,29-06-2025,30-06-2025,"Under
+Control",
+27,2025.0,30 June 2025,6 July 2025,BH/VAI/2025/27/1181,Bihar,Vaishali,"Acute
+Diarrheal
+Disease",20,0,01-07-2025,01-07-2025,"Under
+Surveillance",
+27,2025.0,30 June 2025,6 July 2025,AP/ELU/2025/27/1219,"Andhra
+Pradesh",Eluru,"Acute Diarrheal
+Disease",11,0,,,"Under
+Control","Cases were reported from Village Vatluru Sub-District
+Pedapadu, District Eluru. Cases presented with loose motion
+and vomiting. District RRT investigated the outbreak. Cases
+treated symptomatically. C"
+27,2025.0,30 June 2025,6 July 2025,AS/DHE/2025/27/1220,Assam,Dhemaji,"Japanese
+Encephalitis",12,3,,,"Under
+Surveillance","Cases were reported from all the 5 BPHCs in Dhemaji district.
+Cases presented with fever, headache, body pain and altered
+sensorium. A total of 30 CSF samples and 2 serum samples
+were collected and te"
+28,2025.0,7 July 2025,13 July 2025,AN/SOU/2025/28/1222,"Andaman &
+Nicobar
+Islands","South
+Andamans","Acute
+Gastroenteriti
+s",30,0,11-07-2025,11-07-2025,"Under
+Surveillance",
+28,2025.0,7 July 2025,13 July 2025,AP/ANA/2025/28/1223,"Andhra
+Pradesh",Anantapur,"Acute
+Diarrheal
+Disease",5,0,05-07-2025,09-07-2025,Under Control,
+28,2025.0,7 July 2025,13 July 2025,AS/MAJ/2025/28/1287,Assam,Majuli,Mumps,20,0,,,"Under
+Control",
+28,2025.0,7 July 2025,13 July 2025,CT/BAL/2025/28/1288,Chhattisgarh,Baloda Bazar,"Acute Diarrheal
+Disease",28,0,,,"Under
+Control",
+29,2025.0,14 July 2025,20 July 2025,AP/VIS/2025/29/1290,"Andhra
+Pradesh",Visakhapatanam,"Acute
+Diarrheal
+Disease",22,0,17-07-2025,17-07-2025,"Under
+Control",
+29,2025.0,14 July 2025,20 July 2025,AS/CAC/2025/29/1291,Assam,Cachar,"Fever of
+Unknown
+Origin",19,0,16-07-2025,17-07-2025,"Under
+Surveillance",
+29,2025.0,14 July 2025,20 July 2025,BH/JAM/2025/29/1339,Bihar,Jamui,"Malaria
+(Mixed)",5,0,15-06-2025,,"Under
+Surveillance",
+30,2025.0,21 July 2025,27 July 2025,AS/SON/2025/30/1348,Assam,Sonitpur,"Japanese
+Encephalitis",13,4,19-07-2025,21-07-2025,"Under
+Surveillance",
+30,2025.0,21 July 2025,27 July 2025,AP/PAL/2025/30/1388,"Andhra
+Pradesh",Palnadu,Food Poisoning,20,0,,,"Under
+Control",
+30,2025.0,21 July 2025,27 July 2025,AP/SRI/2025/30/1389,"Andhra
+Pradesh","Sri Sathya
+Sai",Food Poisoning,13,0,,,"Under
+Control",
+31,2025.0,28 July 2025,3 August 2025,AR/LON/2025/31/1399,"Arunachal
+Pradesh",Longding,Measles,7,0,"29-07-
+2025","03-08-
+2025","Under
+Surveillance",
+31,2025.0,28 July 2025,3 August 2025,AP/CHI/2025/31/1442,"Andhra
+Pradesh",Chittoor,"Suspected
+Food
+Poisoning",10,0,,,"Under
+Control",
+31,2025.0,28 July 2025,3 August 2025,AP/CHI/2025/31/1443,"Andhra
+Pradesh",Chittoor,"Food
+Poisoning",10,0,,,"Under
+Control",
+31,2025.0,28 July 2025,3 August 2025,AP/GUN/2025/31/1444,"Andhra
+Pradesh",Guntur,"Acute
+Diarrhoeal
+Disease",54,0,,,"Under
+Control",
+32,2025.0,4 August 2025,10 August 2025,AS/DHE/2025/32/1448,Assam,Dhemaji,Chickenpox,11,0,,"06-08-
+2025","Under
+Control",
+32,2025.0,4 August 2025,10 August 2025,AR/NAM/2025/32/1488,"Arunachal
+Pradesh",Namsai,"Suspected
+Typhoid",78,0,08-07-2025,,"Under
+Surveillance",
+32,2025.0,4 August 2025,10 August 2025,AR/NAM/2025/32/1489,"Arunachal
+Pradesh",Namsai,Dengue,98,0,31-07-2025,,"Under
+Surveillance",
+33,2025.0,11 August 2025,17 August 2025,AR/LON/2025/33/1496,"Arunachal
+Pradesh",Longding,Measles,10,0,"13-08-
+2025","13-08-
+2025","Under
+Surveillance",
+33,2025.0,11 August 2025,17 August 2025,AP/ANA/2025/33/1531,"Andhra
+Pradesh",Anantapur,"Acute
+Diarrhoeal
+Disease",8,0,,,"Under
+Surveillance",
+34,2025.0,18 August 2025,24 August 2025,,Assam,Dibrugarh,,52,0,,,Under,
+34,2025.0,18 August 2025,24 August 2025,AP/PAP/2025/34/1590,"Arunachal
+Pradesh",Papum Pare,"Scrub
+Typhus",13,0,,,"Under
+Surveillance",
+34,2025.0,18 August 2025,24 August 2025,AS/DAR/2025/34/1591,Assam,Darrang,"Suspected
+Food
+Poisoning",83,0,,,"Under
+Control",
+35,2025.0,25 August 2025,31 August 2025,AP/CHI/2025/35/1596,"Andhra
+Pradesh",Chittoor,Food Poisoning,45,0,"29-08-
+2025","29-08-
+2025","Under
+Surveillance",
+36,2025.0,1 September 2025,7 September 2025,AS/DHU/2025/36/1641,Assam,Dhubri,"Acute
+Diarrhoeal
+Disease",23,0,,"01-09-
+2025","Under
+Surveillance",
+36,2025.0,1 September 2025,7 September 2025,AS/SON/2025/36/1642,Assam,Sonitpur,"Acute
+Diarrhoeal
+Disease",28,0,,"05-09-
+2025","Under
+Control",
+36,2025.0,1 September 2025,7 September 2025,KL/WAY/2025/36/1678,Kerala,Wayanad,Hepatitis A,33,0,,,"Under
+Surveillance",
+36,2025.0,1 September 2025,7 September 2025,MG/EAS/2025/36/1679,Meghalaya,"East Khasi
+Hills",Human Rabies,1,1,,,"Under
+Control",
+37,2025.0,8 September 2025,14 September 2025,AP/NTR/2025/37/1682,"Andhra
+Pradesh",Ntr,Cholera,358,0,"11-09-
+2025","12-09-
+2025","Under
+Surveillance",
+37,2025.0,8 September 2025,14 September 2025,AP/TIR/2025/37/1726,"Andhra
+Pradesh",Tirupati,"Acute
+Diarrhoeal
+Disease",50,0,,,"Under
+Surveillance",
+37,2025.0,8 September 2025,14 September 2025,JK/JAM/2025/37/1727,"Jammu and
+Kashmir",Jammu,"Human
+Rabies",1,1,,,"Under
+Control",
+38,2025.0,15 September 2025,21 September 2025,AP/KUR/2025/38/1735,"Andhra
+Pradesh",Kurnool,"Food
+Poisoning",16,0,,"18-09-
+2025","Under
+Control",
+38,2025.0,15 September 2025,21 September 2025,BH/MUN/2025/38/1782,Bihar,Munger,"Acute
+Diarrhoeal
+Disease",42,0,15-08-2025,,"Under
+Surveillance",
+38,2025.0,15 September 2025,21 September 2025,KL/KOZ/2025/38/1783,Kerala,Kozhikode,Hepatitis A,11,0,02-09-2025,,"Under
+Surveillance",
+39,2025.0,22 September 2025,28 September 2025,AP/ALL/2025/39/1786,"Andhra
+Pradesh","Alluri
+Sitharama
+Raju",Chikungunya,28,0,,"27-09-
+2025","Under
+Surveillance",
+40,2025.0,29 September 2025,5 October 2025,BH/AUR/2025/40/1825,Bihar,Aurangabad,"Acute
+Diarrhoeal
+Disease",11,0,"27-09-
+2025","04-10-
+2025","Under
+Surveillance",
+40,2025.0,29 September 2025,5 October 2025,BH/AUR/2025/40/1826,Bihar,Aurangabad,"Acute
+Diarrhoeal
+Disease",19,0,"26-09-
+2025","03-10-
+2025","Under
+Surveillance",
+40,2025.0,29 September 2025,5 October 2025,MH/CHH/2025/40/1847,Maharashtra,"Chhatrapati
+Sambhajinag
+ar",Dengue,0,0,,,"Under
+Surveillance",
+41,2025.0,6 October 2025,12 October 2025,,UT,,Illness,0,0,,,,
+41,2025.0,6 October 2025,12 October 2025,AP/AND/2025/41/1850,Andhra,,Jaundice,0,0,,,,
+41,2025.0,6 October 2025,12 October 2025,,Pradesh,,,0,0,,,,
+41,2025.0,6 October 2025,12 October 2025,BH/AUR/2025/41/1874,Bihar,Aurangabad,"Acute
+Diarrhoeal
+Disease",19,0,,,"Under
+Surveillance",
+41,2025.0,6 October 2025,12 October 2025,JK/JAM/2025/41/1875,"Jammu and
+Kashmir",Jammu,Chikungunya,14,0,,,"Under
+Surveillance",
+42,2025.0,13 October 2025,19 October 2025,AS/BAR/2025/42/1877,Assam,Barpeta,"Fever of
+Unknown
+Origin",12,0,,"17-10-
+2025","Under
+Control",
+42,2025.0,13 October 2025,19 October 2025,AP/ELU/2025/42/1921,"Andhra
+Pradesh",Eluru,"Acute
+Diarrhoeal
+Disease",9,0,,,"Under
+Control",
+43,2025.0,20 October 2025,26 October 2025,AP/PAR/2025/43/1926,"Andhra
+Pradesh","Parvathipura
+m Manyam",Fever,20,0,,"21-10-
+2025","Under
+Surveillance",
+43,2025.0,20 October 2025,26 October 2025,LA/LEH/2025/43/1954,Ladakh,Leh Ladakh,Hepatitis A,30,0,,,"Under
+Control",
+43,2025.0,20 October 2025,26 October 2025,MP/SHI/2025/43/1955,"Madhya
+Pradesh",Shivpuri,Measles,5,0,,,"Under
+Surveillance",
+44,2025.0,27 October 2025,2 November 2025,AP/CHI/2025/44/1956,"Andhra
+Pradesh",Chittoor,Food Poisoning,14,0,,"28-10-
+2025","Under
+Control",
+44,2025.0,27 October 2025,2 November 2025,JK/JAM/2025/44/1995,"Jammu and
+Kashmir",Jammu,Dengue,39,0,,,"Under
+Surveillance",
+45,2025.0,3 November 2025,9 November 2025,AP/GUN/2025/45/1997,"Andhra
+Pradesh",Guntur,"Acute
+Diarrhoeal
+Disease",457,0,,"04-11-
+2025","Under
+Control",
+45,2025.0,3 November 2025,9 November 2025,AR/TIR/2025/45/2034,"Arunachal
+Pradesh",Tirap,"Suspected
+Typhoid",33,0,,,"Under
+Surveillance",
+45,2025.0,3 November 2025,9 November 2025,BH/AUR/2025/45/2035,Bihar,Aurangabad,"Acute
+Diarrhoeal
+Disease",22,0,,,"Under
+Surveillance",
+46,2025.0,10 November 2025,16 November 2025,AP/ALL/2025/46/2041,"Andhra
+Pradesh","Alluri
+Sitharama
+Raju","Acute
+Gastroenter
+itis",58,0,,"14-11-
+2025","Under
+Control",
+46,2025.0,10 November 2025,16 November 2025,CT/KHA/2025/46/2073,Chhattisgarh,"Khairgarh
+Chhuikhada
+n Gandai","Acute
+Diarrhoeal
+Disease",11,0,,,"Under
+Control",
+46,2025.0,10 November 2025,16 November 2025,CT/KHA/2025/46/2074,Chhattisgarh,"Khairgarh
+Chhuikhada
+n Gandai","Acute
+Diarrhoeal
+Disease",31,0,,,"Under
+Control",
+47,2025.0,17 November 2025,23 November 2025,AP/ALL/2025/47/2082,"Andhra
+Pradesh","Alluri
+Sitharama
+Raju","Acute
+Diarrhoeal
+Disease",13,0,,"18-11-
+2025","Under
+Surveillance",
+47,2025.0,17 November 2025,23 November 2025,AS/DHE/2025/47/2083,Assam,Dhemaji,"Suspected
+Food
+Poisoning",18,0,,"22-11-
+2025","Under
+Control",
+47,2025.0,17 November 2025,23 November 2025,HP/MAN/2025/47/2113,"Himachal
+Pradesh",Mandi,Hepatitis A,50,0,,,"Under
+Surveillance",
+48,2025.0,24 November 2025,30 November 2025,AP/SRI/2025/48/2121,"Andhra
+Pradesh","Sri Sathya
+Sai","Suspected
+Food
+Poisoning",27,0,"26-11-
+2025","26-11-
+2025","Under
+Control",
+48,2025.0,24 November 2025,30 November 2025,BH/PUR/2025/48/2122,Bihar,"Purbi
+Champara
+n",Measles,8,0,"28-11-
+2025","28-11-
+2025","Under
+Surveillance",
+48,2025.0,24 November 2025,30 November 2025,KL/KOL/2025/48/2156,Kerala,Kollam,Mumps,301,0,,,"Under
+Surveillance",
+48,2025.0,1 December 2025,7 December 2025,AP/YSR/2025/49/2161,"Andhra
+Pradesh",Y.S.R.,"Food
+Poisoning",11,0,,"01/12/
+2025","Under
+Surveillance",
+48,2025.0,1 December 2025,7 December 2025,BH/AUR/2025/49/2162,Bihar,Aurangabad,"Acute
+Diarrhoeal
+Disease",19,0,,"04/12/
+2025","Under
+Surveillance",
+48,2025.0,1 December 2025,7 December 2025,BH/PAT/2025/49/2163,Bihar,Patna,"Suspected
+Food
+Poisoning",115,0,,"01/12/
+2025","Under
+Surveillance",
+48,2025.0,1 December 2025,7 December 2025,AP/GUN/2025/49/2195,"Andhra
+Pradesh",Guntur,"Suspected
+Food
+Poisoning
+(Klebsiella)",24,0,,,"Under
+Surveillance",
+48,2025.0,1 December 2025,7 December 2025,CH/BIL/2025/49/2196,"Chhattisgar
+h",Bilaspur,Measles,7,0,,,"Under
+Surveillance",
+50,2025.0,8 December 2025,14 December 2025,AP/GUN/2025/50/2202,"Andhra
+Pradesh",Guntur,"Food
+Poisoning",102,0,,"09-12-
+2025","Under
+Surveillance",
+50,2025.0,8 December 2025,14 December 2025,AS/DAR/2025/50/2203,Assam,Darrang,"Food
+Poisoning",31,0,,"08-12-
+2025","Under
+Surveillance",
+50,2025.0,8 December 2025,14 December 2025,AS/SON/2025/50/2204,Assam,Sonitpur,"Acute
+Diarrhoeal
+Disease",30,0,,"12-12-
+2025","Under
+Surveillance",
+50,2025.0,8 December 2025,14 December 2025,KL/KOL/2025/50/2236,Kerala,Kollam,Chickenpox,22,0,,,"Under
+Surveillance",
+50,2025.0,8 December 2025,14 December 2025,NL/MON/2025/50/2237,Nagaland,Mon,Fever,10,0,,,"Under
+Surveillance",
+51,2025.0,15 December 2025,21 December 2025,BH/BHA/2025/51/2239,Bihar,Bhagalpur,Measles,11,0,"15-12-
+2025","16-12-
+2025","Under
+Surveillance",
+51,2025.0,15 December 2025,21 December 2025,BH/JEH/2025/51/2240,Bihar,Jehanabad,Chickenpox,5,0,"17-12-
+2025","17-12-
+2025","Under
+Surveillance",
+51,2025.0,15 December 2025,21 December 2025,BH/GAY/2025/51/2263,Bihar,Gaya,Measles,14,0,,,"Under
+Surveillance",
+51,2025.0,15 December 2025,21 December 2025,KL/KOL/2025/51/2264,Kerala,Kollam,"Chickenpo
+x",23,0,,,"Under
+Surveillance",
+52,2025.0,22 December 2025,28 December 2025,AR/PAP/2025/52/2265,"Arunachal
+Pradesh",Papum Pare,Measles,5,0,,"22-12-
+2025","Under
+Surveillance",
+52,2025.0,22 December 2025,28 December 2025,BH/JEH/2025/52/2266,Bihar,Jehanabad,Measles,19,0,,"24-12-
+2025","Under
+Surveillance",
+52,2025.0,22 December 2025,28 December 2025,KL/ERN/2025/52/2282,Kerala,Ernakulam,Mumps,9,0,,,"Under
+Surveillance",
+52,2025.0,22 December 2025,28 December 2025,UP/FAT/2025/52/2283,Uttar Pradesh,Fatehpur,"Suspected
+Food
+Poisoning",9,0,,,"Under
+Control",

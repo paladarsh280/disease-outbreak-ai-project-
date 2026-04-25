@@ -1,0 +1,5 @@
+data/csv/features_outbreaks.csv
+__pycache__/
+*.joblib
+*.h5
+*.keras

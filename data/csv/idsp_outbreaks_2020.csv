@@ -1,0 +1,990 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2020.0,11 May 2020,17 May 2020,AS/DBG/2020/20/308,Assam,Dibrugarh,"Acute
+Diarrheal
+Disease",21,0,,16-05-20,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,AS/JRT/2020/20/309,Assam,Jorhat,"Japanese
+Encephalitis",4,0,,15-05-20,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,MN/BSN/2020/20/310,Manipur,Bishnupur,"Japanese
+Encephalitis",1,0,,13-05-20,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,OR/BAG/2020/20/311,Odisha,Bolangir,"Acute
+Diarrheal
+Disease",52,0,,16-05-20,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,WB/BNK/2020/20/312,West Bengal,Bankura,"Food
+Poisoning",123,0,,16-05-20,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,AS/DVL/2020/20/313,"Arunachal
+Pradesh",Dibang valley,Enteric Fever,12,0,,,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,AS/KAD/2020/20/314,Assam,"Karbi-Anglog
+(Diphu)","Food
+Poisoning",104,0,,,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,SK/GTK/2020/20/315,Sikkim,"East Singtam
+Gangtok","Acute
+Diarrheal
+Disease",71,0,,,"Under
+control",
+0,2020.0,11 May 2020,17 May 2020,UP/KSN/2020/20/316,Uttar Pradesh,Khusi Nagar,Chickenpox,6,0,,,"Under
+control",
+0,2020.0,20 July 2020,26 July 2020,AS/BON/2020/30/385,Assam,Bongaigaon,"Japanese
+Encephalitis",4,0,,22-07-20,"Under
+Control",
+0,2020.0,20 July 2020,26 July 2020,AS/KAD/2020/30/386,Assam,"Karbi-Anglog
+(DIPHU)","Japanese
+Encephalitis",1,0,,24-02-20,"Under
+Control",
+0,2020.0,28 September 2020,4 October 2020,AS/BPT/2020/40/440,Assam,Barpeta,"Food
+Poisoning",106,0,,03-10-20,"Under
+Control",
+0,2020.0,28 September 2020,4 October 2020,MH/AMR/2020/40/441,Maharashtra,Amravati,Dengue,5,0,,29-09-20,"Under
+Control",
+0,2020.0,28 September 2020,4 October 2020,AS/DAR/2020/40/442,Assam,"Darrang
+(Mangaldoi)","Japanese
+Encephalitis",13,4,,,"Under
+Control",
+0,2020.0,28 September 2020,4 October 2020,UP/BRL/2020/40/443,Uttar Pradesh,Bareilly,Diphtheria,10,3,,,"Under
+Control",
+0,2020.0,7 December 2020,13 December 2020,MH/NAS/2020/50/504,Maharashtra,Nashik,Chikungunya,8,0,,11-12-20,"Under
+Control",
+0,2020.0,7 December 2020,13 December 2020,MP/SNA/2020/50/505,"Madhya
+Pradesh",Santna,Leptospirosis,11,0,,09-12-20,"Under
+Control",
+0,2020.0,7 December 2020,13 December 2020,TN/PER/2020/50/506,Tamil Nadu,Perambalur,"Food
+Poisoning",8,0,,09-12-20,"Under
+Control",
+0,2020.0,7 December 2020,13 December 2020,UP/BAL/2020/50/507,"Uttar
+Pradesh",Ballia,"Food
+Poisoning",10,2,,11-12-20,"Under
+Surveillance",
+0,2020.0,7 December 2020,13 December 2020,BH/ARW/2020/50/508,Bihar,Rohtas,Malaria,112,0,,,"Under
+Control","Cases reported from Village Chunhatta, Block Nauhatta,
+Panchayat- Pipardih. District RRT investigated the outbreak.
+State and District NVBDCP officials were informed. House to
+house survey done. All 3"
+1,2020.0,27 July 2020,2 August 2020,AP/KGK/2020/31/392,"Arunachal
+Pradesh",Kurung Kumey,Scrub Typhus,21,2,,08-07-20,"Under
+Surveillance",
+1,2020.0,27 July 2020,2 August 2020,AS/BON/2020/31/393,Assam,Bongaigaon,"Japanese
+Encephalitis",2,0,,29-07-20,"Under
+Surveillance",
+1,2020.0,27 July 2020,2 August 2020,AS/BPT/2020/31/394,Assam,Barpeta,"Food
+Poisoning",50,0,,30-07-20,"Under
+Control",
+1,2020.0,27 July 2020,2 August 2020,"Assam follow up of 28th
+week 368",Assam,Marigaon,"Japanese
+Encephalitis",4,0,,,"Under
+Control","Cases reported from various villages, SC Burgaon Under
+Burgaon SC1 Solmari Under Ahatguri, Betoni Under
+Boralamari BPHC Jhargaon and Laharighat. District RRT
+investigated the outbreak. State and Distr"
+1,2020.0,5 October 2020,11 October 2020,AS/NCH/2020/41/444,Assam,Dima Hasao,"Food
+Poisoning",60,0,,11-10-20,"Under
+Control",
+1,2020.0,5 October 2020,11 October 2020,JK/KWR/2020/41/445,"Jammu and
+Kashmir",Kupwara,"Acute
+Diarrhoeal
+Disease",20,0,,06-10-20,"Under
+Control",
+1,2020.0,5 October 2020,11 October 2020,UP/FAT/2020/41/446,"Uttar
+Pradesh",Fatehpur,Dengue,5,0,,08-10-20,"Under
+Surveillance",
+1,2020.0,5 October 2020,11 October 2020,JK/KWR/2020/41/447,"Jammu and
+Kashmir",Kupwara,Hepatitis E,10,0,,,"Under
+Control",
+1,2020.0,14 December 2020,20 December 2020,AS/TIN/2020/51/509,Assam,Tinsukia,Chickenpox,15,0,,16-12-20,"Under
+Surveillance",
+1,2020.0,14 December 2020,20 December 2020,AS/DHE/2020/51/510,Assam,Dhemaji,"Leptospirosis
+and Scrub
+Typhus",1,0,,22-12-20,"Under
+Surveillance",
+1,2020.0,14 December 2020,20 December 2020,KN/RCR/2020/51/511,Karnataka,Raichur,Dengue,29,0,,17-12-20,"Under
+Control",
+1,2020.0,14 December 2020,20 December 2020,KL/KAS/2020/51/512,Kerala,Kozhikode,"Shigella
+sonnei",50,1,,15-12-20,"Under
+Surveillance",
+1,2020.0,14 December 2020,20 December 2020,AS/TIN/2020/51/514,Assam,Tinsukia,Leptospirosis,1,0,06-12-20,,"Under
+Surveillance","Cases reported from Ketetong, Kujupather, Village/SC
+Kujupather. District RRT investigated the outbreak. Cases
+presented with high-fever, diarrhea and vomiting. Blood
+samples collected and sent to AMC"
+1,2020.0,14 December 2020,20 December 2020,JH/PAK/2020/51/515,Jharkhand,Pakaur,"Fever with
+Rash",12,0,01-12-20,,"Under
+Surveillance","Cases reported from Village Randanga, HSC Sangrampur,
+CHC Pakur. District RRT investigated the outbreak. House to
+house survey done. Two blood samples collected and sent to
+Institute of Serology Kolka"
+1,2020.0,14 December 2020,20 December 2020,KL/THI/2020/51/516,Kerala,Trivandrum,Chikungunya,11,0,06-12-20,,"Under
+Surveillance","Cases reported from Village/HSC Pangode, PHC
+Thrikkannapuram, Block Trivandrum Corporation. Vector
+breeding sites were found in money plant holding containers,
+flower vases, plastic containers and tyr"
+2,2020.0,6 January 2020,12 January 2020,BH/JAH/2020/02/0020,Bihar,Jahanabad,Kala-Azar,2,0,,07-01-20,"Under
+Control",
+2,2020.0,6 January 2020,12 January 2020,JH/DHN/2020/02/0021,Jharkhand,Dhanbad,Chickenpox,10,0,,08-01-20,"Under
+Control",
+2,2020.0,6 January 2020,12 January 2020,JH/ESI/2020/02/0022,Jharkhand,East Singhbhum,Chickenpox,32,0,,07-01-20,"Under
+Control",
+2,2020.0,6 January 2020,12 January 2020,KN/BGK/2020/02/0023,Karnataka,Bagalkote,Chikungunya,33,0,,28-01-20,"Under
+Control",
+2,2020.0,6 January 2020,12 January 2020,KL/PTH/2020/02/0033,Kerala,Pathnamathitta,Hepatitis A,54,0,,,"Under
+Surveillance",
+2,2020.0,6 January 2020,12 January 2020,KL/PTH/2020/02/0034,Kerala,Pathnamathitta,Chickenpox,8,0,,,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,GJ/VAD/2020/22/328,Gujarat,Vaddodara,"Viral
+Hepatitis",9,0,,30-05-20,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,MH/CND/2020/22/329,Maharashtra,Chandrapur,Dengue,5,0,,30-05-20,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,MH/WAS/2020/22/330,Maharashtra,Washim,Dengue,6,0,,28-05-20,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,TL/ADL/2020/22/331,Telangana,Adilabad,"Food
+Poisoning",22,0,,27-05-20,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,KL/ERN/2020/22/333,Kerala,Ernakulam,Hepatitis A,16,0,07-04-20,,"Under
+Control",
+2,2020.0,25 May 2020,31 May 2020,MH/BNR/2020/22/334,Maharashtra,Bhandara,Viral Fever,24,0,18-05-20,,"Under
+Control",
+2,2020.0,3 August 2020,9 August 2020,AS/CRG/2020/32/402,Assam,Chirang,"Japanese
+Encephalitis",2,0,,07-08-20,"Under
+Control",
+2,2020.0,3 August 2020,9 August 2020,AS/KOK/2020/32/403,Assam,Kokrajhar,"Japanese
+Encephalitis",3,0,,08-08-20,"Under
+Surveillance",
+2,2020.0,3 August 2020,9 August 2020,AS/MAR/2020/32/404,Assam,Marigaon,"Japanese
+Encephalitis",1,1,,05-08-20,"Under
+Control",
+2,2020.0,12 October 2020,18 October 2020,TN/VEL/2020/42/447,Tamil Nadu,Vellore-Ranipet,"Food
+Poisoning",38,0,,19-10-20,"Under
+Control",
+2,2020.0,12 October 2020,18 October 2020,AS/KOK/2020/42/448,Assam,Kokrajhar,"Japanese
+Encephalitis",4,2,,,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,JH/HAZ/2020/52/517,Jharkhand,Hazaribagh,Chickenpox,6,0,,21-12-20,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,MH/AMN/2020/52/518,Maharashtra,Ahmednagar,Chikungunya,14,0,,21-12-20,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,MH/NAS/2020/52/519,Maharashtra,Nashik,Chikungunya,9,0,,21-12-20,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,MZ/LNG/2020/52/520,Mizoram,Lunglei,"Food
+Poisoning",34,0,,26-12-20,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,TN/VIL/2020/52/521,Tamil Nadu,Kallakuirichi,"Acute
+Diarrheal
+Disease",21,0,,23-12-20,"Under
+Control",
+2,2020.0,21 December 2020,27 December 2020,JH/PAK/2020/52/523,Jharkhand,Pakur,Measles,5,0,,,"Under
+Control","Cases reported from Ballabhpur (Ward 21 Maulana Chauk)
+Urban Area, CHC Pakur. District RRT investigated the
+outbreak. House to house survey done. 4 Blood sample
+collected and sent to Institute of Sero"
+2,2020.0,21 December 2020,27 December 2020,KL/CNR/2020/52/524,Kerala,Kannur,"Acute
+Diarrheal
+Disease",16,0,,,"Under
+Control","Cases reported from Villages Kunnothuparamba and
+Thripangottur, SC Kallikandy and Cheruparamba, PHC
+Thripangottur and PHC Kunnothuparamba. District RRT
+investigated the outbreak. House to house survey"
+2,2020.0,21 December 2020,27 December 2020,MH/KOP/2020/52/525,Maharashtra,Kolhapur,"Acute
+Diarrheal
+Disease",72,0,,,"Under
+Control","Cases reported from Boriwade, SC Boriwade, PHC Borpadale,
+Block Panhala. District RRT investigated the outbreak. House
+to house survey done. Out of 18 water sample collected; 5
+samples were not potabl"
+2,2020.0,21 December 2020,27 December 2020,MH/STA/2020/52/526,Maharashtra,Satara,"Acute
+Diarrheal
+Disease",116,0,,,"Under
+Control","Cases reported from Village/SC Vihe, PHC Malharpeth, Block
+Patan. District RRT investigated the outbreak. House to house
+survey done. 5 stool sample collected sent to Civil Lab
+(sentinel) was negative"
+3,2020.0,13 January 2020,19 January 2020,HR/JJH/2020/03/0035,Haryana,Jhajjar,Chickenpox,11,0,,21-01-20,"Under
+Control",
+3,2020.0,13 January 2020,19 January 2020,HR/KUK/2020/03/0036,Haryana,Kurukshetra,"Hepatitis A &
+E",99,0,,20-01-20,"Under
+Surveillance",
+3,2020.0,13 January 2020,19 January 2020,MH/KOP/2020/03/0037,Maharashtra,Kolhapur,Chikungunya,11,0,,17-01-20,"Under
+Control",
+3,2020.0,13 January 2020,19 January 2020,AS/SNT/2020/03/0041,Assam,"Sonitpur
+(Tezpur)","Food
+Poisoning",11,0,,,"Under
+Control",
+3,2020.0,13 January 2020,19 January 2020,BH/PAC/2020/03/0042,Bihar,"West
+Champaran
+(Bettiah)",Measles,9,0,,,"Under
+Control",
+3,2020.0,13 January 2020,19 January 2020,JH/WSI/2020/03/0043,Jharkhand,West Singhbhum,Chickenpox,24,0,,,"Under
+Control",
+3,2020.0,13 January 2020,19 January 2020,"(duplicate of 24 of 2nd
+week. follow up)",Karnataka,Belagavi,"Food
+Poisoning",36,0,,,"Under
+Control","Cases reported from Village Sadashiv Nagar Belagavi Urban,
+UPHC Vinayak Nagar, Block Belagavi. District RRT
+investigated the outbreak. Cases presented with vomiting,
+fever and pain abdomen after consu"
+3,2020.0,13 January 2020,19 January 2020,"(duplicate of 28 of 2nd
+week. follow up)",Kerala,Ernakulam,Mumps,9,0,,,"Under
+Surveillance","Cases reported from Pallarimangalam Neriyamangalam Girls
+Hostel Pre metric school Neryamangalam. District RRT
+investigated the outbreak. Cases belonged to the age group
+11-15 years and presented with "
+3,2020.0,13 January 2020,19 January 2020,"(Duplicate of 34 of 2nd
+week. Follow up)",Kerala,Pathanamthitta,Hepatitis A,54,0,,,"Under
+Control","Cases reported from Chathenkey, SC Thirumoolapuram ward,
+Block Thiruvalla Municipality Thiruvalla PP Unit. District
+RRT investigated the outbreak. The area has a history of
+hepatitis A outbreak in the"
+3,2020.0,13 January 2020,19 January 2020,"(Duplicate of 11 of 2nd
+week. follow up)",Kerala,Wayanad,"Kyassanur
+Forest Disease",3,0,,,"Under
+Surveillance","Cases reported from Manathavady, Thrisseri Bavali,
+Appapara. District RRT investigated the outbreak. All cases
+are from the same location. The area is surrounded by coffee
+estate and monkey deaths wer"
+3,2020.0,1 June 2020,7 June 2020,AP/VKP/2020/23/335,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",44,1,,05-06-20,"Under
+Control",
+3,2020.0,1 June 2020,7 June 2020,MH/KOP/2020/23/336,Maharashtra,Kolhapur,Cholera,199,0,,03-06-20,"Under
+Control",
+3,2020.0,1 June 2020,7 June 2020,PB/NWS/2020/23/337,Punjab,Nawanshahr,"Acute
+Diarrhoeal
+Disease",37,0,,05-06-20,"Under
+Control",
+3,2020.0,1 June 2020,7 June 2020,,"Cases reported from Village Aladipatti, HSC
+Pannaikadu I & II PHC Poolathur, Block
+Mannavanur. District RRT investigated the
+outbreak. House to house survey conducted.
+Mosquito breeding and pipe-line leakage and
+sewage contamination observed. A total of 06
+serum samples collected and sent to DPHL
+Dindigul, of these 03 samples were found positive
+for Dengue by IgM ELISA. All cases treated.
+Fogging done. Source reduction activities
+undertaken. Health education given",,,0,0,,,,
+3,2020.0,1 June 2020,7 June 2020,MH/CND/2020/23/340,Maharashtra,Chandrapur,"Food
+Poisoning",5,0,27-05-20,,"Under
+Control",
+3,2020.0,10 August 2020,16 August 2020,AS/SNT/2020/33/405,Assam,"Sonitpur
+(Tezpur)","Suspected
+Epidemic
+Dropsy",26,3,,13-08-20,"Under
+Surveillance",
+3,2020.0,10 August 2020,16 August 2020,KL/WYN/2020/33/406,Kerala,Wayanad,"Acute
+Diarrheal
+Disease",31,0,,13-08-20,"Under
+Control",
+3,2020.0,10 August 2020,16 August 2020,OR/BSR/2020/33/407,Odisha,Balasore,"Food
+Poisoning",24,0,,16-08-20,"Under
+Control",
+3,2020.0,10 August 2020,16 August 2020,AS/KOK/2020/33/408,Assam,Kokrajhar,"Japanese
+Encephalitis",1,0,,,"Under
+Surveillance",
+3,2020.0,28 December 2020,3 January 2021,AP/ANT/2020/53/527,"Andhra
+Pradesh",Anantapur,"Food
+Poisoning",13,0,,05-01-21,"Under
+Control",
+3,2020.0,28 December 2020,3 January 2021,MH/AMR/2020/53/528,Maharashtra,Amravati,,53,0,,31-12-20,"Under
+Surveillance",
+3,2020.0,28 December 2020,3 January 2021,MP/MNA/2020/53/529,"Madhya
+Pradesh",Morena,"Food
+Poisoning",7,0,,02-01-21,"Under
+Surveillance",
+3,2020.0,28 December 2020,3 January 2021,MG/JTH/2020/53/530,Meghalaya,East Jaintia Hills,Chickenpox,10,0,,04-01-21,"Under
+Surveillance",
+3,2020.0,28 December 2020,3 January 2021,MZ/SER/2020/53/531,Mizoram,Serchhip,,36,0,,30-12-20,"Under
+Surveillance",
+3,2020.0,28 December 2020,3 January 2021,OR/RAY/2020/53/532,Odisha,Rayagada,,31,0,,05-01-21,"Under
+Control",
+3,2020.0,28 December 2020,3 January 2021,AS/TIN/2020/53/534,Assam,Tinsukia,Leptospirosis,1,0,14-12-20,,31-12-20,"A 43 year old female from Village Hijuguri, SC Dhekiajuri,
+BPHC Hapjan. presented with high fever with headache
+followed by myalgia. Blood sample tested positive for
+Leptospira by IgM ELISA. District "
+3,2020.0,28 December 2020,3 January 2021,MH/BED/2020/53/535,Maharashtra,Beed,Chikungunya,10,0,16-10-20,,31-12-20,"Cases were reported from Ananadwadi PHC Yelambghat. 05
+blood samples were collected for Dengue & Chikungunya
+test, out of which 02 samples tested positive for Chikungunya
+by IgM ELISA. Breeding sites "
+3,2020.0,28 December 2020,3 January 2021,MH/BED/2020/53/536,Maharashtra,Beed,Fever,41,0,07-12-20,,31-12-20,"Cases reported from Babhuldara tanda PHC Chaklamba Tq
+Georai. 10 blood samples were taken, all were found negative
+for Dengue & Chikungunya. District RRT investigated the
+outbreak. Health Education wa"
+3,2020.0,28 December 2020,3 January 2021,MH/BED/2020/53/537,Maharashtra,Beed,Chikungunya,15,0,16-09-20,,31-12-20,"Cases reported from Mochipimpalgaon, PHC Nalwandi Tq
+Beed. 15 samples were collected for Dengue & Chikungunya
+test, out of which 07 samples were found positive for
+Chikungunya by IgM ELISA. District R"
+3,2020.0,28 December 2020,3 January 2021,MH/PRB/2020/53/538,Maharashtra,Parbhani,"Acute
+Diarrheal
+Disease",66,0,05-10-20,,31-12-20,"Cases reported from Village Nandgaon, PHC Walur, Block
+Selu.12 water samples sent for test; 07 samples found
+contaminated. District RRT investigated the outbreak. Health
+Education was given regarding "
+4,2020.0,20 January 2020,26 January 2020,CT/DHM/2020/04/0049,Chhattisgarh,Dhamtari,,169,0,,24-01-20,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,GJ/MHS/2020/04/0050,Gujarat,Mahesana,"Acute
+Diarrheal
+Disease",45,0,,24-01-20,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,JH/CHA/2020/04/0051,Jharkhand,Chatra,Chickenpox,42,0,,21-01-20,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,KL/CNR/2020/04/0052,Kerala,Kannur,"Food
+Poisoning",95,0,,21-01-20,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,KL/CNR/2020/04/0053,Kerala,Kannur,"Food
+Poisoning",55,0,,23-01-20,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,CT/BBR/2020/04/0060,Chhattisgarh,Balodabazar,,6,0,,,"Under
+Control","Cases reported from Village Bachordih, SHC Jhumka, PHC
+Sarsiva, Block Balaigarh. District RRT investigated the
+outbreak. All cases treated symptomatically. Health education
+given."
+4,2020.0,20 January 2020,26 January 2020,HR/JJH/2020/04/0061,Haryana,Jhajjar,Chickenpox,11,0,,,"Under
+Control","Cases reported from Village Ramgarh Dhani, PHC Badsa.
+District RRT investigated the outbreak. All cases treated.
+Health education given."
+4,2020.0,20 January 2020,26 January 2020,JH/HAZ/2020/04/0062,Jharkhand,Hazaribagh,,45,0,,,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,JH/SAK/2020/04/0063,Jharkhand,"Saraikela
+Kharsawan",Chickenpox,31,2,,,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,JH/WSI/2020/04/0064,Jharkhand,West Singhbhum,Chickenpox,10,0,,,"Under
+Control",
+4,2020.0,20 January 2020,26 January 2020,KN/KOL/2020/04/0065,Karnataka,Kolar,Diphtheria,5,1,,,"Under
+Surveillance",
+4,2020.0,20 January 2020,26 January 2020,KN/MYS/2020/04/0066,Karnataka,Mysuru,"Acute
+Diarrheal
+Disease",37,0,,,"Under
+Surveillance",
+4,2020.0,8 June 2020,14 June 2020,GJ/BTD/2020/24/341,Gujarat,Botad,CCHF,1,0,,09-06-20,"Under
+Control",
+4,2020.0,8 June 2020,14 June 2020,HP/KNG/2020/24/342,"Himachal
+Pradesh",Kangra,"Acute
+Diarrheal
+Disease",28,0,,13-06-20,"Under
+Control",
+4,2020.0,8 June 2020,14 June 2020,MH/BNR/2020/24/343,Maharashtra,Bhandra,Fever,3,1,,13-06-20,"Under
+Control",
+4,2020.0,8 June 2020,14 June 2020,MP/KHR/2020/24/344,"Madhya
+Pradesh",Khargon,"Food
+Poisoning",49,0,,11-06-20,"Under
+Control",
+4,2020.0,8 June 2020,14 June 2020,,"Cases reported from Jawaharnagar, Muthyampat,
+Mdl. Bazarhathnoor. District RRT investigated
+the outbreak. House to house survey done. All
+cases treated symptomatically. IEC done
+regarding safe drinking water and personal
+hygiene.",,,0,0,,,,
+4,2020.0,8 June 2020,14 June 2020,KL/ERN/2020/24/348,Kerala,Ernakulam,Dengue,20,0,27-05-20,,"Under
+Control",
+4,2020.0,17 August 2020,23 August 2020,JH/GDA/2020/34/409,Jharkhand,Godda,"Japanese
+Encephalitis",5,0,21-08-20,23-08-20,"Under
+Surveillance",
+4,2020.0,17 August 2020,23 August 2020,KN/HAS/2020/34/410,Karnataka,Hassan,"Food
+Poisoning",46,0,17-08-20,17-08-20,"Under
+Control",
+4,2020.0,17 August 2020,23 August 2020,AS/CRG/2020/34/411,Assam,Chirang,"Japanese
+Encephalitis",3,0,12-07-20,,"Under
+Surveillance",
+4,2020.0,17 August 2020,23 August 2020,"(Follow up of 33rd
+week)",Assam,Kokrajhar,"Japanese
+Encephalitis",6,1,,,"Under
+Control","Cases reported from Dotma Borshijhora, Gossaigaon, SC
+Bhalamjora, Khangkhraibari, Athiabari, Baldiabathan
+BPHC Singimari, Bhumka, Gossaichina, Shaktiashram
+MPHC Dudumari CHC Dotma,. District RRT inves"
+4,2020.0,26 October 2020,1 November 2020,AS/KMM/2020/44/450,Assam,Kamrup Metro,"Acute
+Diarrhoeal
+Disease",21,0,,28-10-20,"Under
+Control",
+4,2020.0,26 October 2020,1 November 2020,AS/NGO/2020/44/451,Assam,Nagaon,"Acute
+Diarrhoeal
+Disease",21,2,,30-10-20,"Under
+Control",
+4,2020.0,26 October 2020,1 November 2020,JK/SNR/2020/44/452,"Jammu &
+Kashmir",Srinagar,"Acute
+Diarrheal
+Disease",35,0,,29-10-20,"Under
+Control",
+4,2020.0,26 October 2020,1 November 2020,UA/HDW/2020/44/460,Uttarakhand,Haridwar,"Food
+Poisoning",35,0,,,"Under
+Control","Cases reported from areas of Manawli, Matlabpur, Chwmani,
+Mangalore Roorkee, Haridwar. District RRT investigated the
+outbreak. Active search of cases done. All the cases consumed
+food (buckwheat chapa"
+5,2020.0,27 January 2020,2 February 2020,AP/VKP/2020/05/0072,"Andhra
+Pradesh",Visakhapatnam,"Acute
+Diarrhoeal
+Disease",13,0,,02-02-20,"Under
+Control",
+5,2020.0,27 January 2020,2 February 2020,AS/UAL/2020/05/0073,Assam,Udalguri,Fever,8,0,,30-01-20,"Under
+Surveillance",
+5,2020.0,27 January 2020,2 February 2020,CT/BAS/2020/05/0074,Chhattisgarh,Baster,"Japanese
+Encephalitis",6,1,,29-01-20,"Under
+Surveillance",
+5,2020.0,27 January 2020,2 February 2020,BH/NLD/2020/05/0094,Bihar,Nalanda,Chickenpox,19,0,20-01-20,,"Under
+Control",
+5,2020.0,27 January 2020,2 February 2020,CT/BAS/2020/05/0095,Chhattisgarh,Bastar,"Food
+Poisoning",13,0,17-01-20,,"Under
+Control",
+5,2020.0,27 January 2020,2 February 2020,JH/RCH/2020/05/0096,Jharkhand,Ranchi,Chickenpox,6,0,22-01-20,,"Under
+Control",
+5,2020.0,15 June 2020,21 June 2020,GJ/SBK/2020/25/350,Gujarat,Sabarkantha,"Acute
+Diarrhoeal
+Disease",8,0,,17-06-20,"Under
+Control",
+5,2020.0,15 June 2020,21 June 2020,MH/CND/2020/25/351,Maharashtra,Chandrapur,Hepatitis A,28,0,,18-06-20,"Under
+Control",
+5,2020.0,15 June 2020,21 June 2020,KL/CNR/2020/25/352,Kerala,Kannur,Dengue,174,2,,,"Under
+Control",
+5,2020.0,15 June 2020,21 June 2020,KL/CNR/2020/25/353,Kerala,Kannur,Dengue,94,2,,,"Under
+Control",
+5,2020.0,24 August 2020,30 August 2020,JK/SHP/2020/35/414,"Jammu and
+Kashmir",Shopian,Hepatitis A,8,0,,26-08-20,"Under
+Control",
+5,2020.0,24 August 2020,30 August 2020,PB/FKT/2020/35/415,Punjab,Faridkot,Chickenpox,3,0,,28-08-20,"Under
+Control",
+5,2020.0,24 August 2020,30 August 2020,PN/PON/2020/35/416,Puducherry,Puducherry,Scrub Typhus,1,0,,29-08-20,"Under
+Control",
+5,2020.0,24 August 2020,30 August 2020,AS/KOK/2020/35/417,Assam,Kokrajhar,"Japanese
+Encephalitis",4,0,,,"Under
+Surveillance",
+5,2020.0,24 August 2020,30 August 2020,AS/KOK/2020/35/418,Assam,Kokrajhar,"Acute
+Encephalitis
+Syndrome",2,0,,,"Under
+Surveillance",
+5,2020.0,24 August 2020,30 August 2020,UP/FAT/2020/35/419,Uttar Pradesh,Fatehpur,Dengue,7,0,,,"Under
+Surveillance",
+5,2020.0,24 August 2020,30 August 2020,UP/FAT/2020/35/420,Uttar Pradesh,Fatehpur,Dengue,18,1,,,"Under
+Control",
+5,2020.0,2 November 2020,8 November 2020,AS/NLB/2020/45/461,Assam,Nalbari,"Food
+Poisoning",36,0,,05-11-20,"Under
+Control",
+5,2020.0,2 November 2020,8 November 2020,NL/LON/2020/45/462,Nagaland,Longleng,Scrub Typhus,65,1,,09-11-20,"Under
+Surveillance",
+5,2020.0,2 November 2020,8 November 2020,OR/SON/2020/45/463,Odisha,Subarnapur,Hepatitis A,4,0,,05-11-20,"Under
+Control",
+5,2020.0,2 November 2020,8 November 2020,OR/MBJ/2020/45/464,Odisha,Mayurbhanj,"Food
+Poisoning",26,0,,06-11-20,"Under
+Control",
+5,2020.0,2 November 2020,8 November 2020,MH/KOP/2020/45/465,Maharashtra,Kolhapur,Chikungunya,11,0,,,"Under
+Control","Cases reported from Ichalkaranji. District RRT investigated
+the outbreak. State and District NVBDCP officials were
+informed. House to house survey conducted. Breeding sites
+identified in the area. A t"
+5,2020.0,2 November 2020,8 November 2020,MP/KHR/2020/45/466,"Madhya
+Pradesh",Khargon,Dengue,22,0,,,"Under
+Surveillance","Cases reported from Khargone, Block Kharode, Kasrawad
+and Maheshwar. District RRT investigated the outbreak. State
+and District NVBDCP officials were informed. House to
+house survey conducted. A total"
+6,2020.0,3 February 2020,9 February 2020,AP/CTR/2020/06/0100,"Andhra
+Pradesh",Chittor,"Food
+Poisoning",25,0,,02-02-20,"Under
+Control",
+6,2020.0,3 February 2020,9 February 2020,AS/DBG/2020/06/0101,Assam,Dibrugarh,"Acute
+Diarrheal
+Disease",6,2,,06-02-20,"Under
+Control",
+6,2020.0,3 February 2020,9 February 2020,CT/BLD/2020/06/0102,Chhattisgarh,Balod,Chickenpox,29,0,,07-02-20,"Under
+Control",
+6,2020.0,3 February 2020,9 February 2020,CT/RGN/2020/06/0103,Chhattisgarh,Rajnandgaon,Chickenpox,22,0,,06-02-20,,
+6,2020.0,3 February 2020,9 February 2020,MH/PPM/2020/06/0112,"Arunachal
+Pradesh",Papumpare,Chickenpox,8,0,31-01-20,,"Under
+Control",
+6,2020.0,3 February 2020,9 February 2020,MH/NYG/2020/06/0113,Odisha,Nayagarh,"Food
+Poisoning",5,1,31-01-20,,"Under
+Control",
+6,2020.0,3 February 2020,9 February 2020,Follow up,Kerala,Thrissur,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Mathilakom, HSC Perijanam,
+PHC/Block Mathilakam. District RRT investigated the
+outbreak. Case gave history of travel from Wuhan, China. She
+left from the affected country 23"
+6,2020.0,3 February 2020,9 February 2020,Follow up,Kerala,Kasaragod,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Ajanur, HSC FWC Madiyan,
+PHC Ajanur, Block Periya. District RRT investigated the
+outbreak. Case was a 23 year old male who had travelled from
+Wuhan, China. A total of 162 co"
+6,2020.0,3 February 2020,9 February 2020,Follow up,Kerala,Alappuzha,COVID-19,1,0,,,"Under
+Surveillance","Cases reported from Village Thamarakulam, HSC FWC
+Pachakkadu, PHC Thamarakulam, Block Chunakara. District
+RRT investigated the outbreak. Fever surveillance done. The
+case traveled along with a friend "
+6,2020.0,13 April 2020,19 April 2020,AS/KMR/2020/16/267,Assam,Kamrup,Chickenpox,7,0,,19-04-20,"Under
+control",
+6,2020.0,13 April 2020,19 April 2020,AS/LKM/2020/16/268,Assam,Lakhimpur,Chickenpox,4,0,,19-04-20,"Under
+control",
+6,2020.0,13 April 2020,19 April 2020,KN/KRW/2020/16/269,Karnataka,Uttara Kannada,"Kyasanur
+Forest
+Disease",1,1,,16-04-20,"Under
+Control",
+6,2020.0,13 April 2020,19 April 2020,MH/CND/2020/16/270,Maharashtra,Chandrapur,"Food
+Poisoning",40,0,,14-04-20,"Under
+control",
+6,2020.0,13 April 2020,19 April 2020,TN/NGP/2020/16/271,Tamil Nadu,Nagapatinam,"Acute
+Diarrheal
+Disease",11,0,,19-04-20,"Under
+control",
+6,2020.0,13 April 2020,19 April 2020,MH/GAD/2020/16/272,Maharashtra,Gadchiroli,Malaria,14,1,,,"Under
+control",
+6,2020.0,13 April 2020,19 April 2020,PN/POD/2020/16/273,Puducherry,Puducherry,Cholera,2,0,,,"Under
+control",
+6,2020.0,22 June 2020,28 June 2020,MH/KOP/2020/26/355,Maharashtra,Kolhapur,"Acute
+Diarrheal
+Disease",39,0,21-06-20,28-06-20,"Under
+Control",
+6,2020.0,22 June 2020,28 June 2020,WB/HWR/2020/26/356,West Bengal,Howrah,"Food
+Poisoning",80,0,27-06-20,28-06-20,"Under
+Control",
+6,2020.0,22 June 2020,28 June 2020,MG/EKH/2020/26/357,Meghalaya,East Khasi Hills,"Food
+Poisoning",43,0,14-06-20,,"Under
+Control",
+7,2020.0,10 February 2020,16 February 2020,AS/KRG/2020/07/0116,Assam,Karimganj,"Acute
+Respiratory
+Illness",8,6,,12-02-20,"Under
+Control",
+7,2020.0,10 February 2020,16 February 2020,GJ/BNS/2020/07/0117,Gujarat,Banaskantha,"Suspected
+Measles",9,0,,14-02-20,"Under
+Surveillance",
+7,2020.0,10 February 2020,16 February 2020,GJ/NHS/2020/07/0118,Gujarat,Mahesana,"Suspected
+Measles",5,0,,15-02-20,"Under
+Surveillance",
+7,2020.0,10 February 2020,16 February 2020,GJ/NHS/2020/07/0119,Gujarat,Mahesana,"Suspected
+Measles",10,0,,13-02-20,"Under
+Surveillance",
+7,2020.0,10 February 2020,16 February 2020,JH/ESI/2020/07/0137,Jharkhand,East Singhbhum,Chickenpox,81,0,16-01-20,,"Under
+Control",
+7,2020.0,10 February 2020,16 February 2020,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0079)",Kerala,Thrissur,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Mathilakom, HSC Perijanam,
+PHC/Block Mathilakam. District RRT investigated the
+outbreak. Case gave history of travel from Wuhan, China. She
+left from the affected country 23"
+7,2020.0,10 February 2020,16 February 2020,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0080)",Kerala,Kasaragod,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Ajanur, HSC FWC Madiyan,
+PHC Ajanur, Block Periya. District RRT investigated the
+outbreak. Case was a 23 year old male who had travelled from
+Wuhan, China. A total of 162 co"
+7,2020.0,29 June 2020,5 July 2020,CT/BBR/2020/27/359,Chhattisgarh,Balodabazar,"Food
+Poisoning",43,0,,03-07-20,"Under
+Control",
+7,2020.0,29 June 2020,5 July 2020,MG/EKH/2020/27/360,Meghalaya,"West Khasi Hills
+(Nongstoin)","Acute
+Diarrhoeal
+Disease",4,4,,02-07-20,"Under
+Control",
+7,2020.0,29 June 2020,5 July 2020,MH/JGA/2020/27/361,Maharashtra,Jalgaon,"Acute
+Diarrhoeal
+Disease",74,0,,02-07-20,"Under
+Control",
+7,2020.0,29 June 2020,5 July 2020,MH/KOP/2020/27/362,Maharashtra,Kolhapur,"Food
+Poisoning",48,0,,29-06-20,"Under
+Control",
+7,2020.0,29 June 2020,5 July 2020,TN/TNJ/2020/27/363,Tamil Nadu,Thanjavur,"Acute
+Diarrhoeal
+Disease",57,0,,05-07-20,"Under
+Control",
+7,2020.0,29 June 2020,5 July 2020,AS/MAR/2020/27/364,Assam,Morigaon,"Japanese
+Encephalitis",2,1,,,"Under
+Control",
+7,2020.0,7 September 2020,13 September 2020,HR/PWL/2020/37/436,Haryana,Palwal,"Suspected
+Diphtheria",3,3,,08-09-20,"Under
+Control",
+7,2020.0,7 September 2020,13 September 2020,JH/GDA/2020/37/437,Jharkhand,Godda,"Japanese
+Encephalitis",10,0,,12-09-20,"Under
+Control",
+7,2020.0,7 September 2020,13 September 2020,KN/HAS/2020/37/438,Karnataka,Hassan,"Food
+Poisoning",13,0,,13-09-20,"Under
+Control",
+7,2020.0,7 September 2020,13 September 2020,OR/BSR/2020/37/439,Odisha,Balasore,"Acute
+Diarrheal
+Disease",6,0,,13-09-20,"Under
+Control",
+7,2020.0,7 September 2020,13 September 2020,AS/LKM/2020/37/440,Assam,Lakhimpur,Fever,43,0,,,,
+7,2020.0,16 November 2020,22 November 2020,KL/KOZ/2020/47/477,Kerala,Kozhikode,"Food
+Poisoning",300,0,,19-11-20,"Under
+Control",
+7,2020.0,16 November 2020,22 November 2020,KL/CNR/2020/47/478,Kerala,Kannur,"Visceral
+Leishmaniasis",1,0,,18-11-20,"Under
+Surveillance",
+7,2020.0,16 November 2020,22 November 2020,MG/EKH/2020/47/481,Meghalaya,East Khasi Hills,Scrub Typhus,19,2,07-11-20,,"Under
+Surveillance","Cases reported from Village Shilliang Jashar, CHC Pyursla.
+Block Pynursla. Both genders are affected with females being
+affected more (60%). All age groups affected (youngest being
+8 years of age and "
+8,2020.0,17 February 2020,23 February 2020,AS/TIN/2020/08/0152,Assam,Tinsukia,Chickenpox,16,0,,21-02-20,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,GJ/MIS/2020/08/0153,Gujarat,Mahisagar,"Food
+Poisoning",48,0,,23-02-20,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,GJ/PAT/2020/08/0154,Gujarat,Patan,Hepatitis E,12,0,,21-02-20,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,JH/GDA/2020/08/0155,Jharkhand,Godda,"Suspected
+Measles",9,0,,20-02-20,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,BH/MBN/2020/08/0174,Bihar,Madhubani,Chickenpox,7,0,08-02-20,,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,JK/SRN/2020/08/0175,"Jammu and
+Kashmir",Sriagar,Chickenpox,40,0,04-11-19,,"Under
+Control",
+8,2020.0,17 February 2020,23 February 2020,JK/RAI/2020/08/0176,"Jammu And
+Kashmir",Reasi,"Food
+Poisoning",171,0,13-02-20,,"Under
+Surveillance",
+8,2020.0,17 February 2020,23 February 2020,KN/DKK/2020/08/0177,Karnataka,"Dakshin
+Kannada","Food
+Poisoning",14,0,03-01-20,,"Under
+Control",
+8,2020.0,17 February 2020,23 February 2020,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0079)",Kerala,Thrissur,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Mathilakom, HSC Perijanam,
+PHC/Block Mathilakam. District RRT investigated the
+outbreak. Case gave history of travel from Wuhan, China. She
+left from the affected country 23"
+8,2020.0,17 February 2020,23 February 2020,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0080)",Kerala,Kasaragod,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Ajanur, HSC FWC Madiyan,
+PHC Ajanur, Block Periya. District RRT investigated the
+outbreak. Case was a 23 year old male who had travelled from
+Wuhan, China. A total of 162 co"
+8,2020.0,17 February 2020,23 February 2020,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0081)",Kerala,Alappuzha,COVID-19,1,0,,,"Under
+Surveillance","Cases reported from Village Thamarakulam, HSC FWC
+Pachakkadu, PHC Thamarakulam, Block Chunakara. District
+RRT investigated the outbreak. Fever surveillance done. The
+case traveled along with a friend "
+8,2020.0,27 April 2020,3 May 2020,AS/SBS/2020/18/284,Assam,Sibsagar,"Mushroom
+Poisoning",4,3,,01-05-20,"Under
+Control",
+8,2020.0,27 April 2020,3 May 2020,AS/SNT/2020/18/285,Assam,"Sonitpur
+(Tezpur)","Mushroom
+Poisoning",12,0,,01-05-20,"Under
+control",
+8,2020.0,27 April 2020,3 May 2020,AS/UAL/2020/18/286,Assam,Udalguri,"Food
+Poisoning",17,0,,03-05-20,"Under
+control",
+8,2020.0,27 April 2020,3 May 2020,AS/JRT/2020/18/287,Assam,Jorhat,Chickenpox,5,0,,03-05-20,"Under
+control",
+8,2020.0,27 April 2020,3 May 2020,KL/PLK/2020/18/296,Kerala,Palakkad,Dengue,12,0,,,"Under
+Control",
+8,2020.0,27 April 2020,3 May 2020,KL/TRC/2020/18/297,Kerala,Thrissur,Hepatitis A,15,0,,,"Under
+Control",
+8,2020.0,27 April 2020,3 May 2020,MH/CND/2020/18/298,Maharashtra,Chandrapur,Malaria,35,2,,,"Under
+Control",
+8,2020.0,6 July 2020,12 July 2020,AP/VKP/2020/28/365,"Andhra
+Pradesh",Visakhapatnam,"Acute
+Diarrhoeal
+Disease",99,0,,10-07-20,"Under
+Control",
+8,2020.0,6 July 2020,12 July 2020,AS/BON/2020/28/366,Assam,Bongaigaon,"Japanese
+Encephalitis",4,0,,09-07-20,"Under
+Control",
+8,2020.0,6 July 2020,12 July 2020,AS/DHE/2020/28/367,Assam,Dhemaji,"Food
+Poisoning",17,0,,06-07-20,"Under
+Control",
+8,2020.0,6 July 2020,12 July 2020,,"Cases reported from Village Namonigaon, SC
+Nagapother, PHC Rangapara. District RRT
+investigated the outbreak. State and District
+NVBDCP officials were informed. House to
+house survey conducted. A total of 05 CSF
+sample collected and sent to KCH, Tezpur, all
+were found positive for Japanese Encephalitis by
+IgM ELISA.. All cases treated. Health education
+given",,,0,0,,,,
+8,2020.0,6 July 2020,12 July 2020,AS/GLG/2020/28/370,Assam,Golaghat,"Japanese
+Encephalitis",1,0,22-06-20,,"Under
+Control",
+8,2020.0,6 July 2020,12 July 2020,AS/UAL/2020/28/371,Assam,Udalguri,"Japanese
+Encephalitis",1,0,29-06-20,,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,KN/TUM/2020/48/483,Karnataka,Tumkur,Chikungunya,30,0,,26-11-20,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,MP/MDS/2020/48/484,"Madhya
+Pradesh",Mandsaur,"Food
+Poisoning",108,0,,28-11-20,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,MP/SNI/2020/48/485,"Madhya
+Pradesh",Seoni,"Acute
+Diarrheal
+Disease",120,0,,25-11-20,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,MH/RTG/2020/48/486,Maharashtra,Ratnagiri,Cholera,65,0,,24-11-20,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,OD/HAV/2020/48/487,Odisha,Subarnapur,Chickenpox,11,0,,29-11-20,"Under
+Control",
+8,2020.0,23 November 2020,29 November 2020,MH/NAS/2020/48/488,Maharashtra,Nashik,Chikungunya,32,0,,,"Under
+Surveillance","Cases reported from several blocks namely Yeola, Nashik,
+Sinnar and Niphad. District RRT investigated the outbreak.
+District NVBDCP officials were informed. House to house
+fever survey done. Out of 32"
+8,2020.0,23 November 2020,29 November 2020,MH/OSM/2020/48/489,Maharashtra,Osmanabad,Dengue,9,0,,,"Under
+Surveillance","Cases reported from Village Nagur, SC Kanegaon, PHC
+Bhatagali, Block Lohara. District RRT investigated the
+outbreak. District NVBDCP officials were informed. House to
+house fever survey done. Out of 0"
+8,2020.0,23 November 2020,29 November 2020,MH/OSM/2020/48/490,Maharashtra,Osmanabad,"Dengue &
+Chikungunya",7,0,,,"Under
+Control","Cases reported from Village Lohara Sc Kanegaon, PHC
+Hipparga Rao, Block Lohara. District RRT investigated the
+outbreak. District NVBDCP officials were informed. House to
+house fever survey done. Out o"
+8,2020.0,23 November 2020,29 November 2020,MH/PNE/2020/48/491,Maharashtra,Pune,Dengue,16,1,,,"Under
+Surveillance","Cases reported from several PHC Mandavgan, Palasdev,
+Rajgurunagar, Karanjawane. District RRT investigated the
+outbreak. District NVBDCP officials were informed. House to
+house fever survey done. Out o"
+9,2020.0,,,"AS/CRG/2020/09/
+0178",Assam,Chirang,Chickenpox,6,2,20-02-20,25-02-20,Under Control,
+9,2020.0,,,"AS/DBG/2020/09/
+0179",Assam,Dibrugarh,Hepatitis A,3,0,17-02-20,26-02-20,"Under
+Surveillance",
+9,2020.0,,,"AS/DBG/2020/09/
+0180",Assam,Dibrugarh,"Food
+Poisoning",15,0,26-02-20,28-02-20,"Under
+Surveillance",
+9,2020.0,,,"AS/JRT/2020/09/0
+181",Assam,Jorhat,"Suspected
+Typhoid",9,0,17-02-20,24-02-20,"Under
+Surveillance",
+9,2020.0,4 May 2020,10 May 2020,KL/KAS/2020/19/299,Kerala,Kasaragod,Dengue,44,0,,11-05-20,"Under
+Surveillance",
+9,2020.0,4 May 2020,10 May 2020,KL/KOA/2020/19/300,Kerala,Kollam,Dengue,13,1,,11-05-20,"Under
+Surveillance",
+9,2020.0,4 May 2020,10 May 2020,AS/NLB/2020/19/301,Assam,Nalbari,Chickenpox,4,0,,,"Under
+Control",
+9,2020.0,4 May 2020,10 May 2020,CT/RPR/2020/19/302,Chhattisgarh,Raipur,Hepatitis E,65,0,,,"Under
+Control",
+9,2020.0,4 May 2020,10 May 2020,GJ/SRT/2020/19/03,Gujarat,Surat,Chickenpox,14,0,,,"Under
+Control",
+9,2020.0,4 May 2020,10 May 2020,KL/PTH/2020/19/304,Kerala,Pathanamthitta,Dengue,18,0,,,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/374,Assam,Dhemaji,"Japanese
+Encephalitis",1,1,,15-07-20,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/375,Assam,Lakhimpur,"Japanese
+Encephalitis",1,0,,19-07-20,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/376,Meghalaya,"South West Garo
+Hills","Acute
+Diarrhoeal
+Diarrhoea",42,1,,14-07-20,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/379,Assam,"Karbi- Anglog
+(Diphu)","Japanese
+Encephalitis",1,1,,,"Under
+Surveillance",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/380,Assam,Kokrajhar,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/381,Assam,Kokrajhar,"Food
+Poisoning",3,2,,,"Under
+Control",
+9,2020.0,13 July 2020,19 July 2020,MH/AMN/2020/29/382,Assam,Marigaon,"Japanese
+Encephalitis",3,1,,,"Under
+Control",
+9,2020.0,30 November 2020,6 December 2020,AS/DBG/2020/49/497,Assam,Dibrugarh,"Food
+Poisoning",3,3,,04-12-20,"Under
+Surveillance",
+9,2020.0,30 November 2020,6 December 2020,CH/CHD/2020/49/498,Chandigarh,Chandigarh,Dengue,13,0,,09-12-20,"Under
+Surveillance",
+9,2020.0,30 November 2020,6 December 2020,MH/PNE/2020/49/502,Maharashtra,Pune,Dengue,5,0,01-06-20,,"Under
+Control","Cases were reported from Khed, Rajgurunagar, Urban,
+Rajgurunagar. All 05 serum samples tested positive for
+Dengue by IgM ELISA. Container survey, Fogging,
+counselling to patients was done."
+9,2020.0,30 November 2020,6 December 2020,MH/STA/2020/49/503,Maharashtra,Satara,Dengue,27,0,13-11-20,,"Under
+Surveillance","Cases reported from Village Belade Bk, SC Belavade, PHC
+Rethare, Block Karad. Uncovered water storing practices
+leading to increased density of mosquito larva. 12 serum
+samples were collected and sent"
+10,2020.0,,,AS/KRG/2020/10/0210,Assam,Karimganj,"Suspected
+Measles",5,0,05-03-20,06-03-20,"Under
+Surveillance","Cases reported from SC Lamar Bahadupur Medha,
+BPHC Girishganj. District RRT investigated the
+outbreak. House to house survey conducted. Throat
+swab and serum samples collected and result
+awaited. All "
+10,2020.0,,,BH/BUX/2020/10/0211,Bihar,Buxar,"Acute
+Diarrhoeal
+Disease",50,0,03-03-20,07-03-20,"Under
+Surveillance",
+10,2020.0,,,BH/PAC/2020/10/0212,Bihar,"West
+Champaran
+(Bettiah)","Suspected
+Measles",23,0,06-02-20,03-03-20,"Under
+Surveillance",
+10,2020.0,,,CG/RGR/2020/10/0213,"Chhattis
+garh",Raigarh,Chickenpox,11,0,01-03-20,03-03-20,"Under
+Surveillance","Cases reported from Village Bade Dumarpali, SHC
+Pamgarh, CHC Chaple. District RRT investigated
+the outbreak. Active case search conducted. All
+cases treated. Health camp organized in the affected
+area"
+10,2020.0,,,AS/DAR/2020/10/0235,Assam,"Darrang
+(Mangaldoi)",Chickenpox,4,0,,,"Under
+Surveillance",
+10,2020.0,,,"Kerala
+(Follow up of 5th Week
+Outbreak ID. (0079)",Kerala,Thrissur,COVID-19,1,0,,,"Under
+Surveillance","Case reported from Village Mathilakom, HSC Perijanam,
+PHC/Block Mathilakam. District RRT investigated the
+outbreak. Case gave history of travel from Wuhan, China. She
+left from the affected country 23"
+11,2020.0,,,AR/AJW/2020/11/0246,"Arunachal
+Pradesh",Anjaw,"Food
+Poisoning",27,2,14-03-20,14-03-20,"Under
+Surveillance",
+11,2020.0,,,AS/DAR/2020/11/0247,Assam,"Darrang
+(Mangaldoi)","Food
+Poisoning",70,0,09-03-20,11-03-20,Under Control,
+11,2020.0,,,AS/LKM/2020/11/0248,Assam,Lakhimpur,"Food
+Poisoning",16,0,12-03-20,15-03-20,"Under
+Surveillance",
+11,2020.0,,,GJ/MHS/2020/11/0249,Gujarat,Mahesana,Measles,7,0,08-03-20,11-03-20,"Under
+Surveillance",
+11,2020.0,,,BH/MBN/2020/11/0257,Bihar,Madhubani,Chickenpox,51,0,,,"Under
+Surveillance",
+11,2020.0,,,BH/NLD/2020/11/0258,Bihar,Nalanda,Chickenpox,15,0,,,"Under
+Surveillance",
+11,2020.0,,,MH/LTR/2020/11/0259,Maharashtra,Latur,"Food
+Poisoning",10,0,,,"Under
+Control",
+11,2020.0,,,TN/PER/2020/11/0260,Tamil Nadu,Perambalur,Chickenpox,7,0,,,"Under
+Control",
+11,2020.0,,,,Delhi,,,7,0,,,,
+11,2020.0,,,,Kerala,,,24,0,,,,
+11,2020.0,,,,Maharashtra,,,32,0,,,,
+12,2020.0,16 March 2020,22 March 2020,BH/BHJ/2020/12/0250,Bihar,Bhojpur,Chickenpox,28,0,,16-03-20,"Under
+Control",
+12,2020.0,16 March 2020,22 March 2020,BH/BUX/2020/12/0251,Bihar,Buxar,Chickenpox,21,0,,19-03-20,"Under
+Control",
+12,2020.0,16 March 2020,22 March 2020,BH/KTH/2020/12/0252,Bihar,Katihar,Chickenpox,17,0,,20-03-20,"Under
+Control",
+12,2020.0,16 March 2020,22 March 2020,GJ/BTA/2020/12/0253,Gujarat,Botad,"Crimean
+Congo
+Haemorrhagi
+c Fever",1,0,,18-03-20,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,AS/SNT/2020/15/258,Assam,Sonitpur,"Food
+Poisoning",6,0,,13-04-20,"Under
+Surveillance",
+15,2020.0,6 April 2020,12 April 2020,DN/DNH/2020/15/259,"Dadra and
+Nagar Haveli","Dadra and Nagar
+Haveli","Suspected
+Mumps",5,0,,08-04-20,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,HP/KNG/2020/15/260,"Himachal
+Pradesh",Jawali Kangra,"Acute Viral
+Hepatitis",195,1,,11-04-20,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,KN/CKR/2020/15/261,Karnataka,Chikkamgaluru,Fever,26,0,,12-04-20,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,KN/RCR/2020/15/262,Karnataka,Raichur,"Acute
+Diarrhoeal
+Disease",42,0,,11-04-20,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,CT/RPR/2020/15/263,Chhattisgarh,Raipur,Hepatitis E,9,0,,,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,KL/KOZ/2020/15/264,Kerala,Kozhikode,"Hepatitis A
+(Suspected)",16,0,,,"Under
+Surveillance",
+15,2020.0,6 April 2020,12 April 2020,TN/VIR/2020/15/265,Tamil Nadu,Virudhunagar,Typhoid,14,0,,,"Under
+Control",
+15,2020.0,6 April 2020,12 April 2020,TN/VEL/2020/15/266,Tamil Nadu,Vellor-Ranipet,"Acute
+Diarrheal
+Disease",10,0,,,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,AS/KMR/2020/17/274,Assam,Kamrup,Typhoid,45,0,,21-04-20,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,AS/NGO/2020/17/275,Assam,Nagaon,Leptospirosis,2,1,,22-04-20,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,AS/DAR/2020/17/276,Assam,Darrang,"Bacillary
+Dysentery",26,0,,29-04-20,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,BH/MBN/2020/17/277,Bihar,Madhubani,Chickenpox,83,0,,25-04-20,"Under
+Surveillance",
+17,2020.0,20 April 2020,26 April 2020,AS/SNT/2020/17/281,Assam,"Sonitpur
+(Tezpur)",Scrub Typhus,2,0,,,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,AS/SNT/2020/17/282,Assam,"Sonitpur
+(Tezpur)","Food
+Poisoning",6,0,,,"Under
+Control",
+17,2020.0,20 April 2020,26 April 2020,KL/ERN/2020/17/283,Kerala,Ernakulam,Dengue,17,0,,,"Under
+Surveillance",
+36,2020.0,31 August 2020,6 September 2020,AR/WSN/2020/36/421,"Arunachal
+Pradesh",Leparada,Scrub Typhus,2,2,,28-08-20,"Under
+Control",
+36,2020.0,31 August 2020,6 September 2020,AS/CRG/2020/36/422,Assam,Chirang,,1,1,,05-09-20,,
+36,2020.0,31 August 2020,6 September 2020,CH/BLD/2020/36/423,Chhattisgarh,Balod,"Acute
+Diarrhoeal
+Disease",206,0,,02-09-20,"Under
+Control",
+36,2020.0,31 August 2020,6 September 2020,HR/MWT/2020/36/424,Haryana,Mewat,"Suspected
+Diphtheria",27,8,,27-08-20,"Under
+Surveillance",
+36,2020.0,31 August 2020,6 September 2020,"(Follow Up of 392 of
+31st week)","Arunachal
+Pradesh",Kumey,Scrub Typhus,51,2,03-07-20,,"Under
+Control","Cases reported from Koloriang, Damin, Nyapin, Sarli, Parsi
+Parlo, Nyapin, under Kurung. District RRT investigated the
+outbreak. State and District NVBDCP officials were
+informed. House to house survey"
+43,2020.0,,,1.,Maharashtra,Ahmednagar,"Food
+Poisoning",45,0,17-10-20,19-10-20,"Under
+Control",
+43,2020.0,,,2.,Tamil Nadu,"Ramanathapur
+am-
+Paramakudi",Dengue,21,0,15-10-20,26-10-20,"Under
+Control",
+46,2020.0,,,AS/LKM/2020/46/467,Assam,Lakhimpur,"Food
+Poisoning",31,0,,12-11-20,"Under
+Control","Cases reported from Korokoni, SC
+Goroimari, BPHC Boginodi. District
+RRT investigated the outbreak. Cases
+consumed food in social ceremony and
+presented with symptoms of vomiting
+and loose motion. 02 s"
+46,2020.0,,,CH/CHD/2020/46/468,Chandigarh,Chandigarh,Dengue,11,0,,15-11-20,"Under
+Control","Cases reported from Manimajra,
+Maulijagran, Dhanas. District RRT
+investigated the outbreak. State and
+District NVBDCP officials were
+informed. House to house survey done.
+All 11 serum samples collecte"
+46,2020.0,,,KN/HAV/2020/46/469,Karnataka,Haveri,"Food
+Poisoning",41,0,,15-11-20,"Under
+Control","Cases reported from Village Maruthipur,
+GP Yalvagi, Taluk Savanur. District RRT
+investigated the outbreak. Active search
+of cases done. All the cases consumed
+food in a social ceremony and presented
+s"
+46,2020.0,,,AS/KOK/2020/46/472,Assam,Kokrajhar,Malaria,8,0,,,"Under
+Control","Cases reported from Village/SC Haldibari & Longabasti,
+BPHC Dotma Athiabari. District RRT investigated the
+outbreak. State and District NVBDCP officials were
+informed. Active search of cases done. Out"
+46,2020.0,,,KN/HAS/2020/46/473,Karnataka,Hassan,Cholera,37,0,,,"Under
+Control","Cases reported from urban areas of Ambedkara Nagar &
+Gandhi Nagar, Holenarasipura Urban, Block Holenarasipura.
+District RRT investigated the outbreak. 07 stool samples
+collected were found positive fo"
+46,2020.0,,,MH/AMN/2020/46/474,Maharashtra,Ahmednagar,Chikungunya,40,0,,,"Under
+Control","Cases reported from Village Pimpalgaon Turk, Taluk Parner.
+District RRT investigated the outbreak. State and District
+NVBDCP officials were informed. House to house survey
+done. 5 blood samples collec"
+46,2020.0,,,MH/AMN/2020/46/475,Maharashtra,Ahmednagar,Chikungunya,25,0,,,"Under
+Control","Cases reported from Village Bande wasti, Takali
+Dhokeshawar, Taluka Parner. District RRT investigated the
+outbreak. State and District NVBDCP officials were
+informed. House to house survey done. Out o"

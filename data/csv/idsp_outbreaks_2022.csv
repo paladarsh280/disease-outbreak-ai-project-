@@ -1,0 +1,696 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2022.0,7 March 2022,13 March 2022,GJ/NAV/2022/10/058,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",57,0,,08-03-22,"Under
+Surveillance",
+0,2022.0,7 March 2022,13 March 2022,GJ/GAN/2022/10/059,Gujarat,Gandhinagar,"Acute
+Diarrheal
+Disease",14,0,,06-03-22,"Under
+Surveillance",
+0,2022.0,7 March 2022,13 March 2022,GJ/AND/2022/10/060,Gujarat,Anand,"Acute
+Gastroenteritis",24,1,,03-03-22,"Under
+Surveillance",
+0,2022.0,7 March 2022,13 March 2022,KL/THI/2022/10/070,Kerala,Trivandrum,Dengue,9,0,,,"Under
+Surveillance",
+0,2022.0,16 May 2022,22 May 2022,,Karnataka,,,0,0,,,Completed,
+0,2022.0,16 May 2022,22 May 2022,,Karnataka,,,0,1,,,Completed,
+0,2022.0,25 July 2022,31 July 2022,CT/BBR/2022/30/578,Chhattisgarh,Baloda Bazar,"Food
+Poisoning",3,1,29-07-22,29-07-22,Under Control,
+0,2022.0,25 July 2022,31 July 2022,CT/BBR/2022/30/579,Chhattisgarh,Baloda Bazar,"Acute
+Diarrheal
+Disease",12,0,24-07-22,26-07-22,Under Control,
+0,2022.0,25 July 2022,31 July 2022,CT/BBR/2022/30/580,Chhattisgarh,Baloda Bazar,"Acute
+Diarrheal
+Disease",31,0,22-07-22,26-07-22,Under Control,
+0,2022.0,25 July 2022,31 July 2022,CT/MHN/2022/30/581,Chhattisgarh,Mahasamund,"Acute
+Diarrheal
+Disease",20,0,26-07-22,28-07-22,Under Control,
+0,2022.0,25 July 2022,31 July 2022,CT/BBR/2022/30/601,Chhattisgarh,Baloda Bazar,"Acute
+Diarrheal
+Disease",19,0,,,"Under
+Control",
+0,2022.0,25 July 2022,31 July 2022,CT/MHN/2022/30/602,Chhattisgarh,Mahasamund,Malaria,9,1,,,"Under
+Control",
+0,2022.0,25 July 2022,31 July 2022,JH/JAT/2022/30/603,Jharkhand,Jamtara,Chickenpox,6,0,,,"Under
+Control",
+0,2022.0,3 October 2022,9 October 2022,GJ/GAN/2022/40/800,Gujarat,Gandhinagar,"Food
+Poisoning",114,0,03-10-22,04-10-22,Under Control,
+0,2022.0,3 October 2022,9 October 2022,KN/BDR/2022/40/801,Karnataka,Bidar,Rabies,1,1,04-10-22,06-10-22,Under Control,
+0,2022.0,3 October 2022,9 October 2022,KN/KPP/2022/40/802,Karnataka,Koppal,Chikungunya,33,0,06-10-22,07-10-22,Under Control,
+0,2022.0,3 October 2022,9 October 2022,CT/SBT/2022/40/806,Chhattisgarh,Dantewada,"Acute
+Diarrheal
+Disease",15,2,,,"Under
+Control",
+0,2022.0,12 December 2022,18 December 2022,GJ/KAJ/2022/50/988,Gujarat,Anand,"Acute
+Diarrheal
+Disease",25,0,17-12-2022,17-12-2022,"Under
+Control",
+0,2022.0,12 December 2022,18 December 2022,KN/KAJ/2022/50/989,Karnataka,Bagalakote,Chickenpox,12,0,16-12-22,17-12-22,"Under
+Surveillance",
+0,2022.0,12 December 2022,18 December 2022,KN/KAJ/2022/50/997,Karnataka,Chikkaballapura,Rabies,4,1,,,"Under
+Surveillance",
+0,2022.0,12 December 2022,18 December 2022,KL/KAJ/2022/50/998,Kerala,Palakkad,Food Poisoning,13,0,,,"Under
+Surveillance",
+1,2022.0,3 January 2022,9 January 2022,JH/GDA/2022/01/001,Jharkhand,Godda,Measles,9,0,,09-01-22,"Under
+Surveillance",
+1,2022.0,3 January 2022,9 January 2022,MG/JTH/2022/01/002,Meghalaya,"East Jaintia
+Hills","Acute
+Diarrheal
+Disease",160,0,,02-01-22,"Under
+Surveillance",
+1,2022.0,14 March 2022,20 March 2022,KN/ERN/2022/11/074,Karnataka,Haveri,"Acute
+Diarrheal
+Disease",25,0,,18-03-22,Under Control,
+1,2022.0,14 March 2022,20 March 2022,KN/ERN/2022/11/075,Karnataka,Haveri,"Acute
+Diarrheal
+Disease",36,0,,19-03-22,"Under
+Surveillance",
+1,2022.0,14 March 2022,20 March 2022,KL/ERN/2022/11/076,Kerala,Idukki,Chickenpox,17,0,,15-03-22,Under Control,
+1,2022.0,1 August 2022,7 August 2022,CT/JAN/2022/31/606,Chhattisgarh,Janjgir - Champa,"Acute
+Diarrheal
+Disease",16,0,30-07-22,01-08-22,Under Control,
+1,2022.0,1 August 2022,7 August 2022,KN/BEL/2022/31/607,Karnataka,Ballari,Cholera,147,0,05-08-22,05-08-22,Under Control,
+1,2022.0,1 August 2022,7 August 2022,KN/DHA/2022/31/608,Karnataka,Dharwad,"Acute
+Diarrheal
+Disease",17,0,03-08-22,04-08-22,Under Control,
+1,2022.0,1 August 2022,7 August 2022,MP/HAS/2022/31/623,"Madhya
+Pradesh",Hoshangabad,"Acute
+Diarrheal
+Disease",17,0,,,"Under
+Control",
+1,2022.0,1 August 2022,7 August 2022,PB/SAS/2022/31/624,Punjab,S.A.S Nagar,"Hand Foot and
+Mouth Disease",9,0,,,"Under
+Control",
+1,2022.0,10 October 2022,16 October 2022,GJ/DAN/2022/41/807,Gujarat,Dang,"Food
+Poisoning",102,0,14-10-2022,15-10-2022,Under Control,
+1,2022.0,10 October 2022,16 October 2022,JH/KUT/2022/41/808,Jharkhand,Khunti,"Fever with
+Rash",3,0,15-10-2022,15-10-2022,Under Control,
+1,2022.0,10 October 2022,16 October 2022,KN/CKR/2022/41/809,Karnataka,Chikkaballapura,Rabies,2,2,07-06-22,13-10-22,Under Control,
+1,2022.0,10 October 2022,16 October 2022,KN/DKK/2022/41/821,Karnataka,"Dakshina
+Kannada",Leptospirosis,1,1,,,"Under
+Control",
+1,2022.0,10 October 2022,16 October 2022,KL/ALP/2022/41/822,Kerala,Alappuzha,Food Poisoning,8,0,,,"Under
+Control",
+1,2022.0,10 October 2022,16 October 2022,KL/MLP/2022/41/823,Kerala,Malappuram,Hepatitis A,13,0,,,"Under
+Surveillance",
+1,2022.0,10 October 2022,16 October 2022,KL/TRC/2022/41/824,Kerala,Thrissur,Hepatitis A,13,0,,,"Under
+Surveillance",
+1,2022.0,10 October 2022,16 October 2022,MH/PNE/2022/41/825,Maharashtra,Pune,Dengue,16,0,,,"Under
+Control",
+1,2022.0,19 December 2022,25 December 2022,CT/BLD/2022/51/999,Chhattisgarh,Balod,"Acute
+Diarrheal
+Disease",15,0,19-12-2022,20-12-2022,"Under
+Control",
+1,2022.0,19 December 2022,25 December 2022,HR/PNP/2022/51/1000,Haryana,Panipat,Measles,7,0,03-12-22,20-12-22,"Under
+Control",
+1,2022.0,19 December 2022,25 December 2022,KN/DVA/2022/51/1001,Karnataka,Davangere,Leptospirosis,1,1,19-12-22,20-12-22,"Under
+Surveillance",
+1,2022.0,19 December 2022,25 December 2022,KN/DKK/2022/51/1002,Karnataka,"Dakhina
+Kannada",Leptospirosis,1,1,24-11-22,20-12-22,"Under
+Control",
+1,2022.0,19 December 2022,25 December 2022,GJ/SRT/2022/51/1012,Gujarat,Surat,Measles,15,0,,,"Under
+Control",
+1,2022.0,19 December 2022,25 December 2022,MH/AGB/2022/51/1003,Maharashtra,Aurangabad,Measles,6,0,,,"Under
+Control",
+2,2022.0,10 January 2022,16 January 2022,JH/PAK/2022/02/003,Jharkhand,Pakur,"Fever with
+Rashes",7,0,,16-01-22,Under Control,
+2,2022.0,10 January 2022,16 January 2022,MH/GAD/2022/02/004,Maharashtra,Gadchiroli,Malaria,7,2,,14-01-22,"Under
+Surveillance",
+2,2022.0,21 March 2022,27 March 2022,GJ/NAV/2022/12/087,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",19,0,,27-03-22,"Under
+Surveillance",
+2,2022.0,21 March 2022,27 March 2022,GJ/KHD/2022/12/088,Gujarat,Kheda,"Acute
+Diarrheal
+Disease",19,0,,23-03-22,"Under
+Surveillance",
+2,2022.0,21 March 2022,27 March 2022,GJ/BVN/2022/12/089,Gujarat,Bhavnagar,"Crimean-
+Congo
+hemorrhagic
+fever",1,0,,24-03-22,"Under
+Surveillance",
+2,2022.0,21 March 2022,27 March 2022,GJ/SRD/2022/12/090,Gujarat,Surendranagar,Food Poisoning,57,0,,27-03-22,"Under
+Surveillance",
+2,2022.0,30 May 2022,5 June 2022,AP/KUR/2022/22/350,"Andhra
+Pradesh",Nandyal,Food Poisoning,13,2,31-05-2022,02-06-2022,Under Control,
+2,2022.0,30 May 2022,5 June 2022,AS/BKA/2022/22/351,Assam,Baksa,"Acute
+Diarrheal
+Disease",15,0,31-05-2022,31-05-2022,Under Control,
+2,2022.0,30 May 2022,5 June 2022,AS/BON/2022/22/352,Assam,Bongaigaon,Food Poisoning,20,0,04-06-2022,04-06-2022,Under Control,
+2,2022.0,30 May 2022,5 June 2022,AP/KUR/2022/22/390,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",16,1,,,"Under
+Control",
+2,2022.0,30 May 2022,5 June 2022,AP/KUR/2022/22/391,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",5,1,,,"Under
+Control",
+2,2022.0,30 May 2022,5 June 2022,AR/UPS/2022/22/392,"Arunachal
+Pradesh",Upper Siang,Malaria,36,0,,,"Under
+Control",
+2,2022.0,8 August 2022,14 August 2022,CT/MED/2022/32/626,Chhattisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",10,0,09-08-22,10-08-22,Under Control,
+2,2022.0,8 August 2022,14 August 2022,JH/MED/2022/32/627,Jharkhand,Lohardaga,"Food
+Poisoning",7,0,07-08-22,10-08-22,Under Control,
+2,2022.0,8 August 2022,14 August 2022,KL/MED/2022/32/628,Kerala,Kollam,"Food
+Poisoning",8,0,10-08-22,16-08-22,"Under
+Surveillance",
+2,2022.0,8 August 2022,14 August 2022,CT/MED/2022/32/636,Chhattisgarh,Bilaspur,"Acute
+Diarrheal
+Disease",24,0,,,"Under
+Control",
+2,2022.0,8 August 2022,14 August 2022,JK/MED/2022/32/637,"Jammu and
+Kashmir",Baramulla,Chickenpox,70,0,,,"Under
+Control",
+2,2022.0,8 August 2022,14 August 2022,WB/MED/2022/32/638,West Bengal,Uttar Dinajpur,Measles,38,0,,,"Under
+Control",
+2,2022.0,17 October 2022,23 October 2022,DL/DLW/2022/42/827,Delhi,West Delhi,Measles,2,0,20-10-22,20-10-22,Under Control,
+2,2022.0,17 October 2022,23 October 2022,JH/LOH/2022/42/828,Jharkhand,Lohardaga,Fever,45,0,15-10-22,17-10-22,Under Control,
+2,2022.0,17 October 2022,23 October 2022,JH/SBG/2022/42/829,Jharkhand,Sahebganj,"Acute
+Diarrheal
+Disease",5,0,18-10-22,19-10-22,Under Control,
+2,2022.0,17 October 2022,23 October 2022,AP/KUR/2022/42/837,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",32,0,,,"Under
+Control",
+2,2022.0,17 October 2022,23 October 2022,KL/PLK/2022/42/838,Kerala,Palakkad,Chickenpox,31,0,,,"Under
+Surveillance",
+2,2022.0,17 October 2022,23 October 2022,MH/PNE/2022/42/839,Maharashtra,Pune,Dengue,10,0,,,"Under
+Control",
+2,2022.0,17 October 2022,23 October 2022,TN/TVR/2022/42/840,Tamil Nadu,Thiruvarur,"Acute
+Diarrheal
+Disease",11,1,,,"Under
+Control",
+2,2022.0,26 December 2022,1 January 2023,KN/CKR/2022/52/1019,Karnataka,Chikkaballapura,Fever,15,0,24-12-22,30-12-22,"Under
+Control",
+2,2022.0,26 December 2022,1 January 2023,KN/SHI/2022/52/1020,Karnataka,Shivamogga,"Food
+Poisoning",25,0,26-12-22,28-12-22,"Under
+Surveillance",
+2,2022.0,26 December 2022,1 January 2023,CT/BLD/2022/52/1027,Chhattisgarh,Balod,"Scrub
+Typhus",2,0,,,"Under
+Control",
+3,2022.0,17 January 2022,23 January 2022,JH/WSI/2022/03/005,Jharkhand,"West
+Singhbhum",Chickenpox,12,0,,22-01-22,"Under
+Surveillance",
+3,2022.0,17 January 2022,23 January 2022,JH/GDA/2022/03/006,Jharkhand,Godda,Measles,3,0,,22-01-22,"Under
+Surveillance",
+3,2022.0,17 January 2022,23 January 2022,KL/IDK/2022/03/007,Kerala,Idukki,Food Poisoning,16,0,,20-01-22,Under Control,
+3,2022.0,17 January 2022,23 January 2022,KL/TRC/2022/03/008,Kerala,Thrissur,Kala-Azar,1,0,,24-01-22,"Under
+Surveillance",
+3,2022.0,17 January 2022,23 January 2022,GJ/PAT/2022/03/011,Gujarat,Patan,"Acute
+Diarrheal
+Disease",7,0,,,"Under
+Surveillance",
+3,2022.0,28 March 2022,3 April 2022,JH/SBG/2022/13/104,Jharkhand,Sahibganj,Measles,63,0,,29-03-22,Under Control,
+3,2022.0,28 March 2022,3 April 2022,JH/GDA/2022/13/105,Jharkhand,Godda,Measles,2,0,,30-03-22,Under Control,
+3,2022.0,28 March 2022,3 April 2022,KL/ERN/2022/13/106,Kerala,Ernakulam,"Acute
+Diarrheal
+Disease",21,0,,06-04-22,"Under
+Surveillance",
+3,2022.0,6 June 2022,12 June 2022,AS/DBG/2022/23/397,Assam,Dibrugarh,"Acute
+Diarrheal
+Disease",18,0,10-06-2022,11-06-2022,Under Control,
+3,2022.0,6 June 2022,12 June 2022,AS/KAD/2022/23/398,Assam,Karbi Anglong,"Acute
+Diarrheal
+Disease",54,0,09-06-2022,10-06-2022,Under Control,
+3,2022.0,6 June 2022,12 June 2022,AS/SNT/2022/23/399,Assam,Sonitpur,Dengue,2,0,03-06-2022,08-06-2022,Under Control,
+3,2022.0,6 June 2022,12 June 2022,AP/KUR/2022/23/435,"Andhra
+Pradesh",Nandyal,"Acute
+Diarrheal
+Disease",10,0,,,"Under
+Control",
+3,2022.0,15 August 2022,21 August 2022,AS/BON/2022/33/639,Assam,Bongaigaon,"Japanese
+Encephalitis",2,0,16-08-22,16-08-22,Under Control,
+3,2022.0,15 August 2022,21 August 2022,HR/YNN/2022/33/640,Haryana,Yamuna Nagar,"Acute
+Diarrheal
+Disease",25,0,18-08-22,18-08-22,Under Control,
+3,2022.0,15 August 2022,21 August 2022,KN/BGK/2022/33/641,Karnataka,Bagalkote,"Acute
+Diarrheal
+Disease",111,0,18-08-22,19-08-22,Under control,
+3,2022.0,15 August 2022,21 August 2022,AS/GLP/2022/33/652,Assam,Goalpara,"Japanese
+Encephalitis",2,1,,,"Under
+Control",
+3,2022.0,24 October 2022,30 October 2022,AP/LHT/2022/43/841,"Arunachal
+Pradesh",Lohit,"Acute
+Diarrheal
+Disease
+(Shigella)",116,0,25-10-22,25-10-22,Under Control,
+3,2022.0,24 October 2022,30 October 2022,JH/DMK/2022/43/842,Jharkhand,Dumka,Dengue,3,0,22-10-22,28-10-22,Under Control,
+3,2022.0,24 October 2022,30 October 2022,KN/BEG/2022/43/843,Karnataka,Belagavi,Cholera,328,1,25-10-22,26-10-22,Under Control,
+3,2022.0,24 October 2022,30 October 2022,AP/KUR/2022/43/851,"Andhra
+Pradesh",Kurnool,"Acute Diarrheal
+Disease",5,0,,,"Under
+Control",
+3,2022.0,24 October 2022,30 October 2022,CT/RGR/2022/43/852,Chhattisgarh,Raigarh,"Acute Diarrheal
+Disease",18,0,,,"Under
+Control",
+3,2022.0,24 October 2022,30 October 2022,KN/BIJ/2022/43/853,Karnataka,Vijayapura,Chikungunya,20,0,,,"Under
+Control",
+3,2022.0,24 October 2022,30 October 2022,KL/ERN/2022/43/854,Kerala,Ernakulam,Chickenpox,12,0,,,"Under
+Surveillance",
+4,2022.0,24 January 2022,30 January 2022,JH/GDA/2022/04/013,Jharkhand,Godda,Measles,1,0,,28-01-22,"Under
+Surveillance",
+4,2022.0,24 January 2022,30 January 2022,JH/GDA/2022/04/014,Jharkhand,Godda,Measles,16,0,,30-01-22,"Under
+Surveillance",
+4,2022.0,24 January 2022,30 January 2022,JH/HAZ/2022/04/015,Jharkhand,Hazaribagh,"Japanese
+Encephalitis",1,0,,25-01-22,Under Control,
+4,2022.0,24 January 2022,30 January 2022,JH/PAK/2022/04/016,Jharkhand,Pakur,"Fever with
+Rash",6,0,,25-01-22,"Under
+Surveillance",
+4,2022.0,4 April 2022,10 April 2022,KN/DKK/2022/14/126,Karnataka,"Dakshina
+Kannada","Acute
+Diarrheal
+Disease",12,0,,03-04-22,Under Control,
+4,2022.0,4 April 2022,10 April 2022,JH/GDA/2022/14/127,Jharkhand,Godda,Chickenpox,5,0,,14-04-22,"Under
+Surveillance",
+4,2022.0,4 April 2022,10 April 2022,MG/EGH/2022/14/128,Meghalaya,"South West
+Garo Hills",Chickenpox,32,0,,18-04-22,Under Control,
+4,2022.0,4 April 2022,10 April 2022,OR/AGL/2022/14/129,Odisha,Angul,Food Poisoning,18,0,,09-04-22,Under Control,
+4,2022.0,4 April 2022,10 April 2022,HR/MWT/2022/14/132,Haryana,Nuh,Measles,9,0,,,"Under
+Surveillance",
+4,2022.0,4 April 2022,10 April 2022,KN/CKR/2022/14/133,Karnataka,Chikkaballapura,Chickenpox,17,0,,,"Under
+Control",
+4,2022.0,13 June 2022,19 June 2022,AS/JRT/2022/24/444,Assam (IHIP),Jorhat,"Pyrexia of
+Unknown
+Origin",25,0,15-06-2022,16-06-2022,Under Control,
+4,2022.0,13 June 2022,19 June 2022,CT/BLD/2022/24/445,"Chhattisgarh
+(IHIP)",Balod,"Acute
+Diarrheal
+Disease",8,1,15-06-2022,15-06-2022,Under Control,
+4,2022.0,13 June 2022,19 June 2022,HP/SLN/2022/24/446,"Himachal
+Pradesh",Solan,Dengue,34,0,10-06-22,18-06-22,Under Control,
+4,2022.0,13 June 2022,19 June 2022,JK/GBL/2022/24/447,"Jammu and
+Kashmir
+(IHIP)",Ganderbal,Chickenpox,13,0,12-06-2022,13-06-2022,Under Control,
+4,2022.0,13 June 2022,19 June 2022,GJ/SBK/2022/24/466,Gujarat (IHIP),Sabarkantha,Hepatitis A,9,0,,,"Under
+Control",
+4,2022.0,13 June 2022,19 June 2022,MH/WAS/2022/24/467,"Maharashtra
+(IHIP)",Washim,"Measles &
+Rubella",30,0,,,"Under
+Control",
+4,2022.0,22 August 2022,28 August 2022,AP/CDP/2022/34/653,"Andhra
+Pradesh",YSR Kadapa,Dengue,4,0,23-08-2022,26-08-2022,Under Control,
+4,2022.0,22 August 2022,28 August 2022,CT/BBR/2022/34/654,Chhattisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",32,0,25-08-2022,26-08-2022,Under Control,
+4,2022.0,22 August 2022,28 August 2022,CT/MHN/2022/34/655,Chhattisgarh,Mahasamund,"Acute
+Diarrheal
+Disease",20,0,24-08-2022,25-08-2022,Under Control,
+4,2022.0,22 August 2022,28 August 2022,GJ/AND/2022/34/656,Gujarat,Anand,"Acute
+Diarrheal
+Disease",39,0,25-08-2022,25-08-2022,Under Control,
+4,2022.0,22 August 2022,28 August 2022,KL/ALP/2022/34/684,Kerala,Alappuzha,"Japanese
+Encephalitis",13,0,,,"Under
+Control",
+4,2022.0,22 August 2022,28 August 2022,MZ/SER/2022/34/685,Mizoram,Serchhip,"Japanese
+Encephalitis",1,1,,,"Under
+Control",
+4,2022.0,22 August 2022,28 August 2022,PB/GPR/2022/34/686,Punjab,Gurdaspur,,12,0,,,"Under
+Control","Cases reported from village Sohal, CHC Naushera Majha
+Singh, Gurdaspur district with vomiting, abdominal pain
+and loose stools. District RRT investigated the outbreak.
+Health education was given. ORS "
+4,2022.0,22 August 2022,28 August 2022,UP/CHT/2022/34/687,Uttar Pradesh,Chitrakoot,"Acute
+Diarrheal
+Disease",43,0,,,"Under
+Control",
+4,2022.0,31 October 2022,6 November 2022,JH/NGP/2022/44/858,Jharkhand,Bokaro,"Acute
+Diarrheal
+Disease",5,1,04-11-22,05-11-22,Under Control,
+4,2022.0,31 October 2022,6 November 2022,KN/NGP/2022/44/859,Karnataka,"Dakshin
+Kannad",Hepatitis A,10,0,03-11-22,03-11-22,Under Control,
+4,2022.0,31 October 2022,6 November 2022,KN/NGP/2022/44/860,Karnataka,Koppal,Chikungunya,45,0,01-11-22,06-11-22,"Under
+Surveillance",
+4,2022.0,31 October 2022,6 November 2022,AP/NGP/2022/44/871,"Andhra
+Pradesh",Srikakulam,Scrub typhus,14,0,,,"Under
+Control",
+5,2022.0,31 January 2022,6 February 2022,GJ/BNS/2022/05/017,Gujarat,Banaskantha,"Viral Hepatitis
+B",8,0,,04-02-22,"Under
+Surveillance",
+5,2022.0,31 January 2022,6 February 2022,KL/ERN/2022/05/018,Kerala,Ernakulam,"Suspected
+Typhoid",4,0,,03-02-22,"Under
+Surveillance",
+5,2022.0,31 January 2022,6 February 2022,KL/TRC/2022/05/019,Kerala,Thrissur,Kala Azar,1,0,,08-02-22,"Under
+Surveillance",
+5,2022.0,31 January 2022,6 February 2022,KL/WYN/2022/05/020,Kerala,Wayanad,"Kyasanur
+Forest Disease",1,0,,03-02-22,"Under
+Surveillance",
+5,2022.0,11 April 2022,17 April 2022,KN/CKR/2022/15/134,Jharkhand,Godda,Measles,14,0,,12-04-22,"Under
+Surveillance",
+5,2022.0,11 April 2022,17 April 2022,KN/CKR/2022/15/135,Karnataka,Tumkuru,Food Poisoning,19,0,,12-04-22,"Under
+Surveillance",
+5,2022.0,11 April 2022,17 April 2022,KN/CKR/2022/15/136,Odisha,Ganjam,"Acute
+Diarrheal
+Disease",32,0,,12-04-22,"Under
+Surveillance",
+5,2022.0,11 April 2022,17 April 2022,KN/CKR/2022/15/144,Kerala,Palakkad,Dengue,18,0,,,"Under
+Surveillance",
+5,2022.0,11 April 2022,17 April 2022,KN/CKR/2022/15/145,Karnataka,"Chamarajanag
+ara",Chikungunya,30,0,,,"Under
+Surveillance",
+5,2022.0,20 June 2022,26 June 2022,CT/WAS/2022/25/468,Chhattisgarh,Balod,Food Poisoning,15,0,25-06-22,25-06-22,Under Control,
+5,2022.0,20 June 2022,26 June 2022,DN/WAS/2022/25/469,"Dadra And
+Nagar Haveli
+And Daman
+And Diu","Dadra And
+Nagar Haveli","Acute
+Diarrheal
+Disease",17,0,16-06-22,21-06-22,Under Control,
+5,2022.0,20 June 2022,26 June 2022,HP/WAS/2022/25/470,"Himachal
+Pradesh",Mandi,"Acute
+Diarrheal
+Disease",19,0,22-06-22,22-06-22,"Under
+Surveillance",
+5,2022.0,20 June 2022,26 June 2022,AS/WAS/2022/25/485,Assam,Nagaon,Leptospirosis,2,1,,,"Under
+Surveillance",
+5,2022.0,20 June 2022,26 June 2022,AS/WAS/2022/25/486,Assam,Nagaon,"Japanese
+Encephalitis",1,1,,,"Under
+Surveillance",
+5,2022.0,20 June 2022,26 June 2022,AS/WAS/2022/25/487,Assam,Nagaon,Leptospirosis,4,0,,,"Under
+Surveillance",
+5,2022.0,29 August 2022,4 September 2022,BH/NLD/2022/35/688,Bihar,Nalanda,Dengue,14,0,01-09-2022,03-09-2022,Under Control,
+5,2022.0,29 August 2022,4 September 2022,KN/KPP/2022/35/689,Karnataka,Koppal,Diphtheria,1,0,02-09-22,03-09-22,Under Control,
+5,2022.0,29 August 2022,4 September 2022,KN/GUL/2022/35/690,Karnataka,Kalaburagi,Dengue,13,0,01-09-22,03-09-22,Under Control,
+5,2022.0,29 August 2022,4 September 2022,JH/SBG/2022/35/706,Jharkhand,Sahebganj,Dengue,1,0,,,"Under
+Control",
+5,2022.0,29 August 2022,4 September 2022,MH/AMN/2022/35/707,Maharashtra,Ahmednagar,Dengue,3,0,,,"Under
+Control",
+5,2022.0,29 August 2022,4 September 2022,MH/AMN/2022/35/708,Maharashtra,Ahmednagar,"Dengue &
+Chikungunya",4,0,,,"Under
+Control",
+5,2022.0,29 August 2022,4 September 2022,UK/NAI/2022/35/709,Uttarakhand,Nainital,Measles,6,0,,,"Under
+Control",
+5,2022.0,7 November 2022,13 November 2022,BH/MZP/2022/45/875,Bihar,Muzaffarpur,Dengue,2,0,03-11-22,8-11-22,Under Control,
+5,2022.0,7 November 2022,13 November 2022,GJ/BHR/2022/45/876,Gujarat,Bharuch,"Food
+Poisoning",343,0,13-11-22,13-11-22,Under Control,
+5,2022.0,7 November 2022,13 November 2022,AS/BKA/2022/45/892,Assam,Baksa,Human Rabies,1,1,,,"Under
+Control",
+5,2022.0,7 November 2022,13 November 2022,KL/MLP/2022/45/893,Kerala,Malappuram,Measles,21,0,,,"Under
+Surveillance",
+5,2022.0,7 November 2022,13 November 2022,UK/DEH/2022/45/894,Uttarakhand,Dehradun,Chikungunya,423,0,,,"Under
+Control",
+6,2022.0,7 February 2022,13 February 2022,KL/FAT/2022/06/024,Kerala,Palakkad,Food Poisoning,61,0,,08-02-22,"Under
+Surveillance",
+6,2022.0,7 February 2022,13 February 2022,KL/FAT/2022/06/025,Kerala,Thrissur,Lymes Disease,1,0,,11-02-22,"Under
+Surveillance",
+6,2022.0,7 February 2022,13 February 2022,MH/FAT/2022/06/026,Maharashtra,Gadchiroli,Malaria,1,1,,10-02-22,"Under
+Surveillance",
+6,2022.0,7 February 2022,13 February 2022,OR/FAT/2022/06/027,Odisha,Koraput,"Acute
+Diarrheal
+Disease",15,0,,12-02-22,"Under
+Surveillance",
+6,2022.0,7 February 2022,13 February 2022,UP/FAT/2022/06/028,Uttar Pradesh,Ballia,Diphtheria,1,0,,07-02-22,"Under
+Surveillance",
+6,2022.0,18 April 2022,24 April 2022,GJ/JGH/2022/16/147,Gujarat,Junagadh,Food Poisoning,64,0,,18-04-22,"Under
+Surveillance",
+6,2022.0,18 April 2022,24 April 2022,HR/PNP/2022/16/148,Haryana,Panipat,"Acute
+Diarrheal
+Disease",6,0,,25-04-22,Under Control,
+6,2022.0,18 April 2022,24 April 2022,JH/GDA/2022/16/149,Jharkhand,Godda,"Fever with
+Rash",20,0,,22-04-22,"Under
+Surveillance",
+6,2022.0,18 April 2022,24 April 2022,JH/GDA/2022/16/166,Jharkhand,Godda,Chickenpox,8,0,,,"Under
+Surveillance",
+6,2022.0,18 April 2022,24 April 2022,KL/MLP/2022/16/167,Kerala,Malappuram,Hepatitis A,20,0,,,"Under
+Control",
+6,2022.0,27 June 2022,3 July 2022,AR/KDI/2022/26/491,"Arunachal
+Pradesh",Kra Daadi,"Acute
+Diarrheal
+Disease",20,0,01-07-2022,02-07-2022,Under Control,
+6,2022.0,27 June 2022,3 July 2022,CT/KAW/2022/26/492,Chhattisgarh,Kabirdham,"Mushroom
+Poisoning",9,0,27-06-2022,29-06-2022,Under Control,
+6,2022.0,27 June 2022,3 July 2022,JH/GIR/2022/26/493,Jharkhand,Giridih,"Suspected
+Measles",2,0,24-06-2022,29-06-2022,Under Control,
+6,2022.0,27 June 2022,3 July 2022,KN/BGK/2022/26/494,Karnataka,Bagalkote,"Acute
+Diarrheal
+Disease",25,0,01-07-22,02-07-22,Under Control,
+6,2022.0,27 June 2022,3 July 2022,HR/MWT/2022/26/504,Haryana,Nuh,Measles,18,0,,,"Under
+Control",
+6,2022.0,27 June 2022,3 July 2022,KL/PLK/2022/26/505,Kerala,Palakkad,Hepatitis A,5,0,,,"Under
+Surveillance",
+6,2022.0,,,BH/NLD/2022/36/711,Bihar,Nalanda,Dengue,10,0,05/09/22,06/09/22,Under Control,
+6,2022.0,,,CH/MHN/2022/36/712,Chhattisgarh,Mahasamund,"Acute
+Diarrheal
+Disease",29,0,06/09/22,07/09/22,Under Control,
+6,2022.0,,,GJ/JGH/2022/36/713,Gujarat,Junagadh,"Food
+Poisoning",47,0,08/09/22,08/09/22,Under Control,
+6,2022.0,,,JK/RJR/2022/36/714,"Jammu and
+Kashmir",Rajauri,"Acute
+Diarrheal
+Disease",25,0,07/09/22,07/09/22,Under Control,
+6,2022.0,,,KL/KOZ/2022/36/724,Kerala,Kozhikode,Food Poisoning,18,0,,,"Under
+Surveillance",
+6,2022.0,14 November 2022,20 November 2022,GJ/VSD/2022/46/895,Gujarat,Valsad,"Acute
+Diarrheal
+Disease",34,0,19-11-22,19-11-22,Under Control,
+6,2022.0,14 November 2022,20 November 2022,HR/PWL/2022/46/896,Haryana,Palwal,Measles,5,0,15-11-22,23-11-22,Under Control,
+6,2022.0,14 November 2022,20 November 2022,KN/KPP/2022/46/897,Karnataka,Koppal,"Food
+Poisoning",45,0,17-11-22,17-11-22,Under Control,
+6,2022.0,14 November 2022,20 November 2022,BH/MBN/2022/46/905,Bihar,Madhubani,Chickenpox,14,0,,,"Under
+Control",
+6,2022.0,14 November 2022,20 November 2022,HP/UNA/2022/46/906,"Himachal
+Pradesh",Una,"Acute Diarrheal
+Disease",73,0,,,"Under
+Control",
+7,2022.0,14 February 2022,20 February 2022,GJ/AHM/2022/07/030,Gujarat,Ahmedabad,"Acute
+Diarrheal
+Disease",67,0,,17-02-22,"Under
+Surveillance",
+7,2022.0,14 February 2022,20 February 2022,GJ/AND/2022/07/031,Gujarat,Anand,Food Poisoning,53,0,,18-02-22,"Under
+Surveillance",
+7,2022.0,14 February 2022,20 February 2022,KL/WYN/2022/07/032,Kerala,Wayanad,Mumps,30,0,,16-02-22,"Under
+Surveillance",
+7,2022.0,14 February 2022,20 February 2022,KL/TRC/2022/07/034,Kerala,Thrissur,"West Nile
+Fever",1,0,,,"Under
+Surveillance",
+7,2022.0,25 April 2022,1 May 2022,AS/NGO/2022/17/170,Assam,Nagaon,Chickenpox,13,0,,30-04-22,"Under
+Surveillance",
+7,2022.0,25 April 2022,1 May 2022,GJ/BVN/2022/17/171,Gujarat,Bhavnagar,"Crimean
+Congo
+Haemorrhagic
+Fever",1,1,,25-04-22,"Under
+Surveillance",
+7,2022.0,25 April 2022,1 May 2022,JH/GDA/2022/17/172,Jharkhand,Godda,Measles,14,0,,28-04-22,"Under
+Surveillance",
+7,2022.0,25 April 2022,1 May 2022,GJ/NAV/2022/17/190,Gujarat,Navsari,"Acute
+Diarrheal
+Disease",21,0,,,"Under
+Surveillance",
+7,2022.0,25 April 2022,1 May 2022,KL/ERN/2022/17/191,Kerala,Ernakulam,Dengue,16,0,,,"Under
+Surveillance",
+7,2022.0,4 July 2022,10 July 2022,CT/RGR/2022/27/514,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",27,0,07-07-2022,10-07-2022,Completed,
+7,2022.0,4 July 2022,10 July 2022,HR/KTL/2022/27/515,Haryana,Kaithal,Hepatitis A,13,0,07-07-22,13-07-22,Under Control,
+7,2022.0,4 July 2022,10 July 2022,HR/MWT/2022/27/516,Haryana,Nuh,Measles,8,0,06-07-22,07-07-2022,Completed,
+7,2022.0,4 July 2022,10 July 2022,JH/SIM/2022/27/530,Jharkhand,Simdega,Malaria,148,1,,,Completed,
+7,2022.0,4 July 2022,10 July 2022,KL/ERN/2022/27/531,Kerala,Ernakulam,Dengue,85,0,,,"Under
+Surveillance",
+7,2022.0,4 July 2022,10 July 2022,KL/TRC/2022/27/532,Kerala,Thrissur,Shigella,1,0,,,"Under
+Surveillance",
+7,2022.0,,,AS/GLP/2022/37/725,Assam,Goalpara,"Acute
+Diarrheal
+Disease",4,0,16-09-22,16-09-22,Under Control,
+7,2022.0,,,GJ/AND/2022/37/726,Gujarat,Anand,"Acute
+Diarrheal
+Disease",10,0,11-09-22,15-09-22,Under Control,
+7,2022.0,,,HR/RUP/2022/37/727,Haryana,Nuh,Measles,30,0,08-08-22,16-09-22,"Under
+Surveillance",
+7,2022.0,,,JH/SBG/2022/37/728,Jharkhand,Sahebganj,"Acute
+Diarrheal
+Disease",20,0,10-09-22,13-09-22,Under Control,
+7,2022.0,,,CT/GID/2022/37/740,Chhattisgarh,Gariyaband,"Acute
+Diarrheal
+Disease",11,0,,,"Under
+Control",
+7,2022.0,,,CT/RGN/2022/37/741,Chhattisgarh,Rajnandgaon,,11,0,,,"Under
+Control",
+7,2022.0,,,CT/RGN/2022/37/742,Chhattisgarh,Rajnandgaon,"Acute
+Diarrheal
+Disease",22,0,,,"Under
+Control",
+7,2022.0,,,HR/RUP/2022/37/743,Haryana,Nuh,Measles,19,0,,,"Under
+Surveillance",
+7,2022.0,,,HR/RUP/2022/37/744,Haryana,Nuh,Measles,5,0,,,"Under
+Surveillance",
+7,2022.0,21 November 2022,27 November 2022,KN/DKK/2022/47/923,Karnataka,"Dakshina
+Kannada","Acute
+Diarrheal
+Disease",15,0,21-11-22,22-11-22,"Under
+control",
+7,2022.0,21 November 2022,27 November 2022,KN/DVA/2022/47/924,Karnataka,Davangere,Leptospirosis,1,1,18-11-22,23-11-22,"Under
+Surveillance",
+7,2022.0,21 November 2022,27 November 2022,GJ/BVN/2022/47/929,Gujarat,Bhavnagar,"Crimean-
+Congo
+Hemorrhagic
+Fever",1,0,,,"Under
+Control",
+8,2022.0,21 February 2022,27 February 2022,WB/HWR/2022/08/037,Gujarat,Panchmahal,"Acute Flaccid
+Paralysis",7,0,,22-02-22,"Under
+Surveillance",
+8,2022.0,21 February 2022,27 February 2022,WB/HWR/2022/08/038,Kerala,Kasaragod,Leptospirosis,18,0,,23-02-22,"Under
+Surveillance",
+8,2022.0,21 February 2022,27 February 2022,WB/HWR/2022/08/039,Kerala,Ernakulam,Hepatitis B,9,0,,02-03-22,"Under
+Surveillance",
+8,2022.0,21 February 2022,27 February 2022,WB/HWR/2022/08/040,Karnataka,Tumkur,Chickenpox,9,0,,25-02-22,"Under
+Surveillance",
+8,2022.0,2 May 2022,8 May 2022,AP/KRS/2022/18/193,"Andhra
+Pradesh",Krishna,"Acute
+Diarrheal
+Disease",30,0,,03-05-22,Completed,
+8,2022.0,2 May 2022,8 May 2022,GJ/SBK/2022/18/194,Gujarat,Sabarkantha,Dengue,4,3,,02-05-22,Completed,
+8,2022.0,2 May 2022,8 May 2022,JK/JMU/2022/18/195,"Jammu &
+Kashmir",Jammu,Chickenpox,8,0,,05-05-22,Completed,
+8,2022.0,2 May 2022,8 May 2022,JH/ESI/2022/18/221,Jharkhand,"East
+Singhbhum",Malaria,37,1,,,Completed,
+8,2022.0,2 May 2022,8 May 2022,KL/KTM/2022/18/222,Kerala,Kottayam,Food Poisoning,13,0,,,"Under
+Surveillance",
+8,2022.0,2 May 2022,8 May 2022,PB/KPR/2022/18/223,Punjab,Kapurthala,"Acute
+Diarrheal
+Disease",11,0,,,Completed,
+8,2022.0,11 July 2022,17 July 2022,JH/LAT/2022/28/540,Jharkhand,Latehar,"Fever with
+Rash",15,0,12-07-2022,12-07-2022,Under Control,
+8,2022.0,11 July 2022,17 July 2022,KN/HAS/2022/28/541,Karnataka,Hassan,Rabies,1,1,11-07-22,12-07-22,Under Control,
+8,2022.0,11 July 2022,17 July 2022,KN/GUL/2022/28/542,Karnataka,Kalaburagi,"Acute
+Diarrheal
+Disease",13,0,11-07-22,13-07-22,Under Control,
+8,2022.0,11 July 2022,17 July 2022,KN/KRW/2022/28/543,Karnataka,Uttar Kannada,Leptospirosis,1,1,07-07-22,13-07-22,Under Control,"Case reported from Belekeri Village, Taluk
+Ankola, District Uttar Kannada. Case presented
+with fever, malaise and headache. One blood
+sample was sent to KMC Manipal and tested
+positive for Leptospiros"
+8,2022.0,11 July 2022,17 July 2022,KL/CNR/2022/28/544,Kerala,Kannur,Monkey Pox,1,0,14-07-22,14-07-22,,
+8,2022.0,11 July 2022,17 July 2022,JK/BML/2022/28/554,"Jammu and
+Kashmir",Baramulla,Chickenpox,22,0,,,"Under
+Control",
+8,2022.0,11 July 2022,17 July 2022,MH/PNE/2022/28/555,Maharashtra,Pune,"Dengue and
+Chikungunya",6,0,,,"Under
+Control",
+8,2022.0,11 July 2022,17 July 2022,OR/AGL/2022/28/556,Odisha,Angul,"Acute
+Diarrheal
+Disease",85,0,,,"Under
+Control",
+8,2022.0,,,AN/SAN/2022/38/751,"Andaman
+and Nicobar
+Islands",South Andaman,"Acute
+Diarrheal
+Disease",23,0,17-09-22,20-09-22,Under Control,
+8,2022.0,,,BH/NLD/2022/38/752,Bihar,Nalanda,Dengue,39,0,20-09-22,24-09-22,Under Control,
+8,2022.0,,,BH/PUC/2022/38/753,Bihar,"Purbi
+Champaran","Acute
+Diarrheal
+Disease",72,0,24-09-22,25-09-22,Under Control,
+8,2022.0,,,CT/MHN/2022/38/754,Chhattisgarh,Mahasamund,"Acute
+Diarrheal
+Disease",22,0,20-09-22,23-09-22,Under Control,
+8,2022.0,,,AS/GLP/2022/38/777,Assam,Goalpara,"Japanese
+Encephalitis",3,0,,,"Under
+Control",
+8,2022.0,28 November 2022,4 December 2022,KN/BLE/2022/48/938,Karnataka,Ballari,Rabies,2,2,28-11-22,28-11-22,"Under
+Surveillance",
+8,2022.0,28 November 2022,4 December 2022,MP/INR/2022/48/955,"Madhya
+Pradesh",Indore,Dengue,5,0,,,"Under
+Control",
+8,2022.0,28 November 2022,4 December 2022,TR/SPH/2022/48/956,Tripura,Sepahijala,"Acute
+Diarrheal
+Disease",9,1,,,"Under
+Control",
+8,2022.0,28 November 2022,4 December 2022,UP/MAU/2022/48/957,"Uttar
+Pradesh",Mau,Dengue,7,2,,,"Under
+Control",
+9,2022.0,28 February 2022,6 March 2022,GJ/KHD/2022/09/046,Gujarat,Kheda,"Acute Flaccid
+Paralysis
+(Epstein Bar
+Virus &
+Human Herpes
+Virus 7)",2,0,,28-02-22,"Under
+Surveillance",
+9,2022.0,28 February 2022,6 March 2022,GJ/MIS/2022/09/047,Gujarat,Mahisagar,"Acute Flaccid
+Paralysis",2,0,,25-02-22,"Under
+Surveillance",
+9,2022.0,28 February 2022,6 March 2022,GJ/MHS/2022/09/048,Gujarat,Mahesana,Food Poisoning,1268,0,,05-03-22,"Under
+Surveillance",
+9,2022.0,28 February 2022,6 March 2022,JH/SIM/2022/09/056,Jharkhand,Simdega,Chickenpox,12,0,,,"Under
+Control",
+9,2022.0,9 May 2022,15 May 2022,AP/WSN/2022/19/224,"Arunachal
+Pradesh",West Siang,Food Poisoning,3,0,09-05-2022,13-05-2022,Under Control,
+9,2022.0,9 May 2022,15 May 2022,AS/NGO/2022/19/225,Assam,Nagaon,Leptospirosis,2,0,07-05-22,09-05-22,Under Control,
+9,2022.0,9 May 2022,15 May 2022,BH/SUP/2022/19/226,Bihar,Supaul,Food Poisoning,23,0,10-05-22,14-05-22,Under Control,
+9,2022.0,9 May 2022,15 May 2022,HR/YNN/2022/19/262,Haryana,Yamuna Nagar,Food Poisoning,20,0,,,"Under
+Control",
+9,2022.0,9 May 2022,15 May 2022,JK/BML/2022/19/263,"Jammu and
+Kashmir",Baramulla,Chickenpox,32,0,,,"Under
+Control",
+9,2022.0,9 May 2022,15 May 2022,JK/BML/2022/19/264,"Jammu and
+Kashmir",Baramulla,Chickenpox,81,0,,,"Under
+Control",
+9,2022.0,9 May 2022,15 May 2022,JK/KWR/2022/19/265,"Jammu and
+Kashmir",Kupwara,Influenza A,10,0,,,"Under
+Control",
+9,2022.0,9 May 2022,15 May 2022,JH/GML/2022/19/266,Jharkhand,Gumla,Chickenpox,35,0,,,"Under
+Control",
+9,2022.0,18 July 2022,24 July 2022,BH/PAC/2022/29/557,Bihar,"Pashchim
+Champaran","Food
+Poisoning",14,0,19-07-22,19-07-22,Under Control,
+9,2022.0,18 July 2022,24 July 2022,CT/JAN/2022/29/558,Chhattisgarh,Janjgir Champa,"Acute
+Diarrheal
+Disease",22,0,16-07-22,20-07-22,Under Control,
+9,2022.0,18 July 2022,24 July 2022,KN/CMN/2022/29/559,Karnataka,Chamarajanagar,"Suspected
+Food
+Poisoning",12,0,19-07-22,20-07-22,Under Control,
+9,2022.0,18 July 2022,24 July 2022,KL/PLK/2022/29/575,Kerala,Palakkad,Chickenpox,10,0,,,"Under
+Control",
+9,2022.0,,,BH/NLD/2022/39/782,Bihar,Nalanda,Dengue,31,0,26-09-22,27-09-22,Under Control,
+9,2022.0,,,CT/BBR/2022/39/783,Chhattisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",43,0,29-09-22,30-09-22,Under Control,
+9,2022.0,,,JH/ESI/2022/39/784,Jharkhand,East Singhbum,"Acute
+Diarrheal
+Disease",15,0,30-09-22,30-09-22,Under Control,
+9,2022.0,,,KL/ALP/2022/39/785,Kerala,Alappuzha,"Food
+Poisoning",27,0,30-09-22,01-10-22,"Under
+Surveillance",
+9,2022.0,,,KN/TUM/2022/39/795,Karnataka,Tumkur,"Japanese
+Encephalitis",1,0,,,"Under
+Control",
+9,2022.0,,,KL/ERN/2022/39/796,Kerala,Ernakulam,Hepatitis A,21,0,,,"Under
+Surveillance",
+9,2022.0,5 December 2022,11 December 2022,AS/MAR/2022/49/959,Assam,Marigaon,"Acute
+Diarrheal
+Disease",15,0,01-12-2022,09-12-2022,"Under
+Control",
+9,2022.0,5 December 2022,11 December 2022,BH/JAH/2022/49/960,Bihar,Jehanabad,Measles,6,0,07-04-2022,08-12-2022,"Under
+Control",
+9,2022.0,5 December 2022,11 December 2022,CT/DUR/2022/49/982,Chhattisgarh,Durg,"Acute
+Diarrheal
+Disease",194,0,,,"Under
+Control",
+9,2022.0,5 December 2022,11 December 2022,DD/DMN/2022/49/983,"The Dadra
+And Nagar
+Haveli And
+Daman And
+Diu","Dadra And
+Nagar Haveli","Acute
+Diarrheal
+Disease",10,0,,,"Under
+Control",
+9,2022.0,5 December 2022,11 December 2022,MH/KOP/2022/49/984,Maharashtra,Kolhapur,Dengue,32,0,,,"Under
+Control",
+21,2022.0,23 May 2022,29 May 2022,AR/LSB/2022/21/305,"Arunachal
+Pradesh",Kamle,Scrub Typhus,2,0,28-05-22,28-05-22,Under Control,
+21,2022.0,23 May 2022,29 May 2022,AR/WKM/2022/21/306,"Arunachal
+Pradesh",West Kameng,"Acute
+Diarrheal
+Disease",37,0,27-05-22,27-05-22,Under Control,
+21,2022.0,23 May 2022,29 May 2022,GJ/SRT/2022/21/307,Gujarat,Surat,Food Poisoning,132,0,24-05-22,26-05-22,Under Control,
+21,2022.0,23 May 2022,29 May 2022,JK/KTU/2022/21/339,"Jammu and
+Kashmir",Kathua,"Acute
+Diarrheal
+Disease",18,0,,,Completed,
+21,2022.0,23 May 2022,29 May 2022,JH/ESI/2022/21/340,Jharkhand,East Singhbum,Chickenpox,15,0,,,Completed,
+21,2022.0,23 May 2022,29 May 2022,KN/CKM/2022/21/341,Karnataka,Chikkamagaluru,Food Poisoning,38,0,,,"Under
+Control",

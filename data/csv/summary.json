@@ -1,0 +1,48 @@
+{
+  "total_records": 12159,
+  "years_covered": [
+    2015.0,
+    2016.0,
+    2017.0,
+    2018.0,
+    2019.0,
+    2020.0,
+    2021.0,
+    2022.0,
+    2023.0,
+    2024.0,
+    2025.0
+  ],
+  "total_cases": 758841,
+  "total_deaths": 21359,
+  "top_diseases": {
+    "Dengue": 63852,
+    "viii. Seasonal\nInfluenza\nA(H1N1)": 32459,
+    "iii. Dengue": 29965,
+    "Acute\nDiarrheal\nDisease": 26098,
+    "iv. Dengue": 23442,
+    "Seasonal Influenza\nA(H1N1)": 21118,
+    "Food Poisoning": 20055,
+    "Food\nPoisoning": 16438,
+    "iv. Seasonal\nInfluenza\nA(H1N1": 15653,
+    "Cholera": 15229
+  },
+  "top_states": {
+    "Maharashtra": 149748,
+    "Delhi": 75642,
+    "Karnataka": 64192,
+    "West Bengal": 56437,
+    "Madhya\nPradesh": 38372,
+    "Gujarat": 37619,
+    "Bihar": 33324,
+    "Assam": 31173,
+    "Kerala": 28659,
+    "Odisha": 22401
+  },
+  "processing_stats": {
+    "total_pdfs": 784,
+    "processed": 773,
+    "failed": 11,
+    "total_records": 12166
+  }
+}

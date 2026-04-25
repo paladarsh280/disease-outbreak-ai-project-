@@ -1,0 +1,1336 @@
+﻿week,year,date_start,date_end,unique_id,state,district,disease,cases,deaths,outbreak_date,reporting_date,status,action_taken
+0,2019.0,,,AR/LHT/2019/10/0234,"Arunachal
+Pradesh",Lohit,"Food
+Poisoning",6,3,,04-03-19,"Under
+Control",
+0,2019.0,,,AS/NCH/2019/10/0235,Assam,Dima Hasao,"Acute
+Diarrheal
+Disease",9,0,,09-03-19,"Under
+Control",
+0,2019.0,,,BH/SHK/2019/10/0236,Bihar,Shekhpura,Measles?,9,0,,08-03-19,"Under
+Control",
+0,2019.0,,,CT/BJP/2019/10/0237,Chhattisgarh,Bijapur,"Food
+Poisoning",58,0,,06-03-19,"Under
+Control",
+0,2019.0,,,DN/DNH/2019/10/0238,"Dadra &
+Nagar Haveli","Dadra & Nagar
+Haveli",Chickenpox,9,0,,04-03-19,"Under
+Control",
+0,2019.0,,,KL/THI/2019/10/0250,Kerala,Trivandrum,Measles?,6,0,22-02-19,,,
+0,2019.0,,,KL/KOZ/2018/32/1608,Kerala,Kozhikode,"West Nile
+Virus",1,0,,,"Under
+Control","A 24yr old female from Village Chelanur, PHC
+Puthiyappa, Puthur, Elathur presented symptoms with
+fever, altered sensorium, ptosis, seizure and was admitted
+on 13th July 2018 in Govt Medical College, K"
+0,2019.0,,,AP/GNT/2019/20/0506,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Disease",23,2,,15-05-19,"Under
+Control",
+0,2019.0,,,AP/VKP/2019/20/0507,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",9,0,,20-05-19,"Under
+Surveillance",
+0,2019.0,,,AP/VKP/2019/20/0508,"Andhra
+Pradesh",Visakhapatnam,"Acute
+Diarrheal
+Disease",16,0,,19-05-19,"Under
+Surveillance",
+0,2019.0,,,GA/MGO/2019/20/0533,Goa,South Goa,Dengue,17,0,,,"Under
+Surveillance",
+0,2019.0,,,HP/SLN/2019/20/0534,"Himachal
+Pradesh",Solan,Hepatitis A,32,0,,,"Under
+Surveillance",
+0,2019.0,,,KL/KOZ/2019/20/0535,Kerala,Kozhikode,Dengue,20,0,,,"Under
+Surveillance",
+0,2019.0,,,KL/MLP/2019/20/0536,Kerala,Malappuram,West Nile,1,0,,,"Under
+Surveillance",
+0,2019.0,,,HP/HPR/2019/17/0429,"Himachal
+Pradesh",Hamirpur,Hepatitis A,120,0,,,"Under
+Control",
+0,2019.0,,,AP/KRS/2019/30/0913,"Andhra
+Pradesh",Krishna,"Food
+Poisoning",17,0,,19-07-19,"No new
+cases
+reported",
+0,2019.0,,,CT/BBR/2019/30/0914,Chhattisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",47,1,,26-07-19,"No new
+cases
+reported",
+0,2019.0,,,DL/DLN/2019/30/0915,Delhi,North Delhi,Cholera,5,0,,25-07-19,"No new
+cases
+reported",
+0,2019.0,,,GJ/KHD/2019/30/0916,Gujarat,Kheda,"Acute
+Diarrheal
+Disease",18,0,,24-07-19,"No new
+cases
+reported",
+0,2019.0,,,BH/JAH/2019/30/0941,Bihar,Jahanabad,"Food
+Poisoning",29,1,,,"No new
+cases
+reported",
+0,2019.0,,,BH/MNG/2019/30/0942,Bihar,Munger,,2,1,,,"No new
+cases
+reported","Cases reported from PHC/Block Jamalpur and Sadar. District
+RRT investigated the outbreak. 2 cases were admitted in
+JLNMCH, Bhaglpur and one death occurred on 24th June 2019.
+House to house fever surve"
+0,2019.0,,,GJ/VAD/2019/30/0943,Gujarat,Vadodara,"Chandipura
+(Viral
+Encephalitis)",1,1,,,"No new
+cases
+reported",
+0,2019.0,,,JH/SIM/2019/30/0944,Jharkhand,Simdega,Chickenpox,21,0,,,"No new
+cases
+reported",
+0,2019.0,,,KN/CKR/2019/30/0945,Karnataka,Chikkaballapur,Diphtheria?,3,0,,,"No new
+cases
+reported",
+0,2019.0,,,AP/KUR/2019/50/1624,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Disease",60,0,,10-12-19,"Under
+Control",
+0,2019.0,,,CT/BJP/2019/50/1625,Chhattisgarh,Bijapur,"Japanese
+Encephalitis",2,1,,13-12-19,"Under
+Surveillance",
+0,2019.0,,,JH/SIM/2019/50/1626,Jharkhand,Simdega,"Food
+Poisoning",4,1,,13-12-19,"Under
+Control",
+0,2019.0,,,KN/DHA/2019/50/1627,Karnataka,Dharwad,"Food
+Poisoning",37,0,,11-12-19,"Under
+Control",
+0,2019.0,,,KNSHI/2019/50/1628,Karnataka,Shimoga,Mumps,16,0,,12-12-19,"Under
+Control",
+0,2019.0,,,KN/MYS/2019/50/1631,Karnataka,Mysuru,"Acute
+Diarrheal
+Disease",58,0,,,"Under
+Control",
+0,2019.0,,,KN/MYS/2019/50/1632,Karnataka,Mysuru,"Acute
+Diarrheal
+Disease",10,0,,,"Under
+Control",
+0,2019.0,,,KN/BGK/2019/50/1633,Karnataka,Bagalkot,Dengue,27,0,,,"Under
+Control",
+0,2019.0,,,KN/TUM/2019/50/1634,Karnataka,Tumkur,Chikungunya,14,0,,,"Under
+Control",
+0,2019.0,,,KL/TRC/2019/50/1635,Kerala,Thrissur,Hepatitis A,12,0,,,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,AP/CDP/2020/01/0001,"Andhra
+Pradesh",Kadapa,"Food
+Poisoning",26,0,,03-01-20,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,AP/PRA/2020/01/0002,"Andhra
+Pradesh",Prakasam,"Food
+Poisoning",21,0,,03-01-20,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,AS/KMR/2020/01/0003,Assam,Kamrup,"Acute
+Diarrheal
+Disease",58,0,,03-01-19,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,DN/DNH/2020/01/0004,"Dadra &
+Nagar Haveli","Dadra & Nagar
+Haveli",Chickenpox,7,0,,30-12-19,"Under
+Surveillance",
+1,2019.0,30 December 2019,5 January 2020,AS/KMR/2020/01/0014,Assam,Kamrup,Chickenpox,8,0,10-12-19,,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,JH/ESI/2020/01/0015,Jharkhand,East Singhbhum,"Japanese
+Encephalitis",9,1,20-04-19,,"Under
+Control",
+1,2019.0,30 December 2019,5 January 2020,JH/ESI/2020/01/0016,Jharkhand,East Singhbhum,"Japanese
+Encephalitis",3,1,24-08-19,,"Under
+Control",
+1,2019.0,,,AS/DHE/2019/11/0251,Assam,Dhemaji,"Food
+Poisoning",33,0,,14-03-19,"Under
+Surveillance",
+1,2019.0,,,AS/JRT/2019/11/0252,Assam,Jorhat,"Acute
+Diarrheal
+Disease",35,0,,18-03-19,"Under
+Surveillance",
+1,2019.0,,,AS/KRJ/2019/11/0253,Assam,Karimganj,"Suspected
+Diphtheria",1,0,,15-03-19,"Under
+Control",
+1,2019.0,,,AS/LKM/2019/11/0254,Assam,Lakhimpur,"Food
+Poisoning",9,0,,14-03-19,"Under
+Surveillance",
+1,2019.0,,,AR/LHT/2019/11/0289,"Arunachal
+Pradesh",Lohit,Chickenpox,5,0,07-03-19,,,"Cases reported from Police Welfare L.P School Tezu. District
+RRT investigated the outbreak. All the affected from the same
+class."
+1,2019.0,,,KL/MLP/2019/11/0290,Kerala,Malappuram,West Nile,1,1,17-02-19,,"Under
+Surveillance",
+1,2019.0,,,KL/MLP/2019/11/0291,Kerala,Malappuram,"Viral Hepatitis
+A",18,0,20-02-19,,"Under
+Surveillance",
+1,2019.0,,,AS/DHU/2019/21/0537,Assam,Dhubri,Malaria,12,0,,21-05-19,"Under
+Control",
+1,2019.0,,,CT/BLD/2019/21/0538,Chhattisgarh,Balod,"Food
+Poisoning",28,0,,24-05-19,"Under
+Control",
+1,2019.0,,,CT/MHN/2019/21/0539,Chhattisgarh,Mahasamund,"Acute
+Diarrheal
+Disease",34,0,,25-05-19,"Under
+Surveillance",
+1,2019.0,,,GJ/KHD/2019/21/0540,Gujarat,Kheda,"Acute
+Diarrheal
+Disease",55,0,,25-05-19,"Under
+Surveillance",
+1,2019.0,,,GJ/DBD/2019/21/0561,Gujarat,"Devbhoomi
+Dwarka",Chikungunya,5,0,,,"Under
+Surveillance",
+1,2019.0,,,KN/CKM/2019/21/0562,Karnataka,Chikkamagaluru,Dengue?,45,0,,,"Under
+Control",
+1,2019.0,,,KL/KOZ/2019/21/0563,Kerala,Kozhikode,Dengue,23,0,,,"Under
+Surveillance",
+1,2019.0,,,KL/TRC/2019/21/0564,Kerala,Thrissur,Kala azar,1,0,,,"Under
+Control",
+1,2019.0,,,AS/GLG/2019/31/0953,Assam,Golaghat,"Food
+Poisoning",16,0,,01-08-19,"Under
+Surveillance",
+1,2019.0,,,AS/NGO/2019/31/0954,Assam,Nagaon,Scrub Typhus,1,1,,01-08-19,"Under
+Surveillance",
+1,2019.0,,,AS/TIN/2019/31/0955,Assam,Tinsukia,"Acute
+Diarrheal
+Disease",10,0,,03-08-19,"Under
+Surveillance",
+1,2019.0,,,AR/LSB/2019/31/0968,"Arunachal
+Pradesh",Kamle,"Suspected
+Enteric Fever",19,0,19-07-19,,"Under
+Surveillance",
+1,2019.0,,,AR/WSN/2019/31/0969,"Arunachal
+Pradesh",West Siang,"Japanese
+Encephalitis",5,0,19-07-19,,"Under
+Surveillance",
+1,2019.0,,,AS/GLP/2019/31/0970,Assam,Goalpara,Hepatitis A,18,0,15-07-19,,"Under
+Surveillance",
+1,2019.0,,,"Arunachal Pradesh
+(Follow up)","Arunachal
+Pradesh",Tezu,"Japanese
+Encephalitis",5,0,,,"Under
+Surveillance",
+1,2019.0,,,AN/SAN/2019/41/1306,"Andaman
+And Nicobar
+Island",Andaman,"Acute
+Diarrhoeal
+Disease",30,0,,11-10-19,"Under
+Control",
+1,2019.0,,,AR/LHT/2019/41/1307,"Arunachal
+Pradesh",Lohit,"Food
+Poisoning",16,0,,10-10-19,"Under
+Control",
+1,2019.0,,,AS/LKM/2019/41/1308,Assam,Lakhimpur,"Food
+Poisoning",45,0,,11-10-19,"Under
+Control",
+1,2019.0,,,BH/JHA/2019/41/1309,Bihar,Jahanabad,"Acute
+Diarrheal
+Disease",9,0,,07-10-19,"Under
+Control",
+1,2019.0,,,BH/SAR/2019/41/1310,Bihar,Saharsa,,8,0,,13-10-19,"Under
+Control",
+1,2019.0,,,AR/SAG/2019/41/1316,"Arunachal
+Pradesh",Lepa Rada,"Suspected
+Pertussis",8,0,24-09-19,,"Under
+Control",
+1,2019.0,,,AS/DAR/2019/41/1317,Assam,"Darrang
+(Mangaldoi)","Food
+Poisoning",46,0,04-10-19,,"Under
+Control",
+1,2019.0,,,BH/MZP/2019/41/1318,Bihar,Muzaffarpur,"Acute
+Diarrheal
+Disease",6,1,04-10-19,,"Under
+Control",
+1,2019.0,,,,informed.,,,0,0,,,,
+1,2019.0,,,,"Cases reported from Village Khamgaon Chhatra, SC Ranjane,",,,0,0,,,,
+1,2019.0,,,,"PHC Karanjawane, Block Velhe. District RRT investigated",,,0,0,,,,
+1,2019.0,,,,the outbreak. House to house survey conducted. A total of 04,,,0,0,,,,
+1,2019.0,,,,"serum samples collected and sent to NIV, Pune and 02",,,0,0,,,,
+1,2019.0,,,,samples were positive for Dengue by IgM ELISA. All cases,,,0,0,,,,
+1,2019.0,,,,were treated symptomatically. Health education given. State,,,0,0,,,,
+1,2019.0,,,,and District NVBDCP officials informed.,,,0,0,,,,
+1,2019.0,,,,"Cases reported from Village Borgaon, Shegaon, Sni,",,,0,0,,,,
+1,2019.0,,,,"Manerajuri, SC Borgaon, Shegaon, Soni, Manerajuri, PHC",,,0,0,,,,
+1,2019.0,,,,"Borgaon, Shegaon, Bhose, Manerajuri, Block Walwa, Jath,",,,0,0,,,,
+1,2019.0,,,,"Miraj, Tasgaon. District RRT investigated the outbreak. State",,,0,0,,,,
+1,2019.0,,,,and District NVBDCP officials informed. Daily case,,,0,0,,,,
+1,2019.0,,,,surveillance and container survey being carried out. The,,,0,0,,,,
+1,2019.0,,,,deceased were 23y/F and 11y/F. A total of 17 samples,,,0,0,,,,
+1,2019.0,,,,collected and tested at Sentinel Laboratory Govt Medical,,,0,0,,,,
+1,2019.0,,,,College Miraj; 11 were positive for Dengue by IgM ELISA.,,,0,0,,,,
+1,2019.0,,,,"All cases were treated symptomatically. Fogging done, Anti",,,0,0,,,,
+1,2019.0,,,,adult and larval measures undertaken. Weekly once dry day,,,0,0,,,,
+1,2019.0,,,,being followed. Health education given.,,,0,0,,,,
+2,2019.0,7 January 2019,13 January 2019,AR/LSB/2019/02/041,"Arunachal
+Pradesh","Lower
+Subansiri",Chickenpox,9,0,,10-01-19,"Under
+control",
+2,2019.0,7 January 2019,13 January 2019,AS/JRT/2019/02/042,Assam,Jorhat,Dengue?,12,0,,07-01-19,"Under
+Surveillance",
+2,2019.0,7 January 2019,13 January 2019,BH/BHJ/2019/02/043,Bihar,Bhojpur,Chickenpox,36,0,,11-01-19,"Under
+Control",
+2,2019.0,7 January 2019,13 January 2019,BH/SMP/2019/02/044,Bihar,Samastipur,Measles,20,0,,12-01-19,"Under
+Surveillance",
+2,2019.0,7 January 2019,13 January 2019,BH/AKL/2019/02/045,Bihar,Saharsa,Measles,6,0,,12-01-19,,
+2,2019.0,7 January 2019,13 January 2019,BH/BHJ/2019/02/057,Bihar,Bhojpur,Measles,167,4,,,"Under
+Surveillance",
+2,2019.0,7 January 2019,13 January 2019,BH/BUX/2019/02/058,Bihar,Buxar,Measles,6,0,,,"Under
+Control",
+2,2019.0,7 January 2019,13 January 2019,MH/AKL/2019/02/059,Bihar,Purnia,Measles,6,0,,,"Under
+Control",
+2,2019.0,7 January 2019,13 January 2019,BH/PAC/2019/02/060,Bihar,"West
+Champaran
+(Bettiah)",Measles,25,0,,,"Under
+Surveillance",
+2,2019.0,,,AS/CCR/2019/12/0293,Assam,Cachar,"Suspected
+Measles",4,0,,19-03-19,"Under
+Control",
+2,2019.0,,,AS/DHU/2019/12/0294,Assam,Dhubri,AES/JE,5,0,,22-03-19,"Under
+Surveillance",
+2,2019.0,,,AS/SBS/2019/12/0295,Assam,Sibsagar,"Mushroom
+Poisoning",4,2,,25-03-19,"Under
+Surveillance",
+2,2019.0,,,AS/TIN/2019/12/0296,Assam,Tinsukia,Chickenpox,14,0,,19-03-19,"Under
+Surveillance",
+2,2019.0,,,GJ/BVN/2019/12/0304,Gujarat,Bhavnagar,CCHF,1,1,,,"Under
+Surveillance",
+2,2019.0,,,KL/TRC/2019/12/0305,Kerala,Thrissur,"Viral Hepatitis
+A",11,0,,,"Under
+Control",
+2,2019.0,,,KL/MLP/2019/12/0306,Kerala,Malappuram,Typhoid,19,0,,,"Under
+Surveillance",
+2,2019.0,,,KL/MLP/2019/12/0307,Kerala,Malappuram,"Viral Hepatitis
+A",44,1,,,"Under
+Surveillance",
+2,2019.0,,,AP/ANT/2019/22/0566,"Andhra
+Pradesh",Ananthpur,"Food
+Poisoning",9,0,,30-05-19,"Under
+Control",
+2,2019.0,,,AS/DHE/2019/22/0567,Assam,Dhemaji,"Acute
+Diarrheal
+Disease",15,0,,01-06-19,"Under
+Control",
+2,2019.0,,,BH/SUP/2019/22/0568,Bihar,Supaul,Chickenpox,6,1,,02-06-19,"Under
+Surveillance",
+2,2019.0,,,GJ/JGH/2019/22/0569,Gujarat,Junagadh,"Food
+Poisoning",144,0,,31-05-19,"Under
+Control",
+2,2019.0,,,KL/KOZ/2019/22/0582,Kerala,Kozhikode,"West Nile
+Fever",1,0,,,"Under
+Control",
+2,2019.0,,,KL/THI/2019/22/0583,Kerala,Trivandrum,"Food
+Poisoning",43,0,,,"Under
+Control",
+2,2019.0,,,KL/ERN/2019/22/0584,Kerala,Ernakulam,Nipah,1,0,,,"Under
+Surveillance",
+2,2019.0,,,AS/SNT/2019/32/0988,Assam,"Sonitpur
+(Tezpur)","Food
+Poisoning",11,0,,07-08-19,"No new
+cases
+reported",
+2,2019.0,,,BH/PAC/2019/32/0989,Bihar,West Champaran,"Acute
+Diarrheal
+Disease",15,3,,07-08-19,"No new
+cases
+reported",
+2,2019.0,,,KN/CKR/2019/32/0990,Karnataka,Chikkaballapur,"Acute
+Diarrheal
+Disease",71,0,,08-08-19,"No new
+cases
+reported",
+2,2019.0,,,KN/TUM/2019/32/0991,Karnataka,Tumkur,"Food
+Poisoning",21,0,,07-08-19,"No new
+cases
+reported",
+2,2019.0,,,AS/KMM/2019/32/1008,Assam,Kamrup Metro,Typhoid,11,0,,,"No new
+cases
+reported",
+2,2019.0,,,AS/MAR/2019/32/1009,Assam,Marigaon,"Acute
+Diarrheal
+Disease",31,0,,,"No new
+cases
+reported",
+2,2019.0,,,MN/BON/2019/32/1010,Manipur,"Imphal East
+&West / Thoubal",Dengue,29,0,,,"Under
+Control",
+2,2019.0,,,TR/GOT/2019/32/1011,Tripura,Gomati,"Viral Hepatitis
+A & E/
+Leptospirosis",43,0,,,"No new
+cases
+reported",
+2,2019.0,,,WB/BNK/2019/32/1012,West Bengal,Bankura,"Viral Hepatitis
+A",17,0,,,"No new
+cases
+reported",
+2,2019.0,,,AR/ESN/2019/28/0822,"Arunachal
+Pradesh",East Siang,Chikungunya,83,0,,,"Under
+Surveillance",
+2,2019.0,,,AR/ESN/2019/26/0761,"Arunachal
+Pradesh",East Siang,Dengue,168,0,,,"Under
+Surveillance",
+2,2019.0,,,AS/JRT/2019/42/1328,Assam,Jorhat,"Food
+Poisoning",86,0,,18-10-19,"Under
+Control",
+2,2019.0,,,BH/BHG/2019/42/1329,Bihar,Bhagalpur,"Acute
+Diarrheal
+Disease",13,3,,17-10-19,"Under
+Control",
+2,2019.0,,,BH/JAH/2019/42/1330,Bihar,Jahanabad,Dengue,5,0,,18-10-19,"Under
+Control",
+2,2019.0,,,CT/BRR/2019/42/1331,Chhattisgarh,Balrampur,"Acute
+Diarrheal
+Disease",3,1,,15-10-19,"Under
+Control",
+2,2019.0,,,CT/RPR/2019/42/1332,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",13,0,,18-10-19,"Under
+Control",
+2,2019.0,,,BH/ARA/2019/42/1359,Bihar,Araria,"Acute
+Diarrheal
+Disease",36,3,,,"Under
+Surveillance",
+2,2019.0,,,BH/JAH/2019/42/1360,Bihar,Jahanabad,Kala-Azar,3,0,,,"Under
+Surveillance",
+2,2019.0,,,BH/MZP/2019/42/1361,Bihar,Muzaffarpur,"Acute
+Diarrheal
+Disease",10,1,,,"Under
+Control",
+2,2019.0,,,CT/RPR/2019/42/1362,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",50,0,,,"Under
+Control",
+3,2019.0,14 January 2019,20 January 2019,BH/KTH/2019/03/0066,Bihar,Katihar,Chickenpox,6,0,,17-01-19,"Under
+Control",
+3,2019.0,14 January 2019,20 January 2019,BH/MBN/2019/03/0067,Bihar,Madhubani,Measles,6,0,,18-01-19,"Under
+Control",
+3,2019.0,14 January 2019,20 January 2019,BH/PAC/2019/03/0068,Bihar,W. Champaran,Measles?,12,1,,20-01-19,"Under
+Surveillance",
+3,2019.0,14 January 2019,20 January 2019,DN/DNH/2019/03/0069,"Dadra &
+Nagar Haveli","Dadra & Nagar
+Haveli",Chickenpox,23,0,,17-01-19,"Under
+Surveillance",
+3,2019.0,14 January 2019,20 January 2019,GJ/POR/2019/03/0070,Gujarat,Porbandar,"Food
+Poisoning",237,0,,19-01-19,"Under
+Surveillance",
+3,2019.0,14 January 2019,20 January 2019,BH/MBN/2019/03/0079,Bihar,Madhubani,Measles,8,1,,,"Under
+Control",
+3,2019.0,14 January 2019,20 January 2019,BH/NAW/2019/03/0080,Bihar,Nawada,Measles?,6,0,,,"Under
+Control",
+3,2019.0,14 January 2019,20 January 2019,BH/PAC/2019/03/0081,Bihar,W. Champaran,Measles,28,0,,,"Under
+Surveillance",
+3,2019.0,14 January 2019,20 January 2019,CT/RGR/2019/03/0082,Chhattisgarh,Raigarh,"Acute
+Diarrheal
+Disease",25,0,,,"Under
+Surveillance",
+3,2019.0,14 January 2019,20 January 2019,GJ/SBK/2019/03/0083,Gujarat,Sabarkantha,Viral Hepatitis,10,0,,,"Under
+Control",
+3,2019.0,,,AR/TWN/2019/13/0310,"Arunachal
+Pradesh",Tawang,Chickenpox,5,0,,27-03-19,"Under
+Control",
+3,2019.0,,,AS/JRT/2019/13/0311,Assam,Jorhat,Filariasis,1,0,,27-03-19,"Under
+Control",
+3,2019.0,,,BH/SWN/2019/13/0312,Bihar,Siwan,Chickenpox,40,0,,30-03-19,"Under
+Control",
+3,2019.0,,,DN/DNH/2019/13/0313,"Dadra &
+Nagar Haveli","Dadra & Nagar
+Haveli",Mumps?,8,0,,28-03-19,"Under
+Surveillance",
+3,2019.0,,,GJ/BNS/2019/13/0314,Gujrat,Banaskantha,"Food
+Poisoning",94,0,,28-03-19,"Under
+Surveillance",
+3,2019.0,,,GJ/BVN/2019/12/0304,Gujrat,Bhavnagar,CCHF,1,0,,,"Under
+Surveillance","A Shepard by occupation presented symptoms with fever,
+headache, myalgia from Village Reva, SC Dharuka, PHC
+Ranghola, Block Umrala. District RRT investigated the
+outbreak. Active search of cases done."
+3,2019.0,,,AR/ERN/2019/23/0586,"Arunachal
+Pradesh",Kra Daadi,"Acute
+Diarrheal
+Disease",27,0,,10-06-19,"Under
+Surveillance",
+3,2019.0,,,AR/ERN/2019/23/0587,"Arunachal
+Pradesh",West Kameng,Scrub Typhus,3,0,,10-06-19,"Under
+Surveillance",
+3,2019.0,,,JH/ERN/2019/23/0588,Jharkhand,Dumka,"Acute
+Diarrheal
+Disease",67,0,,08-06-19,"Under
+Surveillance",
+3,2019.0,,,JK/ERN/2019/23/0589,"Jammu And
+Kashmir",Baramulla,Jaundice,19,0,,08-06-19,"Under
+Surveillance",
+3,2019.0,,,AS/ERN/2019/23/0610,Assam,Kamrup Metro,"Acute
+Diarrheal
+Disease",13,0,,,"Under
+Surveillance",
+3,2019.0,,,AS/ERN/2019/23/0611,Assam,Marigaon,Chickenpox,6,0,,,"Under
+Control",
+3,2019.0,,,AS/ERN/2019/23/0612,Assam,Nalbari,Scrub Typhus,4,0,,,"Under
+Surveillance",
+3,2019.0,,,AS/ERN/2019/23/0613,Assam,Cachar,"Japanese
+Encephalitis",1,1,,,"Under
+control",
+3,2019.0,,,CT/BBR/2019/33/1013,Chhattisgarh,Balodabazar,,39,0,,13-08-19,"Under
+Control",
+3,2019.0,,,GJ/VAD/2019/33/1014,Gujarat,Vadodara,Cholera,11,0,,14-08-19,"Under
+Control",
+3,2019.0,,,HP/MAN/2019/33/1015,"Himachal
+Pradesh",Mandi,,59,0,,14-08-19,"Under
+Control",
+3,2019.0,,,KL/ERN/2019/33/1016,Kerala,Ernakulum,"Food
+Poisoning",23,0,,19-08-19,"Under
+Control",
+3,2019.0,,,AP/SAG/2019/33/1029,"Arunachal
+Pradesh",Siang,"Japanese
+Encephalitis",1,1,08-07-19,,"Under
+Control",
+3,2019.0,,,AS/KMM/2019/33/1030,Assam,Kamrup Metro,Chickenpox,14,0,20-07-19,,"Under
+Control",
+3,2019.0,,,AS/SNT/2019/33/1031,Assam,"Sonitpur
+(Tezpur)","West Nile
+Fever",4,0,27-06-19,,"Under
+Control",
+3,2019.0,,,"(Follow up of 26th week,
+outbreak 761)","Arunachal
+Pradesh",East Siang,Dengue,158,0,,,"Under
+Control",
+3,2019.0,,,"(Follow up of 28th week,
+outbreak 822)","Arunachal
+Pradesh",East Siang,Chikungunya,77,0,,,"Under
+Control",
+3,2019.0,,,"(Follow up of 29th week,
+outbreak 859)","Arunachal
+Pradesh",Tezu,"Japanese
+Encephalitis",5,0,,,"Under
+Control",
+3,2019.0,,,"(Follow up of 28th week,
+outbreak 849)","Arunachal
+Pradesh",Papumpare,"Japanese
+Encephalitis",6,1,,,"Under
+Control",
+3,2019.0,,,"(Follow up of 31st week,
+outbreak 968)","Arunachal
+Pradesh",Kamle,Enteric Fever,24,0,,,"Under
+Control",
+3,2019.0,,,AP/KUR/2019/43/1383,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Disease",26,0,,30-09-19,"Under
+Control",
+3,2019.0,,,CT/BBR/2019/43/1384,Chhattisgarh,Balodabazar,"Acute
+Diarrheal
+Disease",19,2,,22-10-19,"Under
+Control",
+3,2019.0,,,GJ/AHM/2019/43/1385,Gujarat,Ahmedabad,"Food
+Poisoning",11,0,,22-10-19,"Under
+Control",
+3,2019.0,,,AP/KUR/2019/43/1407,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Disease",65,0,,,"Under
+Control",
+3,2019.0,,,AS/GLG/2019/43/1408,Assam,Golaghat,"Food
+Poisoning",55,0,,,"Under
+Control",
+3,2019.0,,,AS/MAR/2019/43/1409,Assam,Marigaon,"Japanese
+Encephalitis",1,1,,,"Under
+Control",
+3,2019.0,,,CT/BAS/2019/43/1410,Chhattisgarh,Baster,"Acute
+Diarrheal
+Disease",75,1,,,"Under
+Control",
+3,2019.0,,,JH/JAT/2019/43/1411,Jharkhand,Jamtara,Chickenpox,5,0,,,"Under
+Control",
+4,2019.0,,,BH/JAH/2019/14/0332,Bihar,Jahanabad,Chickenpox,15,0,,03-04-19,"Under
+Control",
+4,2019.0,,,BH/MBN/2019/14/0333,Bihar,Madhubani,Chickenpox,7,0,,05-04-19,"Under
+Control",
+4,2019.0,,,BH/PTN/2019/14/0334,Bihar,Patna,Measles,5,0,,06-04-19,"Under
+Surveillance",
+4,2019.0,,,BH/SHK/2019/14/0335,Bihar,Sheikhpura,"Suspected
+Measles",4,0,,09-04-19,"Under
+Control",
+4,2019.0,,,KN/CHI/2019/14/0356,Karnataka,Chitradurga,Dengue,18,0,15-03-19,,"Under
+Surveillance",
+4,2019.0,,,KN/MYS/2019/14/0357,Karnataka,Mysuru,"Acute
+Diarrheal
+Disease",61,0,31-03-19,,"Under
+Control",
+4,2019.0,,,KL/KOZ/2019/14/0358,Kerala,Kozhikode,"West Nile
+Fever",1,0,23-03-19,,"Under
+Control",
+4,2019.0,,,AS/BON/2019/24/0631,Assam,Bongaigaon,"Acute
+Encephalitis
+Syndrome",1,1,,15-06-19,"Under
+Surveillance",
+4,2019.0,,,AS/LKM/2019/24/0632,Assam,Lakhimpur,"Food
+Poisoning",75,0,,12-06-19,"Under
+Surveillance",
+4,2019.0,,,AS/SNT/2019/24/0633,Assam,"Sonitpur
+(Tezpur)",Diphtheria,1,0,,13-06-19,"Under
+Surveillance",
+4,2019.0,,,AP/VKP/2019/24/0666,"Andhra
+Pradesh",Visakhapatnam,Dengue,14,0,,,"Under
+Surveillance",
+4,2019.0,,,AS/BPT/2019/24/0667,Assam,Barpeta,Chickenpox,18,0,,,"Under
+Control",
+4,2019.0,,,AS/CCR/2019/24/0668,Assam,Cachar,Fever,8,0,,,"Under
+Control",
+4,2019.0,,,AS/CCR/2019/24/0669,Assam,Cachar,"Acute
+Diarrheal
+Disease",8,0,,,"Under
+Control",
+4,2019.0,,,BH/ERN/2019/23/0614,Bihar,Muzaffarpur,"Acute
+Encephalitis
+Syndrome
+(AES)",842,168,,,"Under
+Surveillance",
+4,2019.0,,,AP/EGD/2019/34/1039,"Andhra
+Pradesh",East Godavari,"Food
+Poisoning",37,0,,25-08-19,"No new
+cases
+reported",
+4,2019.0,,,AR/EKM/2019/34/1040,"Arunachal
+Pradesh",East Kameng,"Acute
+Diarrheal
+Disease",24,0,,25-08-19,"No new
+cases
+reported",
+4,2019.0,,,AR/EKM/2019/34/1041,"Arunachal
+Pradesh",East Kameng,"Acute
+Diarrheal
+Disease",21,1,,25-08-19,"No new
+cases
+reported",
+4,2019.0,,,AS/DAR/2019/34/1042,Assam,"Darrang
+(Mangaldoi)","Food
+Poisoning",19,0,,22-08-19,"No new
+cases
+reported",
+4,2019.0,,,AP/CTR/2019/34/1069,"Andhra
+Pradesh",Chittoor,"Food
+Poisoning",36,0,,,"No new
+cases
+reported",
+4,2019.0,,,BH/NLD/2019/34/1070,Bihar,Nalanda,,33,0,,,"No new
+cases
+reported",
+4,2019.0,,,BH/SHK/2019/34/1071,Bihar,Shekhpura,,18,0,,,"No new
+cases
+reported",
+4,2019.0,,,CT/JAN/2019/34/1072,Chhattisgarh,Janjgir,"Acute
+Diarrheal
+Disease",39,0,,,"No new
+cases
+reported",
+4,2019.0,,,JH/ESI/2019/34/1073,Jharkhand,East Singhbhum,"Viral Hepatitis
+E",35,0,,,"Under
+Surveillance",
+4,2019.0,,,HP/MAN/2019/33/1015,"Himachal
+Pradesh",Mandi,"Acute
+Diarrheal
+Disease",87,0,,,"Under
+Surveillance",
+4,2019.0,,,WB/MRS/2019/33/1027,West Bengal,Murshidabad,Dengue,480,0,,,"Under
+Surveillance",
+5,2019.0,,,AS/NGO/2019/05/0111,Assam,Nagaon,Chickenpox,14,0,,02-02-19,"Under
+Surveillance",
+5,2019.0,,,BH/MZP/2019/05/0112,Bihar,Muzaffarpur,Chickenpox,8,1,,01-02-19,"Under
+Surveillance",
+5,2019.0,,,BH/GPG/2019/05/0113,Bihar,Gopalganj,Chickenpox,14,0,,11-02-19,"Under
+Surveillance",
+5,2019.0,,,CT/JAN/2019/05/0114,Chhattisgarh,Janjgir,"Food
+Poisoning",22,0,,31-01-19,"Under
+Control",
+5,2019.0,,,BH/KTH/2019/05/0126,Bihar,Katihar,Chickenpox,4,0,05-01-19,,"Under
+Surveillance",
+5,2019.0,,,BH/MBN/2019/05/0127,Bihar,Madhubani,Chickenpox,31,0,05-01-19,,"Under
+Control",
+5,2019.0,,,AR/LHT/2019/15/0362,"Arunachal
+Pradesh",Lohit,Shigellosis,49,0,,14-04-19,"Under
+Control",
+5,2019.0,,,AS/DHU/2019/15/0363,Assam,Dhubri,Jaundice,19,0,,12-04-19,"Under
+Surveillance",
+5,2019.0,,,AS/DHU/2019/15/0364,Assam,Dhubri,Malaria?,15,0,,11-04-19,"Under
+Control",
+5,2019.0,,,AS/KRG/2019/15/0365,Assam,Karimganj,Measles,4,0,,09-04-19,,
+5,2019.0,,,BH/MZP/2019/15/0366,Bihar,Muzaffarpur,Mumps?,43,0,,14-04-19,"Under
+Surveillance",
+5,2019.0,,,BH/PTN/2019/15/0388,Bihar,Patna,Chickenpox,14,0,,,"Under
+Control",
+5,2019.0,,,BH/PTN/2019/15/0389,Bihar,Patna,Chickenpox,14,0,,,"Under
+Control",
+5,2019.0,,,KN/DKK/2019/15/0390,Karnataka,"Dakshina
+Kannada","Viral Hepatitis
+E",10,0,,,"Under
+Surveillance",
+5,2019.0,,,KL/PTH/2019/15/0391,Kerala,Pathanamthitta,Malaria,3,0,,,"Under
+Control",
+5,2019.0,,,OR/BHD/2019/15/0392,Odisha,Bhadrak,"Viral
+Hepatitis?",9,0,,,"Under
+Surveillance",
+5,2019.0,,,AP/CTR/2019/25/0690,"Andhra
+Pradesh",Chittoor,"Acute
+Diarrheal
+Disease",35,0,,19-06-19,"Under
+Control",
+5,2019.0,,,AR/ESN/2019/25/0691,"Arunachal
+Pradesh",East Siang,Fever,29,0,,19-06-19,"Under
+Control",
+5,2019.0,,,AS/DAR/2019/25/0692,Assam,"Darrang
+(Mangaldoi)","Food
+Poisoning",11,0,,18-06-19,"Under
+Control",
+5,2019.0,,,AS/DAR/2019/25/0712,Assam,Multiple districts,AES,1350,177,25-05-19,,"Under
+Surveillance",
+5,2019.0,,,AS/DAR/2019/35/1080,Assam,"Darrang
+(Mangaldoi)","Acute
+Diarrheal
+Disease",7,0,,28-08-19,"Under
+Control",
+5,2019.0,,,GJ/ARL/2019/35/1081,Gujarat,Amreli,"Food
+Poisoning",59,0,,31-08-19,"Under
+Control",
+5,2019.0,,,HP/MAN/2019/35/1082,"Himachal
+Pradesh",Mandi,"Acute
+Diarrheal
+Disease",42,0,,27-08-19,"Under
+Surveillance",
+5,2019.0,,,AS/CCR/2019/35/1107,Assam,Cachar,Fever,12,0,,,"Under
+Control",
+5,2019.0,,,AS/CCR/2019/35/1108,Assam,Cachar,Fever,11,0,,,"Under
+Control",
+5,2019.0,,,AS/CCR/2019/35/1109,Assam,Cachar,Fever,15,0,,,"Under
+Control",
+5,2019.0,,,AS/SNT/2019/35/1110,Assam,"Sonitpur
+(Tezpur)",Fever,164,0,,,"Under
+Control",
+5,2019.0,,,AS/SNT/2019/35/1111,Assam,"Sonitpur
+(Tezpur)",Dengue,8,0,,,"Under
+Control",
+5,2019.0,,,"West Bengal
+(Follow up of 34th week
+outbreak 1079)","Purba
+Medinipur",Dengue,464,0,12,,,"Under
+Surveillance",
+5,2019.0,,,AS/CRG/2019/45/1459,Assam,Chirang,Malaria,38,0,,08-11-19,"Under
+Control",
+5,2019.0,,,AS/DBG/2019/45/1460,Assam,Dibrugarh,"Food
+poisoning",77,0,,08-11-19,"Under
+Control",
+5,2019.0,,,AS/CCR/2019/45/1480,Assam,Chachar,Malaria,6,0,,,"Under
+Control",
+5,2019.0,,,AS/LKM/2019/45/1481,Assam,Lakhimpur,Chickenpox,9,0,,,"Under
+Control",
+5,2019.0,,,BH/MNG/2019/45/1482,Bihar,Munger,Dengue,7,0,,,"Under
+Surveillance",
+5,2019.0,,,JH/RCH/2019/45/1483,Jharkhand,Ranchi,"Dengue &
+Chikungunya",16,0,,,"Under
+Surveillance",
+6,2019.0,,,AS/DHE/2019/26/0733,Assam,Dhemaji,"Suspected
+Meningitis",1,1,,25-06-19,"Under
+Surveillance",
+6,2019.0,,,BH/BUX/2019/26/0734,Bihar,Buxar,Measles,9,0,,29-06-19,"Under
+Control",
+6,2019.0,,,CT/RGN/2019/26/0735,Chhattisgarh,Rajnandgaon,"Acute
+Diarrheal
+Disease",39,0,,24-06-19,"Under
+Surveillance",
+6,2019.0,,,HP/KNG/2019/26/0736,"Himachal
+Pradesh",Kangra,"Viral
+Hepatitis?",13,0,,25-06-19,"Under
+Surveillance",
+6,2019.0,,,JK/SNR/2019/26/0737,"Jammu &
+Kashmir",Srinagar,Chickenpox,12,0,,29-06-19,"Under
+Control",
+6,2019.0,,,AR/ESN/2019/26/0761,"Arunachal
+Pradesh",East Siang,Dengue,15,0,03-06-19,,"Under
+Surveillance",
+6,2019.0,,,CT/BAS/2019/26/0762,Chhattisgarh,Baster,"Japanese
+Encephalitis",6,1,19-06-19,,"Under
+Surveillance",
+6,2019.0,,,AS/DAR/2019/25/0712,Assam,"Multiple
+Districts","Acute
+Encephalitis
+Syndrome",1481,207,25-05-2019,,"Under
+Surveillance","A total of 1481 cases and 207 deaths due to AES
+reported from various villages of multiple Districts of
+Assam till 17th July 2019. Out of 1481 cases of AES; 406
+cases were of JE and; out of 207 deaths"
+6,2019.0,,,AS/DAR/2019/46/1509,Assam,"Darrang
+(Mangaldoi)","Acute
+Diarrheal
+Disease",2,1,,14-11-19,"Under
+Control",
+6,2019.0,,,CT/RGR/2019/46/1510,Chhattisgarh,Raigarh,,74,0,,15-11-19,"Under
+Control",
+6,2019.0,,,JH/GDA/2019/46/1511,Jharkhand,Godda,Dengue,23,0,,15-11-19,"Under
+Control",
+6,2019.0,,,KN/CHI/2019/46/1512,Karnataka,Chitradurga,Dengue,17,1,,12-11-19,"Under
+Control",
+6,2019.0,,,AS/DBG/2019/46/1526,Assam,Dibrugarh,"West Nile &
+Dengue",1,0,,,"Under
+Control",
+6,2019.0,,,AS/KMR/2019/46/1527,Assam,Kamrup,"Suspected
+Jaundice",40,0,,,"Under
+Surveillance",
+6,2019.0,,,KN/TUM/2019/46/1528,Karnataka,Tumkur,Dengue,15,0,,,"Under
+Control",
+6,2019.0,,,MH/BNR/2019/46/1529,Maharashtra,Bhandara,"Food
+Poisoning",17,0,,,"Under
+Control",
+7,2019.0,,,AR/PPM/2019/17/0415,"Arunachal
+Pradesh",Papumpare,Chickenpox,6,0,,27-04-19,"Under
+Control",
+7,2019.0,,,AR/LHT/2019/17/0416,Assam,Bongaigaon,"Food
+Poisoning",7,0,,26-04-19,"Under
+Control",
+7,2019.0,,,AS/BON/2019/17/0417,Assam,"Darrang
+(Mangaldoi)","Japanese
+Encephalitis",1,1,,28-04-19,"Under
+Surveillance",
+7,2019.0,,,AS/KOK/2019/17/0418,Assam,Kokrajhar,"Food
+Poisoning",7,0,,25-04-19,"Under
+Control",
+7,2019.0,,,,Boginodi MPHC Seajuli. District RRT,,,0,0,,,,
+7,2019.0,,,,investigated the outbreak. House to house survey,,,0,0,,,,
+7,2019.0,,,,done. 05 stool samples collected; result awaited.,,,0,0,,,,
+7,2019.0,,,,01 water sample collected; result awaited. All,,,0,0,,,,
+7,2019.0,,,,cases treated symptomatically. Halogen tablets,,,0,0,,,,
+7,2019.0,,,,and ORS packets were distributed in the,,,0,0,,,,
+7,2019.0,,,,community. IEC done regarding safe drinking,,,0,0,,,,
+7,2019.0,,,,water and personal hygiene.,,,0,0,,,,
+7,2019.0,,,,"Cases reported from Village Daoblipdisa, SC",,"Food
+Poisoning",0,0,,,,
+7,2019.0,,,,"Bongkai, PHC/Block Langting. District RRT",,,0,0,,,,
+7,2019.0,,,,investigated the outbreak. Active search of cases,,,0,0,,,,
+7,2019.0,,,,done. Cases consumed food (wild mushroom) and,,,0,0,,,,
+7,2019.0,,,,presented symptoms with vomiting and loose,,,0,0,,,,
+7,2019.0,,,,motion. One death occurred in female of age,,,0,0,,,,
+7,2019.0,,,,32yrs. Cases treated at Haflong Civil Hospital.,,,0,0,,,,
+7,2019.0,,,,Health education given regarding food hygiene,,,0,0,,,,
+7,2019.0,,,,and sanitation.,,,0,0,,,,
+7,2019.0,,,,"Cases reported from C.R.P.F.RAF-101 Camp,",,"Acute
+Diarrheal
+Disease",0,0,,,,
+7,2019.0,,,,"Silongani, Nagaon, PHC Silongani Amtola",,,0,0,,,,
+7,2019.0,,,,"MPHC, BPHC Buragohaithan. District RRT",,,0,0,,,,
+7,2019.0,,,,done. 4 stool samples collected and sent to DPHL,,,0,0,,,,
+7,2019.0,,,,Nagaon were negative for enteropathongens. 2,,,0,0,,,,
+7,2019.0,,,,water samples were collected and sent to DPHL,,,0,0,,,,
+7,2019.0,,,,Nagaon were not potable. All cases treated,,,0,0,,,,
+7,2019.0,,,,symptomatically. Health education given,,,0,0,,,,
+7,2019.0,,,,"regarding personal hygiene, Hand hygiene",,,0,0,,,,
+7,2019.0,,,,practices and safe drinking water.,,,0,0,,,,
+7,2019.0,,,,Orang Udalguri. District RRT investigated the,,,0,0,,,,
+7,2019.0,,,,outbreak. House to house survey done. 02 water,,,0,0,,,,
+7,2019.0,,,,sample collected and sent to DPHL Darrang;,,,0,0,,,,
+7,2019.0,,,,result awaited. All cases treated symptomatically,,,0,0,,,,
+7,2019.0,,,,ORS packets were distributed in the community.,,,0,0,,,,
+7,2019.0,,,,IEC done regarding safe drinking water and,,,0,0,,,,
+7,2019.0,,,,personal hygiene.,,,0,0,,,,
+7,2019.0,,,,"Cases reported from Village Salemapur, PHC",,"Food
+Poisoning",0,0,,,,
+7,2019.0,,,,"Sikariya, Block Jehanabad. District RRT",,,0,0,,,,
+7,2019.0,,,,done. All the cases consumed food in a marriage,,,0,0,,,,
+7,2019.0,,,,ceremony and presented symptoms with loose,,,0,0,,,,
+7,2019.0,,,,motion and vomiting. Cases treated,,,0,0,,,,
+7,2019.0,,,,regarding food hygiene and sanitation.,,,0,0,,,,
+7,2019.0,,,,"Cases reported from Village Chhatarbar,",,Chickenpox,0,0,,,,
+7,2019.0,,,,PHC/Block Pakribarawan. District RRT,,,0,0,,,,
+7,2019.0,,,,done. Affected children were in the age group,,,0,0,,,,
+7,2019.0,,,,between 3-7yrs. All cases treated,,,0,0,,,,
+7,2019.0,,,,symptomatically. Health education given.,,,0,0,,,,
+7,2019.0,,,,"Cases reported from Village Kothar, SC",,"Food
+Poisoning",0,0,,,,
+7,2019.0,,,,"Chardongri, Block Kawardha. District RRT",,,0,0,,,,
+7,2019.0,,,,done. Active search of cases done. All the cases,,,0,0,,,,
+7,2019.0,,,,consumed food in a marriage ceremony and,,,0,0,,,,
+7,2019.0,,,,presented symptoms with loose motion and,,,0,0,,,,
+7,2019.0,,,,vomiting. Cases treated symptomatically. Health,,,0,0,,,,
+7,2019.0,,,,education given regarding food hygiene and,,,0,0,,,,
+7,2019.0,,,,sanitation.,,,0,0,,,,
+7,2019.0,,,KL/TRC/2019/17/0448,Kerala,Thrissur,"Viral
+Hepatitis?",21,0,,,"Under
+Control",
+7,2019.0,,,RJ/ALW/2019/17/0449,Rajasthan,Alwar,"Food
+Poisoning",227,0,,,"Under
+Control",
+7,2019.0,,,RJ/BWR/2019/17/0450,Rajasthan,Banswara,"Food
+Poisoning",33,2,,,"Under
+Control",
+7,2019.0,,,RJ/KOT/2019/17/0451,Rajasthan,Kota,"Viral Hepatitis
+E",26,0,,,"Under
+Surveillance",
+7,2019.0,,,AP/CDP/2019/27/0777,"Andhra
+Pradesh",Kadapa,"Acute
+Diarrheal
+Disease",282,0,,06-07-19,"Under
+Surveillance",
+7,2019.0,,,AP/VIZ/2019/27/0778,"Andhra
+Pradesh",Vizianagaram,"Acute
+Diarrheal
+Disease",14,0,,30-06-19,"Under
+Control",
+7,2019.0,,,AS/NLB/2019/27/0779,Assam,Nalbari,"Food
+Poisoning",5,0,,06-07-19,"Under
+Control",
+7,2019.0,,,HP/SLN/2019/27/0780,"Himachal
+Pradesh",Solan,"Acute
+Diarrheal
+Disease",46,0,,03-0719,"Under
+Control",
+7,2019.0,,,AP/CDP/2019/27/0797,"Andhra
+Pradesh",Kadapa,Dengue,6,0,,,"Under
+Control",
+7,2019.0,,,AP/VKP/2019/27/0798,"Andhra
+Pradesh",Visakhapatnam,Anthrax,2,0,,,"Under
+Surveillance",
+7,2019.0,,,AR/ESN/2019/27/0799,"Arunachal
+Pradesh",East Siang,Scrub Typhus,18,0,,,"Under
+Surveillance",
+7,2019.0,,,AR/TWN/2019/27/0800,"Arunachal
+Pradesh",Tawang,Chickenpox,12,0,,,"Under
+Control",
+7,2019.0,,,AR/TRP/2019/27/0801,"Arunachal
+Pradesh",Tirap,Enteric Fever,42,0,,,"Under
+Control",
+7,2019.0,,,"26th week Follow-up
+Outbreaks ID 0712",Assam,Multiple districts,AES,1824,257,25-05-19,,"Under
+Surveillance","Cases of AES reported from various villages of multiple
+districts of Assam. State and Central level RRT
+investigated the outbreak. A total of 5087 blood samples
+were tested for JE of which 521 were te"
+7,2019.0,,,AR/PPM/2019/37/1172,"Arunachal
+Pradesh",Papumpare,"Acute
+Diarrheal
+Disease",55,0,,16-09-19,"Under
+Control",
+7,2019.0,,,AR/UPS/2019/37/1173,"Arunachal
+Pradesh",Upper Subansiri,"Acute
+Diarrheal
+Disease",27,0,,13-09-19,"Under
+Control",
+7,2019.0,,,AR/WSN/2019/37/1189,"Arunachal
+Pradesh",Shi-Yomi,,95,0,,,"Under
+Control",
+7,2019.0,,,AS/KMM/2019/37/1190,Assam,Kamrup Metro,Typhoid,27,0,,,"Under
+Surveillance",
+7,2019.0,,,GJ/BVN/2019/37/1191,Gujarat,Bhavnagar,"Crimean
+Congo
+Hemorrhagic
+Fever",2,1,,,"Under
+Control",
+7,2019.0,,,GJ/RJK/2019/37/1192,Gujarat,Rajkot,"Crimean
+Congo
+Hemorrhagic
+Fever",1,1,,,"Under
+Surveillance",
+7,2019.0,,,"Karnataka
+Follow up of 35th week
+1114",Karnataka,Belagavi,Dengue,14,1,,,"Under
+Control",
+7,2019.0,,,"Karnataka
+Follow up of 1085 of
+35th week",Karnataka,Kalburgi,Diphtheria,105,0,,,"Under
+Control",
+7,2019.0,,,AP/KRS/2019/47/1532,"Andhra
+Pradesh",Krishna,"Food
+Poisoning",58,0,,21-11-19,"Under
+Control",
+7,2019.0,,,AS/TIN/2019/47/1533,Assam,Tinsukia,"Acute
+Diarrheal
+Disease",12,0,,19-11-19,"Under
+Control",
+7,2019.0,,,AR/LSB/2019/47/1548,"Arunachal
+Pradesh",Lower Subansiri,Chickenpox,21,0,14-11-19,,"Under
+Control",
+7,2019.0,,,AS/NCH/2019/47/1549,Assam,Dima Hasao,Chickenpox,12,0,14-11-19,,"Under
+Surveillance",
+7,2019.0,,,GJ/BVN/2019/47/1550,Gujarat,Bhavnagar MC,"Crimean
+Congo
+Hemorrhagic
+Fever",1,0,31-10-19,,"Under
+Surveillance",
+7,2019.0,,,"Follow Up of 1511 of
+46th week",Jharkhand,Godda,Dengue,23,0,,,"Under
+Control",
+8,2019.0,,,AS/NGO/2019/18/0452,Assam,Nagaon,Malaria,9,0,,04-05-19,"Under
+Surveillance",
+8,2019.0,,,BH/GPG/2019/18/0453,Bihar,Gopalganj,Chickenpox,37,0,,03-05-19,"Under
+Surveillance",
+8,2019.0,,,BH/GPG/2019/18/0454,Bihar,Gopalganj,Chickenpox,15,0,,03-05-19,"Under
+Surveillance",
+8,2019.0,,,BH/MZP/2019/18/0455,Bihar,Muzaffarpur,Chickenpox,9,0,,02-05-19,"Under
+Control",
+8,2019.0,,,KN/CHI/2019/18/0474,Karnataka,Chitradurga,Fever,47,0,,,"Under
+Control",
+8,2019.0,,,KL/ALP/2019/18/0475,Kerala,Alappuzha,"Food
+Poisoning",60,0,,,"Under
+Surveillance",
+8,2019.0,,,KL/WYN/2019/18/0476,Kerala,Wayanad,Scrub Typhus,24,1,,,"Under
+Surveillance",
+8,2019.0,,,WB/BRB/2019/18/0477,West Bengal,"Rampurhat HD,
+Birbhum","Acute
+Diarrheal
+Disease",72,0,,,"Under
+Surveillance",
+8,2019.0,,,"Follow up of 14th week
+(359)",Kerala,Thrissur,Hepatitis A,20,0,,,"Under
+Control",
+8,2019.0,,,"Follow up of 17th week
+(428)","Himachal
+Pradesh",Hamirpur,Jaundice,36,0,,,"Under
+Control",
+8,2019.0,,,AP/CDP/2019/28/0819,"Andhra
+Pradesh",Cuddapha,"Food
+Poisoning",49,0,,14-07-19,"Under
+Control",
+8,2019.0,,,AP/GNT/2019/28/0820,"Andhra
+Pradesh",Guntur,"Food
+Poisoning",15,0,,12-07-19,"Under
+Control",
+8,2019.0,,,AR/ESN/2019/28/0821,"Arunachal
+Pradesh",East Siang,"Japanese
+Encephalitis",33,0,,09-07-19,"Under
+Surveillance",
+8,2019.0,,,AR/ESN/2019/28/0822,"Arunachal
+Pradesh",East Siang,Chikungunya,21,0,,14-07-19,"Under
+Surveillance",
+8,2019.0,,,AR/PPM/2019/28/0849,"Arunachal
+Pradesh",Papumpare,"Japanese
+Encephalitis",4,0,,,"Under
+Surveillance",
+8,2019.0,,,BH/JAH/2019/28/0850,Bihar,Jahanabad,"Acute
+Encephalitis
+Syndrome",4,1,,,"Under
+Surveillance",
+8,2019.0,,,BH/NAW/2019/28/0851,Bihar,Nawada,"Japanese
+Encephalitis",1,1,,,"Under
+Surveillance",
+8,2019.0,,,KL/ERN/2019/28/0852,Kerala,Ernakulam,Dengue,24,0,,,"Under
+Surveillance",
+8,2019.0,,,MH/CND/2019/28/0853,Maharashtra,Chandrapur,AES/JE,101,10,,,"Under
+Surveillance",
+8,2019.0,,,AP/VKP/2019/38/1201,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",70,0,,21-09-19,"Under
+Control",
+8,2019.0,,,AR/KGK/2019/38/1202,"Arunachal
+Pradesh",Kumey,"Scrub
+Typhus?",10,3,,17-09-19,"Under
+Control",
+8,2019.0,,,CT/JAN/2019/38/1203,Chhattisgarh,Janjgir,"Acute
+Diarrheal
+Disease",23,0,,19-09-19,"Under
+Control",
+8,2019.0,,,CT/JAN/2019/38/1204,Chhattisgarh,Janjgir,"Acute
+Diarrheal
+Disease",11,0,,19-09-19,"Under
+Control",
+8,2019.0,,,CT/BRR/2019/38/1216,Chhattisgarh,Balrampur,,32,4,,,"Under
+Control","Cases reported from different Villages Tungwa, Kari Majhawli
+and Ganina Simariya Para, SC Kogwar, PHC Balangi and
+Ragunathnagar, CHC Wadrafnagar. All cases were treated
+symptomatically. Health educati"
+8,2019.0,,,DD/DIU/2019/38/1217,"Daman And
+Diu",Daman And Diu,Leptospirosis,3,2,,,"Under
+Surveillance",
+8,2019.0,,,GJ/JNR/2019/38/1218,Gujarat,Jamnagar,CCHF,2,0,,,"Under
+Control",
+8,2019.0,,,JH/PAK/2019/38/1219,Jharkhand,Pakur,Measles,5,0,,,"Under
+Control",
+8,2019.0,,,JK/UDP/2019/38/1220,"Jammu And
+Kashmir",Udhampur,"Acute
+Diarrheal
+Disease",37,0,,,"Under
+Control",
+8,2019.0,,,"Follow Up of 1189 of
+37th week","Arunachal
+Pradesh",Shi-Yomi,,125,0,,,"Under
+Control",
+8,2019.0,,,AS/UAL/2019/48/1565,Assam,Udalguri,"Acute
+Diarrheal
+Disease",9,1,,28-11-19,"Under
+Control",
+8,2019.0,,,CT/BAS/2019/48/1566,Chhattisgarh,Baster,"Japanese
+Encephalitis",1,1,,30-11-19,"Under
+Surveillance",
+8,2019.0,,,GJ/ARL/2019/48/1567,Gujrat,Amreli,CCHF,1,0,,26-11-19,"Under
+Surveillance",
+8,2019.0,,,GJ/BNS/2019/48/1568,Gujrat,Banaskantha,Measles,6,0,,28-11-19,"Under
+Control",
+8,2019.0,,,JH/ESI/2019/48/1569,Jharkhand,East Singhbhum,"Food
+Poisoning",73,0,,28-11-19,"Under
+Control",
+8,2019.0,,,AR/WSN/2019/48/1584,"Arunachal
+Pradesh",West Siang,Chickenpox,25,0,,,"Under
+Control",
+8,2019.0,,,AS/GLG/2019/48/1585,Assam,Golaghat,Chickenpox,6,0,,,"Under
+Control",
+8,2019.0,,,BH/RHT/2019/48/1586,Bihar,Rohtas,"Acute
+Diarrheal
+Disease",25,0,,,"Under
+Control",
+8,2019.0,,,DL/DLS/2019/48/1587,Delhi,South Delhi,Dengue,12,0,,,"Under
+Control",
+8,2019.0,,,JH/ESI/2019/48/1588,Jharkhand,East Singhbhum,"Acute
+Diarrheal
+Disease",6,1,,,"Under
+Control",
+9,2019.0,,,AP/VKP/2019/09/0212,"Andhra
+Pradesh",Visakhapatnam,"Acute
+Diarrheal
+Disease",133,0,,01-03-19,"Under
+Surveillance",
+9,2019.0,,,AS/BPT/2019/09/0213,Assam,Barpeta,"Food
+Poisoning",14,0,,28-02-19,"Under
+Surveillance",
+9,2019.0,,,KN/DVA/2019/09/0232,Kerala,Kollam,Chickenpox,15,0,20-02-19,,"Under
+Surveillance",
+9,2019.0,,,AR/UPS/2019/29/0858,"Arunachal
+Pradesh",Subansiri,"Japanese
+Encephalitis",3,1,,07-07-19,"Under
+Surveillance",
+9,2019.0,,,AR/LHT/2019/29/0859,"Arunachal
+Pradesh",Tezu (Lohit),"Japanese
+Encephalitis",2,0,,06-07-19,"Under
+Surveillance",
+9,2019.0,,,AR/WKM/2019/29/0860,"Arunachal
+Pradesh",West Kameng,"Japanese
+Encephalitis",1,1,,05-07-19,"Under
+Surveillance",
+9,2019.0,,,BH/BUX/2019/29/0861,Bihar,Buxar,"Suspected
+Measles",11,0,,16-07-19,"Under
+Surveillance",
+9,2019.0,,,BH/NAW/2019/29/0862,Bihar,Nawada,"Food
+Poisoning",30,0,,15-07-19,"Under
+Control",
+9,2019.0,,,AS/CCR/2019/29/0896,Assam,Cachar,Fever,38,0,05-07-19,,"Under
+Surveillance",
+9,2019.0,,,BH/NLD/2019/29/0897,Bihar,Nalanda,Food poisoning,49,0,19-06-19,,"Under
+Surveillance",
+9,2019.0,,,"26th week Follow-up
+Outbreaks ID 0712",Assam,Multiple districts,AES,2417,318,,,"Under
+surveillance",
+9,2019.0,,,AP/GNT/2019/39/1235,"Andhra
+Pradesh",Guntur,"Acute
+Diarrheal
+Disease",38,0,,25-09-19,"Under
+Control",
+9,2019.0,,,AS/KRG/2019/39/1236,Assam,Karimganj,"Acute
+Encephalitis
+Syndrome",1,1,,25-09-19,"Under
+Control",
+9,2019.0,,,BH/MZP/2019/39/1237,Bihar,Muzaffarpur,"Food
+Poisoning",47,0,,25-09-19,"Under
+Control",
+9,2019.0,,,CT/KAW/2019/39/1238,Chhattisgarh,Kawardha,,6,0,,27-09-19,"Under
+Control",
+9,2019.0,,,AS/KAD/2019/39/1262,Assam,"Karbi-Anglog
+(Diphu)","Acute
+Diarrheal
+Disease",4,1,,,"Under
+Control",
+9,2019.0,,,AS/LKM/2019/39/1263,Assam,Lakhimpur,Hepatitis A,2,0,,,"Under
+Surveillance",
+9,2019.0,,,JK/SBA/2019/39/1264,"Jammu And
+Kashmir",Samba,Dengue,15,0,,,"Under
+Control",
+9,2019.0,,,BH/MZP/2019/49/1594,Bihar,Muzaffarpur,"Food
+Poisoning",6,0,,06-12-19,"Under
+Control",
+9,2019.0,,,BH/RHT/2019/49/1595,Bihar,Rohtas,"Acute
+Diarrhoeal
+Disease",16,0,,06-12-19,"Under
+Control",
+9,2019.0,,,CT/RGR/2019/49/1596,Chhattisgarh,Raigarh,Dengue,7,0,,07-12-19,"Under
+Control",
+9,2019.0,,,JH/DHN/2019/49/1614,Jharkhand,Dhanbad,"Acute
+Diarrhoeal
+Disease",34,0,,,"Under
+Control",
+9,2019.0,,,KN/BGK/2019/49/1615,Karnataka,Bagalkot,Chikungunya,25,0,,,"Under
+Control",
+9,2019.0,,,KN/HAS/2019/49/1616,Karnataka,Hassan,"Acute
+Diarrhoeal
+Disease",39,0,,,"Under
+Control",
+9,2019.0,,,"(Follow up of 1593 of
+48th week)",Odisha,Jajpur,Chikungunya,142,0,,,"Under
+Control",
+16,2019.0,,,AP/KUR/2019/16/0393,"Andhra
+Pradesh",Kurnool,"Acute
+Diarrheal
+Disease",42,0,,14-04-19,"Under
+Control",
+16,2019.0,,,AR/ESN/2019/16/0394,"Arunachal
+Pradesh",Siang,"Food
+Poisoning",14,0,,22-04-19,"Under
+Surveillance",
+16,2019.0,,,CT/NBS/2019/16/0395,Chhattisgarh,Kanker,"Acute
+Diarrheal
+Disease",104,0,,22-04-19,"Under
+Surveillance",
+16,2019.0,,,GJ/MHS/2019/16/0396,Gujarat,Mahesana,Measles,16,0,,18-04-19,"Under
+Surveillance",
+16,2019.0,,,"Arunachal Pradesh
+Follow up","Arunachal
+Pradesh",Lohit,Shigellosis,78,0,,,"Under
+Surveillance",
+36,2019.0,,,AS/MAR/2019/36/1133,Assam,Marigaon,"Acute
+Diarrheal
+Disease",16,0,,06-09-19,"Under
+Control",
+36,2019.0,,,AS/TIN/2019/36/1134,Assam,Tinsukia,Cholera,5,0,,02-09-19,"Under
+Control",
+36,2019.0,,,CT/SBT/2019/36/1135,Chhattisgarh,Dantewada,"Japanese
+Encephalitis",4,0,,04-09-19,"Under
+Control",
+36,2019.0,,,JK/UDP/2019/36/1136,"Jammu &
+Kashmir",Udhampur,"Acute
+Diarrheal
+Disease",37,0,,12-09-19,"Under
+Control",
+36,2019.0,,,CT/BAS/2019/36/1152,Chhattisgarh,Baster,Dengue,74,0,,,"Under
+Control",
+36,2019.0,,,CT/DHM/2019/36/1153,Chhattisgarh,Dhamtari,,15,0,,,"Under
+Control",
+36,2019.0,,,GJ/MRB/2019/36/1154,Gujarat,Morbi,"Crimean
+Congo
+Haemorrhagic
+Fever (CCHF)",2,1,,,"Under
+Surveillance",
+51,2019.0,,,CT/RGR/2019/51/1639,Chhattisgarh,Raigarh,"Acute
+Diarrhoea
+Disease",14,0,,16-12-19,"Under
+Surveillance",
+51,2019.0,,,GA/PNJ/2019/51/1640,Goa,North Goa,"Food
+Poisoning",58,0,,21-12-19,"Under
+Control",
+51,2019.0,,,GJ/MHS/2019/51/1641,Gujarat,Mahesana,Measles,7,0,,20-12-19,"Under
+Surveillance",
+51,2019.0,,,JH/DHN/2019/51/1642,Jharkhand,Dhanbad,,34,0,,19-12-19,"Under
+Surveillance",
+51,2019.0,,,JH/DHN/2019/51/1643,Jharkhand,Dhanbad,,11,0,,19-12-19,"Under
+Surveillance","Cases reported from Nirsa, Upchuria, Modi Tola.
+District RRT investigated the outbreak. Active
+case search done. All cases were treated
+symptomatically. Health education given."
+51,2019.0,,,JH/HAZ/2019/51/1644,Jharkhand,Hazaribagh,"Suspected
+Chickenpox",8,0,,17-12-19,"Under
+Surveillance",
+51,2019.0,,,BH/SWN/2019/51/1658,Bihar,Siwan,Dengue,7,0,,,"Under
+Control",
+51,2019.0,,,BH/SWN/2019/51/1659,Bihar,Siwan,Dengue,14,0,,,"Under
+Control",
+51,2019.0,,,CT/JAN/2019/51/1660,Chhattisgarh,Janjgir,,30,0,,,"Under
+Surveillance",
+51,2019.0,,,GJ/MRB/2019/51/1661,Gujarat,Morbi,"Acute
+Diarrheal
+Disease",190,0,,,"Under
+Control",
+51,2019.0,,,HP/KNG/2019/51/1662,"Himachal
+Pradesh",Kangra,"Hepatitis A &
+E",5,0,,,"Under
+Surveillance",
+51,2019.0,,,JK/KTU/2019/51/1663,"Jammu And
+Kashmir",Kathua,Hepatitis A,24,0,,,"Under
+Control",
+51,2019.0,,,"(Follow up pf 1604, 49th
+week)",Mizoram,Lawngtlai,Scrub Typhus,105,2,,,"Under
+Surveillance",
+52,2019.0,,,GJ/PAN/2019/52/1669,Gujarat,Panchamahal,Diphtheria,3,0,21-12-19,26-12-19,"Under
+Control",
+52,2019.0,,,TL/ADL/2019/52/1670,Telangana,Adilabad,"Food
+Poisoning",184,0,28-12-19,19-12-19,"Under
+Control",
+52,2019.0,,,AS/BON/2019/52/1671,Assam,Bongaigaon,Chickenpox,10,0,16-12-19,,"Under
+Control",
+52,2019.0,,,BH/MBN/2019/52/1672,Bihar,Madhubani,Dengue,337,0,02-10-19,,"Under
+Surveillance",
+329,2019.0,,,AP/VKP/2019/07/0166,"Andhra
+Pradesh",Visakhapatnam,"Food
+Poisoning",30,0,,15-02-19,"Under
+Surveillance",
+329,2019.0,,,BR/RHT/2019/07/0167,Bihar,Rohtas,Measles,56,0,,15-02-19,"Under
+Surveillance",
+329,2019.0,,,JH/ESI/2019/07/0168,Jharkhand,East Singhbhum,Chickenpox,46,0,,16-02-19,"Under
+Surveillance",
+329,2019.0,,,GJ/NAR/2019/07/0183,Gujarat,Narmada,Measles,5,0,29-01-19,,"Under
+Surveillance",
+329,2019.0,,,GA/PNJ/2019/07/0184,Goa,North Goa,"Acute
+Diarrheal
+Disease
+(Rota virus)",19,0,06-02-19,,"Under
+Surveillance",
+329,2019.0,,,KL/THI/2019/07/0185,Kerala,Trivandrum,Chickenpox,7,0,04-01-19,,"Under
+Surveillance",
+337,2019.0,,,AS/NGO/2019/08/0190,Assam,Nagaon,Measles,14,0,,22-02-19,"Under
+Control",
+337,2019.0,,,AS/TIN/2019/08/0191,Assam,Tinsukia,"Food
+Poisoning",44,0,,18-02-19,"Under
+Control",
+337,2019.0,,,BH/MZP/2019/08/0192,Bihar,Muzaffarpur,Chickenpox,15,0,,23-02-19,"Under
+Control",
+337,2019.0,,,GJ/PAN/2019/08/0193,Gujarat,Panchmahal,Measles,8,0,,21-02-19,"Under
+Control",
+681,2019.0,,,BH/MZP/2019/40/1274,Bihar,Muzaffarpur,"Acute
+Diarrheal
+Disease",18,1,,03-10-19,"Under
+Control",
+681,2019.0,,,GJ/ARL/2019/40/1275,Gujarat,Amreli,CCHF,1,1,,04-10-19,"Under
+Surveillance",
+681,2019.0,,,HP/KUL/2019/40/1276,"Himachal
+Pradesh",Kullu,"Acute
+Diarrheal
+Disease",51,1,,04-10-19,"Under
+Control",
+681,2019.0,,,JH/LOH/2019/40/1277,Jharkhand,Lohardaga,Measles,8,0,,30-09-19,"Under
+Control",
+681,2019.0,,,CT/SUA/2019/40/1296,Chhattisgarh,Sukma,Dengue?,54,0,,,"Under
+Surveillance",
+681,2019.0,,,JH/BOK/2019/40/1297,Jharkhand,Bokaro,Dengue,8,0,,,"Under
+Control",
+681,2019.0,,,KN/BDR/2019/40/1298,Karnataka,Bidar,Chikungunya,44,0,,,"Under
+Control",
+681,2019.0,,,KL/ERN/2019/40/1299,Kerala,Ernakulam,Chickenpox,16,0,,,"Under
+Control",
+681,2019.0,,,MG/RIB/2019/40/1300,Meghalaya,"RI-Bhoi
+(Nongpoh)","Acute
+Diarrheal
+Disease",17,0,,,"Under
+Control",
+681,2019.0,,,HR/AMB/2019/39/1240,Haryana,Ambala,Cholera,53,1,,,"Under
+Control","A total of 28 cases and 1 death was reported from Village/SC
+Shahpur, PHC Noorpur, Block Ambala. District RRT
+investigated the outbreak. Further 25 cases were reported in the
+40th week. House to house"
+681,2019.0,,,PB/SAS/2019/39/1258,Punjab,Sasnagar,"Acute
+Diarrheal
+Disease",129,0,,,"Under
+Control","Cases reported from Village Ghollumajra, Block Derabassi.
+District RRT investigated the outbreak. House to house survey
+done. 3 stool sample tested at DPHL Mohali were negative for
+cholera culture. 5 "
+761,2019.0,,,AR/LSB/2019/44/1432,"Arunachala
+Pradesh",Subansiri,"Food
+Poisoning",13,0,,29-10-19,"Under
+Control",
+761,2019.0,,,BH/BHB/2019/44/1435,Bihar,Bhabhua,Dengue,3,1,,31-10-19,"Under
+Surveillance",
+761,2019.0,,,BH/PAC/2019/44/1436,Bihar,"West
+Champaran
+(Bettiah)",Chickenpox,11,0,,28-10-19,"Under
+Control",
+761,2019.0,,,HR/YNN/2019/44/1437,Haryana,Yamunanagar,"Viral
+Hepatits A &
+E",14,0,,02-11-19,"Under
+Control",
+761,2019.0,,,BH/ARW/2019/44/1453,Bihar,Arwal,Dengue,5,0,,,"Under
+Control",
+761,2019.0,,,BH/MZP/2019/44/1454,Bihar,Muzaffarpur,Dengue,67,0,,,"Under
+Surveillance",
+761,2019.0,,,KL/ERN/2019/44/1457,Kerala,Ernakulam,Chickenpox,16,0,,,"Under
+Control",
+761,2019.0,,,MH/THN/2019/44/1458,Maharashtra,Thane,Dengue,25,0,,,"Under
+Control",

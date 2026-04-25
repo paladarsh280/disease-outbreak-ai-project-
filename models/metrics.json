@@ -1,0 +1,78 @@
+{
+  "xgboost": {
+    "r2_mean": -0.0251,
+    "mae_mean": 0.979,
+    "f1_mean": 0.3636,
+    "precision_mean": 0.2551,
+    "recall_mean": 0.6844,
+    "accuracy_mean": 0.5342,
+    "optimal_threshold": 0.22,
+    "folds": 5,
+    "cv_strategy": "TimeSeriesSplit (5-fold, leak-free)",
+    "model_type": "XGBoost Regressor + Classifier (threshold-optimised, SPW x2)",
+    "features_used": 35,
+    "training_rows": 3231,
+    "leakage_audited": true
+  },
+  "lstm": {
+    "ADD": {
+      "r2": -0.013,
+      "mae": 0.8213,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    },
+    "Chikungunya": {
+      "r2": -0.0538,
+      "mae": 0.9581,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    },
+    "Dengue": {
+      "r2": -0.1112,
+      "mae": 1.1291,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    },
+    "Malaria": {
+      "r2": -0.0803,
+      "mae": 1.2746,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    },
+    "AES": {
+      "r2": 0.0646,
+      "mae": 0.6247,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    },
+    "Cholera": {
+      "r2": -0.0908,
+      "mae": 0.9755,
+      "seq_len": 6,
+      "architecture": "LSTM(64)->LSTM(32)->Dense(1)"
+    }
+  },
+  "prophet": {
+    "ADD": {
+      "r2": -1.1437,
+      "mae": 1.126,
+      "seasonality": "multiplicative yearly"
+    },
+    "Dengue": {
+      "r2": -1.0298,
+      "mae": 1.4125,
+      "seasonality": "multiplicative yearly"
+    },
+    "Malaria": {
+      "r2": -0.4496,
+      "mae": 1.3964,
+      "seasonality": "multiplicative yearly"
+    }
+  },
+  "arima": {
+    "r2": -4.8209,
+    "mae": 4067.7402,
+    "order": "(2,1,2)",
+    "note": "National monthly aggregate baseline"
+  }
+}
